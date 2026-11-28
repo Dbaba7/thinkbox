@@ -1,0 +1,84 @@
+{
+  "key": "jss 1 ict computer generations keyboarding",
+  "query": "JSS 1 ICT Computer Generations Keyboarding",
+  "grade": 7,
+  "subject": "Computer Studies / ICT",
+  "lessonTitle": "Digital Foundations",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.655Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Digital Foundations (JSS 1 Computer Studies / ICT)",
+    "category": "Computer Studies / ICT",
+    "gradeLabel": "Grade 7 (JSS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe the five generations of computers, explain hardware and software, state the functions of an operating system, and type with correct keyboarding technique.",
+    "funFact": "📌 Key Memory Rule: Home keys: left hand on A S D F, right hand on J K L ;. Your thumbs rest on the space bar.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Computer: an electronic device that accepts data (input), processes it, stores it and produces information (output).\n• Hardware: the physical parts (CPU, monitor, keyboard, hard disk).\n• Software: the programs (operating system, applications).\n• Operating system: manages hardware and software, e.g. Windows, Linux, macOS, Android.\n• Keyboarding: typing using the correct finger for each key."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Generations of computers:\n• 1st (1940s–1950s): vacuum tubes — huge, hot, e.g. ENIAC.\n• 2nd (1950s–1960s): transistors — smaller, faster.\n• 3rd (1960s–1970s): integrated circuits (ICs).\n• 4th (1970s–present): microprocessors — personal computers.\n• 5th (present and future): artificial intelligence, parallel processing.\n\nExample 1: Which generation introduced the microprocessor? The 4th generation.\n\nFunctions of an OS: starting the computer (booting), managing files, running programs, managing memory, and controlling devices.\n\nKeyboarding technique:\n• Sit upright, feet flat, wrists slightly raised.\n• Keep fingers on the home keys and return to them after every stroke.\n• The bumps on F and J help you find the home position without looking.\n• Practise: \"asdf jkl;\" then \"sad lad fad\".\n\nExample 2: Which keys have small bumps to guide your index fingers? F and J."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Vacuum tubes → transistors → ICs → microprocessors → AI.\n• Hardware can be touched; software cannot.\n• The OS manages the whole computer.\n• Touch typing improves speed and accuracy."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: What component was used in first-generation computers?\nSolution: Vacuum tubes.\n\nQuestion 2: Give two functions of an operating system.\nSolution: Managing files and running programs (also booting and controlling devices).\n\nQuestion 3: Which fingers rest on F and J?\nSolution: The left and right index fingers."
+      }
+    ],
+    "relatedTopics": [
+      "Word Processing",
+      "Internet Basics",
+      "Algorithms"
+    ],
+    "quiz": [
+      {
+        "question": "First-generation computers used…",
+        "options": [
+          "Transistors",
+          "Vacuum tubes",
+          "Microprocessors",
+          "Integrated circuits"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Vacuum tubes were used in the 1940s–50s.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which is software?",
+        "options": [
+          "Monitor",
+          "Windows",
+          "Mouse",
+          "Hard disk"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Windows is an operating system (software).",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which generation is associated with artificial intelligence?",
+        "options": [
+          "2nd",
+          "3rd",
+          "4th",
+          "5th"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The 5th generation focuses on AI.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

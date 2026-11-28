@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 english composition reading",
+  "query": "Primary 4 English Composition Reading",
+  "grade": 4,
+  "subject": "English Studies",
+  "lessonTitle": "Composition & Reading",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.612Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Composition & Reading (Primary 4 English Studies)",
+    "category": "English Studies",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to write a descriptive paragraph using the five senses, plan a story with a beginning, middle and end, read a passage closely, and use new vocabulary correctly.",
+    "funFact": "📌 Key Memory Rule: Good descriptions use the senses — what you see, hear, smell, taste and touch.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Descriptive writing: writing that paints a picture with words.\n• Story structure: beginning (characters and setting), middle (problem), end (solution).\n• Passage analysis: reading carefully to find facts and meanings.\n• Vocabulary: the words we know and use.\n• Synonym: a word with a similar meaning (big/large). Antonym: an opposite (hot/cold)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (descriptive paragraph — \"Our Market\"):\n\"Our market is busy and noisy. Traders shout prices while the smell of fried akara fills the air. Bright red tomatoes are piled high, and the ground is warm under my feet.\"\n• Sight: bright red tomatoes. Sound: traders shout. Smell: fried akara. Touch: warm ground.\n\nExample 2 (story plan — \"The Lost Goat\"):\n• Beginning: Musa looks after his family's goat.\n• Middle: The goat runs away during a storm.\n• End: Musa finds it at the neighbour's farm and learns to tie it properly.\n\nReading tips:\n• Read the questions first, then the passage.\n• Find key words in the passage that match the question.\n• Use clues around a new word to guess its meaning."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Use describing words (adjectives) and the five senses.\n• Plan your story before writing.\n• Each paragraph should have one main idea.\n• Learn synonyms and antonyms to improve vocabulary.\n• Answer comprehension questions in full sentences."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Give a synonym for \"happy\".\nSolution: Glad (also joyful, cheerful).\n\nQuestion 2: Give the antonym of \"early\".\nSolution: Late.\n\nQuestion 3: What are the three parts of a story?\nSolution: Beginning, middle and end."
+      }
+    ],
+    "relatedTopics": [
+      "Grammar & Structure",
+      "Letter Writing",
+      "Vocabulary Building"
+    ],
+    "quiz": [
+      {
+        "question": "Which sense is used in \"the smell of fried akara\"?",
+        "options": [
+          "Sight",
+          "Hearing",
+          "Smell",
+          "Touch"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The sentence describes a smell.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What is the antonym of \"difficult\"?",
+        "options": [
+          "Hard",
+          "Easy",
+          "Tough",
+          "Strong"
+        ],
+        "correctAnswer": 1,
+        "explanation": "\"Easy\" is the opposite of \"difficult\".",
+        "difficulty": "easy"
+      },
+      {
+        "question": "In which part of a story is the problem usually solved?",
+        "options": [
+          "Title",
+          "Beginning",
+          "Middle",
+          "End"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The end of a story solves the problem.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

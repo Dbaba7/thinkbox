@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 creative arts perspective staging",
+  "query": "Primary 6 Creative Arts Perspective Staging",
+  "grade": 6,
+  "subject": "Cultural & Creative Arts (CCA)",
+  "lessonTitle": "Arts & Theater",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.649Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Arts & Theater (Primary 6 Cultural & Creative Arts (CCA))",
+    "category": "Cultural & Creative Arts (CCA)",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to draw objects in one-point perspective, describe parts of a stage and theatre roles, write a simple melody, and explain the importance of preserving cultural heritage.",
+    "funFact": "📌 Key Memory Rule: In perspective, lines going into the distance meet at the vanishing point on the horizon line.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Perspective drawing: drawing objects so they look three-dimensional and far away.\n• Horizon line: where the sky seems to meet the land, at eye level.\n• Vanishing point: the point on the horizon where parallel lines seem to meet.\n• Stage: the area where actors perform. Upstage = back; downstage = front.\n• Director: guides the actors. Playwright: writes the play. Props: objects used by actors.\n• Cultural heritage: traditions, festivals, art and monuments passed down to us."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "One-point perspective (a road):\n1. Draw the horizon line and mark a vanishing point.\n2. Draw the road's edges as two lines meeting at the vanishing point.\n3. Trees near you are tall; trees far away are small.\n\nExample 1: Why do railway tracks seem to meet in the distance? Because of perspective — parallel lines appear to converge at the vanishing point.\n\nTheatre staging: stage directions are given from the actor's view (stage left = actor's left). Lighting, costume and set design help tell the story.\n\nMusic composition basics: use the notes d r m f s l t d'; start and end your melody on doh; keep a steady time signature such as 4/4 (four crotchet beats per bar).\n\nCultural heritage in Nigeria: Osun-Osogbo Sacred Grove and Sukur Cultural Landscape (UNESCO World Heritage Sites), Argungu Fishing Festival, Durbar festivals, and the Nok terracotta sculptures."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Distant objects look smaller; lines meet at the vanishing point.\n• Upstage is the back of the stage; downstage is the front.\n• A melody that ends on doh sounds complete.\n• Protect heritage sites and keep festivals alive."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: What is a vanishing point?\nSolution: The point on the horizon where parallel lines appear to meet.\n\nQuestion 2: Who writes a play?\nSolution: The playwright.\n\nQuestion 3: Name one UNESCO World Heritage Site in Nigeria.\nSolution: Osun-Osogbo Sacred Grove (or Sukur Cultural Landscape)."
+      }
+    ],
+    "relatedTopics": [
+      "Craft & Motif Design",
+      "Musical Notes",
+      "Traditional Dances"
+    ],
+    "quiz": [
+      {
+        "question": "In perspective drawing, parallel lines appear to meet at the…",
+        "options": [
+          "Horizon line",
+          "Vanishing point",
+          "Stage",
+          "Border"
+        ],
+        "correctAnswer": 1,
+        "explanation": "They converge at the vanishing point.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "The back of the stage is called…",
+        "options": [
+          "Downstage",
+          "Upstage",
+          "Backstage left",
+          "Centre"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Upstage is the part farthest from the audience.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Which is a famous Nigerian festival?",
+        "options": [
+          "Argungu Fishing Festival",
+          "Carnival of Rio",
+          "Oktoberfest",
+          "Diwali"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The Argungu Fishing Festival is held in Kebbi State.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

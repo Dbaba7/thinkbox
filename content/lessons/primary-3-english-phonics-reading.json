@@ -1,0 +1,84 @@
+{
+  "key": "primary 3 english phonics reading",
+  "query": "Primary 3 English Phonics Reading",
+  "grade": 3,
+  "subject": "English Studies",
+  "lessonTitle": "Literacy & Phonics",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.599Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Literacy & Phonics (Primary 3 English Studies)",
+    "category": "English Studies",
+    "gradeLabel": "Grade 3 (Primary 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to blend letter sounds to read words, spell common words using simple spelling rules, read a short passage and answer questions about it, and write a short narrative paragraph.",
+    "funFact": "📌 Key Memory Rule: Read every word in a sentence carefully: look at the first sound, blend the sounds together, then check that the word makes sense in the sentence.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Phonics: matching letters to the sounds they make.\n• Blending: joining sounds together to read a word (c-a-t → cat).\n• Digraph: two letters that make one sound, e.g. sh (ship), ch (chair), th (this).\n• Comprehension: understanding what you read.\n• Narrative paragraph: a short piece of writing that tells a story in order — beginning, middle and end."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Blending sounds:\n• s-u-n → sun   • f-i-s-h → fish   • ch-i-n → chin\n\nSpelling rules:\n• Magic \"e\": adding e at the end makes the vowel say its name — cap → cape, kit → kite.\n• Adding -s for more than one: book → books. Adding -es after s, x, ch, sh: box → boxes, bush → bushes.\n\nExample 1 (comprehension): \"Ada woke up early. She swept the compound and fetched water before going to school.\"\n• Who woke up early? Ada.\n• What did she do before school? She swept the compound and fetched water.\n\nExample 2 (narrative paragraph):\n\"Last Saturday, I went to the market with my father. We bought tomatoes, pepper and yam. On our way home, it started to rain, so we ran under a shop until it stopped. It was a fun day.\"\n• Beginning: going to the market. Middle: buying food and the rain. End: how the day felt."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Blend sounds slowly, then say the word quickly.\n• A silent \"e\" at the end can change the vowel sound.\n• Read a passage twice before answering the questions.\n• Answers to \"who, what, where\" questions are usually written in the passage.\n• A good story has a beginning, a middle and an end, and uses full stops and capital letters."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Add \"e\" to \"tap\" and \"pin\". What new words do you get?\nSolution: tape and pine.\n\nQuestion 2: Write the plural of \"box\" and \"cup\".\nSolution: boxes (after x add -es) and cups.\n\nQuestion 3: Read: \"Tunde has a red bicycle. He rides it to school every day.\" What colour is Tunde's bicycle?\nSolution: Red."
+      }
+    ],
+    "relatedTopics": [
+      "Grammar & Punctuation",
+      "Story Writing",
+      "Spelling Rules"
+    ],
+    "quiz": [
+      {
+        "question": "Which word has the \"sh\" sound?",
+        "options": [
+          "Chair",
+          "Ship",
+          "Thin",
+          "Cat"
+        ],
+        "correctAnswer": 1,
+        "explanation": "\"Ship\" starts with the digraph sh.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What word do you get when you add a magic \"e\" to \"kit\"?",
+        "options": [
+          "Kits",
+          "Kite",
+          "Kitten",
+          "Kitty"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Magic e makes the i say its name: kit → kite.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What is the plural of \"bush\"?",
+        "options": [
+          "Bushs",
+          "Bushies",
+          "Bushes",
+          "Bush"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Words ending in sh add -es: bushes.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

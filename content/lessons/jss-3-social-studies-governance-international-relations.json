@@ -1,0 +1,84 @@
+{
+  "key": "jss 3 social studies governance international relations",
+  "query": "JSS 3 Social Studies Governance International Relations",
+  "grade": 9,
+  "subject": "Social Studies & Civic Education",
+  "lessonTitle": "State & Global Governance",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.678Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "State & Global Governance (JSS 3 Social Studies & Civic Education)",
+    "category": "Social Studies & Civic Education",
+    "gradeLabel": "Grade 9 (JSS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to compare unitary and federal systems of government, explain the levels of government in Nigeria, describe Nigeria's international relations, and discuss economic development and social issues.",
+    "funFact": "📌 Key Memory Rule: Nigeria is a federation with three tiers of government: federal, state and local.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Unitary government: power is concentrated in the central government (e.g. the United Kingdom).\n• Federal government: power is shared between central and state governments (Nigeria, USA).\n• Tiers of government in Nigeria: federal, 36 states (plus the FCT), and 774 local government areas.\n• International relations: how countries interact — diplomacy, trade, treaties.\n• Economic development: improvement in living standards — jobs, infrastructure, education, health.\n• Social issues: problems affecting society — unemployment, corruption, drug abuse, cultism."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Functions of each tier:\n• Federal: defence, foreign affairs, currency, immigration.\n• State: secondary education, state roads, health services.\n• Local: markets, primary health care, birth and death registration, motor parks.\n\nExample 1: Which tier issues the national currency? The federal government (through the Central Bank of Nigeria).\n\nNigeria in international organisations: United Nations (UN, 1960), African Union (AU — formerly the OAU, founded 1963), Economic Community of West African States (ECOWAS — founded 1975 in Lagos), and the Commonwealth.\n\nExample 2: Which organisation promotes economic integration in West Africa? ECOWAS.\n\nDevelopment challenges: poor infrastructure, corruption, insecurity. Solutions: good governance, investment in education and power, diversification beyond oil.\n\nSocial issues: unemployment (address with skills training and entrepreneurship), corruption (transparency and anti-graft agencies such as the EFCC and ICPC)."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Federal = shared power; unitary = central power.\n• Federal, state and local tiers have different functions.\n• Nigeria belongs to the UN, AU, ECOWAS and the Commonwealth.\n• Development needs good governance and investment in people."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name the three tiers of government in Nigeria.\nSolution: Federal, state and local government.\n\nQuestion 2: In which city and year was ECOWAS founded?\nSolution: Lagos, 1975.\n\nQuestion 3: Name two anti-corruption agencies in Nigeria.\nSolution: EFCC and ICPC."
+      }
+    ],
+    "relatedTopics": [
+      "Rule of Law & Rights",
+      "Citizenship & History",
+      "Government"
+    ],
+    "quiz": [
+      {
+        "question": "Nigeria operates which system of government?",
+        "options": [
+          "Unitary",
+          "Federal",
+          "Monarchy",
+          "Confederal"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Power is shared between federal, state and local tiers.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "How many local government areas does Nigeria have?",
+        "options": [
+          "36",
+          "374",
+          "774",
+          "1,000"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Nigeria has 774 LGAs.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "ECOWAS was founded in…",
+        "options": [
+          "1960",
+          "1963",
+          "1975",
+          "1999"
+        ],
+        "correctAnswer": 2,
+        "explanation": "ECOWAS was founded in Lagos in 1975.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

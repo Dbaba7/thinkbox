@@ -1,0 +1,84 @@
+{
+  "key": "primary 3 agricultural science hygiene",
+  "query": "Primary 3 Agricultural Science Hygiene",
+  "grade": 3,
+  "subject": "Pre-Vocational Studies (PVS)",
+  "lessonTitle": "Agricultural Science & Home Economics",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.603Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Agricultural Science & Home Economics (Primary 3 Pre-Vocational Studies (PVS))",
+    "category": "Pre-Vocational Studies (PVS)",
+    "gradeLabel": "Grade 3 (Primary 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to name common crops and farm animals in Nigeria, describe simple steps in crop farming, and practise personal hygiene and home care.",
+    "funFact": "📌 Key Memory Rule: Crops and animals give us food; clean hands, clean bodies and clean homes keep us healthy.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Agriculture: growing crops and rearing animals for food and money.\n• Crop: a plant grown on a farm, e.g. maize, yam, cassava, rice, beans.\n• Farm animal: an animal reared on a farm, e.g. goat, sheep, cow, chicken.\n• Personal hygiene: keeping your body clean.\n• Home care: keeping the house tidy and safe."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Steps in crop farming:\n1. Clearing the land.\n2. Tilling (loosening the soil) and making ridges or beds.\n3. Planting seeds or stems (cassava stems, yam setts).\n4. Weeding and watering.\n5. Harvesting when the crop is ready.\n\nExample 1: What do we get from these animals? Cow → milk and meat. Chicken → eggs and meat. Sheep → meat and wool.\n\nPersonal hygiene habits:\n• Bath twice daily and brush your teeth morning and night.\n• Wash hands with soap after using the toilet and before eating.\n• Cut your fingernails short and keep clothes clean.\n\nExample 2: Why should you wash your hands before eating?\n• To remove germs that can cause stomach illness and diarrhoea.\n\nHome care:\n• Sweep and mop floors, wash plates after meals, open windows for fresh air, cover food from flies."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Clear, till, plant, weed, harvest — the order of crop farming.\n• Farm animals give meat, milk, eggs and skin.\n• Wash hands with soap and clean water.\n• Covered food keeps flies and germs away.\n• A clean home prevents sickness."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name three crops grown in Nigeria.\nSolution: Maize, yam and cassava (also rice, beans, groundnut).\n\nQuestion 2: What is the first step in crop farming?\nSolution: Clearing the land.\n\nQuestion 3: Give two personal hygiene habits.\nSolution: Brushing your teeth twice daily and washing hands with soap."
+      }
+    ],
+    "relatedTopics": [
+      "Farm Tools",
+      "Healthy Eating",
+      "Family & Community"
+    ],
+    "quiz": [
+      {
+        "question": "Which of these is a farm animal?",
+        "options": [
+          "Lion",
+          "Goat",
+          "Elephant",
+          "Snake"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Goats are reared on farms for meat, milk and skin.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What should you do after using the toilet?",
+        "options": [
+          "Eat immediately",
+          "Wash hands with soap",
+          "Sleep",
+          "Run outside"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Washing hands with soap removes germs.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What is the correct order of crop farming?",
+        "options": [
+          "Plant, clear, harvest",
+          "Clear, plant, harvest",
+          "Harvest, plant, clear",
+          "Weed, harvest, clear"
+        ],
+        "correctAnswer": 1,
+        "explanation": "You must clear the land before planting, and harvest last.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

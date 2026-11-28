@@ -1,0 +1,84 @@
+{
+  "key": "primary 3 civic education national symbols",
+  "query": "Primary 3 Civic Education National Symbols",
+  "grade": 3,
+  "subject": "National Values Education (NVE)",
+  "lessonTitle": "Civic Identity",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.603Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Civic Identity (Primary 3 National Values Education (NVE))",
+    "category": "National Values Education (NVE)",
+    "gradeLabel": "Grade 3 (Primary 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe the Nigerian flag, coat of arms and national anthem, explain what they stand for, and list ways to keep our environment clean.",
+    "funFact": "📌 Key Memory Rule: Nigeria's flag is green-white-green: green for agriculture, white for peace.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• National symbols: objects, songs and pictures that represent our country.\n• National flag: green-white-green vertical stripes, designed by Taiwo Akinkunmi.\n• Coat of arms: Nigeria's official emblem with an eagle, two horses, a black shield with a white \"Y\" and the motto \"Unity and Faith, Peace and Progress\".\n• National anthem: \"Nigeria, We Hail Thee\" (readopted in 2024).\n• National pledge: a promise of loyalty to Nigeria.\n• Environmental cleanliness: keeping our homes, schools and streets free of dirt."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Meaning of the symbols:\n• Green on the flag: agriculture and our rich land.\n• White on the flag: peace and unity.\n• Eagle on the coat of arms: strength.\n• Two horses: dignity and pride.\n• White \"Y\" on the black shield: the Rivers Niger and Benue meeting at Lokoja.\n\nExample 1: Why do we stand still when the national anthem is sung?\n• To show respect for our country.\n\nKeeping our environment clean:\n• Sweep the classroom and compound.\n• Put refuse in a dustbin — never in gutters.\n• Clear bushes to keep away snakes and mosquitoes.\n• Join environmental sanitation exercises.\n\nExample 2: What can happen when gutters are blocked with refuse?\n• Water cannot flow, causing flooding and mosquito breeding, which spreads malaria."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• The flag is green-white-green.\n• The motto is \"Unity and Faith, Peace and Progress\".\n• Stand straight and still for the anthem and pledge.\n• Refuse belongs in the dustbin.\n• A clean environment prevents diseases like malaria and cholera."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: What do the two colours on the Nigerian flag stand for?\nSolution: Green for agriculture; white for peace.\n\nQuestion 2: What does the \"Y\" on the coat of arms represent?\nSolution: The meeting of the Rivers Niger and Benue.\n\nQuestion 3: Give two ways to keep your school clean.\nSolution: Sweeping the classroom and putting refuse in the dustbin."
+      }
+    ],
+    "relatedTopics": [
+      "Family & Community",
+      "Road Safety",
+      "Good Citizenship"
+    ],
+    "quiz": [
+      {
+        "question": "What colours are on the Nigerian flag?",
+        "options": [
+          "Red and white",
+          "Green and white",
+          "Green and yellow",
+          "Blue and white"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Nigerian flag is green-white-green.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What does white on the Nigerian flag stand for?",
+        "options": [
+          "Agriculture",
+          "Peace",
+          "Oil",
+          "Rivers"
+        ],
+        "correctAnswer": 1,
+        "explanation": "White represents peace and unity.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Where should refuse be put?",
+        "options": [
+          "In the gutter",
+          "On the road",
+          "In a dustbin",
+          "Under the bed"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Refuse in gutters causes flooding; dustbins keep the environment clean.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

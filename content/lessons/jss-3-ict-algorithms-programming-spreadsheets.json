@@ -1,0 +1,84 @@
+{
+  "key": "jss 3 ict algorithms programming spreadsheets",
+  "query": "JSS 3 ICT Algorithms Programming Spreadsheets",
+  "grade": 9,
+  "subject": "Computer Studies / ICT",
+  "lessonTitle": "Programming & Data",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.675Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Programming & Data (JSS 3 Computer Studies / ICT)",
+    "category": "Computer Studies / ICT",
+    "gradeLabel": "Grade 9 (JSS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to write simple algorithms, draw flowcharts with standard symbols, write a short program in a beginner language, use spreadsheet formulas, and explain basic database concepts.",
+    "funFact": "📌 Key Memory Rule: Algorithm first, code second: Input → Process → Output.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Algorithm: a step-by-step set of instructions to solve a problem.\n• Flowchart: a diagram of an algorithm using standard symbols.\n• Program: an algorithm written in a programming language (Python, BASIC, Scratch).\n• Spreadsheet: software for calculations in rows and columns (Excel, Google Sheets). A cell is named by its column and row, e.g. B3.\n• Database: an organised collection of related data. Record = a row; field = a column."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Flowchart symbols: oval (Start/Stop), parallelogram (Input/Output), rectangle (Process), diamond (Decision), arrows (flow).\n\nExample 1 (algorithm — average of two numbers):\n1. Start. 2. Input A and B. 3. Sum = A + B. 4. Average = Sum / 2. 5. Output Average. 6. Stop.\n\nExample 2 (Python):\n  a = float(input(\"First number: \"))\n  b = float(input(\"Second number: \"))\n  print(\"Average is\", (a + b) / 2)\n\nExample 3 (decision): IF score >= 50 THEN print \"Pass\" ELSE print \"Fail\".\n\nSpreadsheet formulas (always start with =):\n• =SUM(B2:B10) adds a range.  • =AVERAGE(C2:C5).  • =MAX(), =MIN().  • =B2*C2 multiplies two cells.\n\nExample 4: Cells A1 = 20 and A2 = 30. What does =A1+A2 show? 50.\n\nDatabase: a school database has a Students table with fields Name, Class, Age; each student is one record. A primary key (e.g. Admission Number) uniquely identifies each record."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Flowcharts: oval, parallelogram, rectangle, diamond.\n• Programs follow input–process–output.\n• Spreadsheet formulas begin with \"=\".\n• In a database, records are rows and fields are columns."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Which flowchart symbol is used for a decision?\nSolution: A diamond.\n\nQuestion 2: Write a spreadsheet formula to add cells D1 to D8.\nSolution: =SUM(D1:D8).\n\nQuestion 3: What is a primary key?\nSolution: A field that uniquely identifies each record (e.g. admission number)."
+      }
+    ],
+    "relatedTopics": [
+      "Word Processing & Internet",
+      "Database Systems",
+      "Computer Networks"
+    ],
+    "quiz": [
+      {
+        "question": "Which flowchart symbol shows a process?",
+        "options": [
+          "Oval",
+          "Diamond",
+          "Rectangle",
+          "Parallelogram"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Rectangles show processing steps.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which formula finds the average of A1 to A5?",
+        "options": [
+          "=SUM(A1:A5)",
+          "=AVERAGE(A1:A5)",
+          "AVERAGE A1-A5",
+          "=MEAN(A1+A5)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "=AVERAGE(A1:A5) calculates the mean.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "In a database table, a row is called a…",
+        "options": [
+          "Field",
+          "Record",
+          "Key",
+          "Formula"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Each row is a record; columns are fields.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

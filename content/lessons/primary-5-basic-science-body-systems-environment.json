@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 basic science body systems environment",
+  "query": "Primary 5 Basic Science Body Systems Environment",
+  "grade": 5,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Science & Health",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.628Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Science & Health (Primary 5 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe the skeletal and circulatory systems, explain erosion and pollution and how to prevent them, and state the dangers of drug abuse.",
+    "funFact": "📌 Key Memory Rule: The skeleton supports and protects; the heart pumps blood through blood vessels to every part of the body.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Skeletal system: the bones of the body (an adult has 206 bones).\n• Functions of the skeleton: support, protection (skull protects the brain, ribs protect the heart and lungs), movement and making blood cells.\n• Circulatory system: the heart, blood and blood vessels (arteries, veins, capillaries).\n• Erosion: the washing or blowing away of topsoil.\n• Pollution: making air, water or land dirty and harmful.\n• Drug abuse: using drugs wrongly or without a doctor's advice."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "The circulatory system:\n• The heart pumps blood.\n• Arteries carry blood away from the heart; veins carry blood back to the heart.\n• Capillaries are tiny vessels that connect arteries and veins.\n\nExample 1: Which bone protects the brain? The skull.\n\nEnvironmental changes:\n• Erosion causes: heavy rain, cutting down trees, overgrazing. Prevention: planting trees and grass, building drainage.\n• Pollution types: air (smoke from generators and burning refuse), water (dumping refuse in rivers), land (plastic waste).\n\nExample 2: How can a community reduce water pollution? Stop dumping refuse in rivers and use proper waste bins.\n\nDrug abuse: drugs such as codeine syrup, tramadol and cannabis damage the brain, liver and lungs and lead to poor school performance and crime. Only take medicine prescribed by a doctor."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• 206 bones; the skull, ribs and spine protect vital organs.\n• Arteries away from the heart, veins back to the heart.\n• Trees and grass hold soil together and prevent erosion.\n• Say NO to drug abuse; take medicine only as prescribed."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Give two functions of the skeleton.\nSolution: Support and protection (also movement and blood cell production).\n\nQuestion 2: What do veins do?\nSolution: Carry blood back to the heart.\n\nQuestion 3: Give one way to prevent erosion.\nSolution: Planting trees or grass to cover the soil."
+      }
+    ],
+    "relatedTopics": [
+      "Digestive System",
+      "Energy & Technology",
+      "Environmental Conservation"
+    ],
+    "quiz": [
+      {
+        "question": "How many bones are in an adult human body?",
+        "options": [
+          "106",
+          "206",
+          "306",
+          "26"
+        ],
+        "correctAnswer": 1,
+        "explanation": "An adult skeleton has 206 bones.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which blood vessels carry blood away from the heart?",
+        "options": [
+          "Veins",
+          "Arteries",
+          "Capillaries",
+          "Nerves"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Arteries carry blood away from the heart.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Which action helps prevent erosion?",
+        "options": [
+          "Cutting down trees",
+          "Planting grass",
+          "Overgrazing",
+          "Burning bush"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Grass roots hold the soil together.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

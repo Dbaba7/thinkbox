@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 agriculture soil husbandry meal prep",
+  "query": "Primary 5 Agriculture Soil Husbandry Meal Prep",
+  "grade": 5,
+  "subject": "Pre-Vocational Studies (PVS)",
+  "lessonTitle": "Agriculture & Home Economics",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.632Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Agriculture & Home Economics (Primary 5 Pre-Vocational Studies (PVS))",
+    "category": "Pre-Vocational Studies (PVS)",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to name soil types and ways to keep soil fertile, describe the care of farm animals, maintain clothing, and prepare a simple balanced meal.",
+    "funFact": "📌 Key Memory Rule: Loamy soil is best for crops; manure and crop rotation keep soil fertile.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Soil types: sandy (large particles, drains fast), clay (fine particles, holds water), loamy (a mix — best for farming).\n• Soil fertility: the ability of soil to supply nutrients to plants.\n• Manure: decayed plant and animal waste used to enrich soil.\n• Animal husbandry: rearing and caring for farm animals.\n• Balanced diet: food containing carbohydrates, proteins, fats and oils, vitamins, minerals and water in the right amounts."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Keeping soil fertile:\n• Add manure or compost and fertilisers (NPK).\n• Crop rotation: grow different crops on the same land in turns.\n• Fallowing: let land rest for some years.\n\nExample 1: Which soil type is best for most crops? Loamy soil.\n\nAnimal husbandry basics:\n• Provide clean housing, feed and water.\n• Vaccinate and deworm animals; separate sick animals.\n\nClothing maintenance: wash with soap, rinse well, dry in the sun, iron with the correct heat, mend torn clothes, and store in a dry place.\n\nMeal preparation (balanced meal example — jollof rice, chicken and vegetables):\n• Rice: carbohydrate. Chicken: protein. Vegetables: vitamins and minerals. Oil: fat.\n\nExample 2: Which food class does beans belong to? Protein."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Sandy drains fast, clay holds water, loamy is best.\n• Manure, compost and crop rotation keep soil fertile.\n• Healthy animals need shelter, feed, water and vaccines.\n• A balanced meal contains all the food classes."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name the three main soil types.\nSolution: Sandy, clay and loamy.\n\nQuestion 2: Give two ways of maintaining soil fertility.\nSolution: Adding manure and crop rotation.\n\nQuestion 3: Which food class does yam belong to?\nSolution: Carbohydrate."
+      }
+    ],
+    "relatedTopics": [
+      "Crops & Farm Tools",
+      "Kitchen Equipment",
+      "Food Nutrients"
+    ],
+    "quiz": [
+      {
+        "question": "Which soil type is best for farming?",
+        "options": [
+          "Sandy",
+          "Clay",
+          "Loamy",
+          "Rocky"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Loamy soil holds enough water and nutrients and drains well.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Beans is a source of…",
+        "options": [
+          "Carbohydrate",
+          "Protein",
+          "Fat",
+          "Vitamin only"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Beans are rich in protein.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Growing different crops on the same land in turns is called…",
+        "options": [
+          "Fallowing",
+          "Crop rotation",
+          "Erosion",
+          "Mulching"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Crop rotation keeps soil fertile and reduces pests.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

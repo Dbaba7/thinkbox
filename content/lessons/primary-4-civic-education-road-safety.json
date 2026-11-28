@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 civic education road safety",
+  "query": "Primary 4 Civic Education Road Safety",
+  "grade": 4,
+  "subject": "National Values Education (NVE)",
+  "lessonTitle": "Social & Civic Studies",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.616Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Social & Civic Studies (Primary 4 National Values Education (NVE))",
+    "category": "National Values Education (NVE)",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain community values, state the civic duties of citizens, read common road signs, and cross the road safely.",
+    "funFact": "📌 Key Memory Rule: Before crossing: STOP at the kerb, LOOK right, left, then right again, LISTEN, and cross when the road is clear.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Values: beliefs about what is good and right, e.g. honesty, respect, hard work.\n• Civic duty: what a citizen should do for the country — obey laws, pay taxes, vote (adults), keep the environment clean.\n• Highway Code: rules for all road users.\n• Road signs: pictures and shapes that give road users instructions or warnings.\n• Zebra crossing: black-and-white stripes where pedestrians cross."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Community values: honesty, respect for elders, cooperation, hard work, tolerance of other people's religion and culture.\n\nExample 1: Ngozi finds a purse in class and gives it to the teacher. Which value did she show? Honesty.\n\nRoad signs (shapes and colours):\n• Red circle: something you must not do (e.g. No Entry).\n• Red triangle: warning (e.g. school ahead, pedestrian crossing).\n• Blue circle: an instruction you must follow.\n• Traffic lights: red = stop, amber = get ready, green = go.\n\nExample 2: What should a pedestrian do when the traffic light shows red for vehicles?\n• Cross carefully at the crossing, still looking both ways.\n\nSafe habits:\n• Use pedestrian bridges and zebra crossings.\n• Walk facing oncoming traffic where there is no walkway.\n• Never play on the road; wear a seat belt in a car."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Good citizens are honest, respectful and law-abiding.\n• Red circle = must not; red triangle = warning; blue circle = must do.\n• Use zebra crossings and pedestrian bridges.\n• Stop, look, listen, then cross."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Give two civic duties of a citizen.\nSolution: Obeying the law and keeping the environment clean.\n\nQuestion 2: What does the amber traffic light mean?\nSolution: Get ready to stop (or go).\n\nQuestion 3: Where should pedestrians cross a busy road?\nSolution: At a zebra crossing or using a pedestrian bridge."
+      }
+    ],
+    "relatedTopics": [
+      "National Symbols",
+      "Rights & Duties",
+      "Community Helpers"
+    ],
+    "quiz": [
+      {
+        "question": "What does a red traffic light mean for vehicles?",
+        "options": [
+          "Go",
+          "Stop",
+          "Speed up",
+          "Turn left"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Red means stop.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which of these is a civic duty?",
+        "options": [
+          "Littering",
+          "Obeying laws",
+          "Fighting",
+          "Breaking rules"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Obeying laws is a duty of every citizen.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What shape and colour is a warning sign?",
+        "options": [
+          "Blue circle",
+          "Red triangle",
+          "Green square",
+          "Yellow star"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Warning signs are red triangles.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

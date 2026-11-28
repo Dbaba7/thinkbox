@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 mathematics geometry probability",
+  "query": "Primary 6 Mathematics Geometry Probability",
+  "grade": 6,
+  "subject": "Mathematics",
+  "lessonTitle": "Geometry & Probability",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.637Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Geometry & Probability (Primary 6 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to find the area of composite shapes and triangles, calculate the volume of cubes, cuboids and cylinders, measure angles, find the average of a set of numbers, and calculate simple probability.",
+    "funFact": "📌 Key Memory Rule: Area of a triangle = ½ × base × height. Average = sum ÷ number of items. Probability = favourable outcomes ÷ total outcomes.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Composite shape: a shape made of two or more simple shapes.\n• Area of triangle = ½ × base × height.\n• Volume of cylinder = π × r² × h (use π = 22/7).\n• Protractor: an instrument for measuring angles in degrees.\n• Average (mean): the total divided by the number of items.\n• Probability: how likely something is to happen, from 0 (impossible) to 1 (certain)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (composite): An L-shape is made of a 6 m × 4 m rectangle and a 3 m × 2 m rectangle.\n• Area = 24 + 6 = 30 m².\n\nExample 2 (triangle): Base 10 cm, height 6 cm. Area = ½ × 10 × 6 = 30 cm².\n\nExample 3 (cylinder): Radius 7 cm, height 10 cm.\n• V = 22/7 × 7 × 7 × 10 = 22 × 7 × 10 = 1,540 cm³.\n\nExample 4 (average): Scores 12, 15, 9, 14. Sum = 50. Average = 50 ÷ 4 = 12.5.\n\nExample 5 (probability): A bag has 3 red and 5 blue balls. P(red) = 3/8.\n\nExample 6 (die): P(rolling an even number) = 3/6 = 1/2 (2, 4 and 6)."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Split composite shapes into rectangles and triangles, then add.\n• Remember the ½ in the triangle formula.\n• Angles on a straight line add up to 180°; angles in a triangle add up to 180°.\n• Probability is never more than 1."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Find the area of a triangle with base 8 m and height 5 m.\nSolution: ½ × 8 × 5 = 20 m².\n\nQuestion 2: Find the average of 20, 25, 30, 25.\nSolution: Sum 100 ÷ 4 = 25.\n\nQuestion 3: A box has 2 green and 8 yellow pens. Find the probability of picking a green pen.\nSolution: 2/10 = 1/5."
+      }
+    ],
+    "relatedTopics": [
+      "Decimals & Percentages",
+      "Pre-Algebra",
+      "Volume"
+    ],
+    "quiz": [
+      {
+        "question": "What is the area of a triangle with base 12 cm and height 5 cm?",
+        "options": [
+          "60 cm²",
+          "30 cm²",
+          "17 cm²",
+          "120 cm²"
+        ],
+        "correctAnswer": 1,
+        "explanation": "½ × 12 × 5 = 30 cm².",
+        "difficulty": "medium"
+      },
+      {
+        "question": "What is the average of 4, 8 and 12?",
+        "options": [
+          "6",
+          "8",
+          "12",
+          "24"
+        ],
+        "correctAnswer": 1,
+        "explanation": "(4 + 8 + 12) ÷ 3 = 24 ÷ 3 = 8.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "A die is rolled. What is the probability of getting a 6?",
+        "options": [
+          "1/2",
+          "1/3",
+          "1/6",
+          "6"
+        ],
+        "correctAnswer": 2,
+        "explanation": "One favourable outcome out of six: 1/6.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

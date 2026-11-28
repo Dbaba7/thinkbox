@@ -1,0 +1,84 @@
+{
+  "key": "ss 2 government electoral systems pre-colonial nigeria",
+  "query": "SS 2 Government Electoral Systems Pre-colonial Nigeria",
+  "grade": 11,
+  "subject": "Government (Humanities)",
+  "lessonTitle": "Systems & Colonial History",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.695Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Systems & Colonial History (SS 2 Government (Humanities))",
+    "category": "Government (Humanities)",
+    "gradeLabel": "Grade 11 (SS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to compare electoral systems, explain the roles of political parties and pressure groups, describe the civil service, and outline the pre-colonial political systems of the Hausa-Fulani, Yoruba and Igbo.",
+    "funFact": "📌 Key Memory Rule: Pre-colonial systems: Hausa-Fulani — centralised (Emir); Yoruba — centralised with checks (Oba and Oyomesi); Igbo — decentralised (council of elders).",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Electoral system: the method of converting votes into seats — simple majority (first-past-the-post), absolute majority, proportional representation.\n• Franchise (suffrage): the right to vote; universal adult suffrage gives it to all adults.\n• Political party: an organised group seeking to win power through elections.\n• Pressure group: an organised group that influences government policy without seeking power (NLC, ASUU, NBA).\n• Civil service: the body of permanent officials who implement government policy — anonymous, neutral and permanent."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Pre-colonial political systems:\n• Hausa-Fulani: Emir as political and religious head; officials such as the Waziri (chief adviser), Galadima and Madawaki; Sharia law; centralised and autocratic.\n• Yoruba (Oyo Empire): the Alaafin (Oba) checked by the Oyomesi (council led by the Bashorun); the Ogboni society checked the Oyomesi; the Aare Ona Kakanfo led the army.\n• Igbo: acephalous (no central king in most communities) — governed by the council of elders (Amala), age grades, the Umunna, Ofo title holders and the Ozo society; direct democracy.\n\nExample 1: Which body could ask the Alaafin to commit suicide if he became tyrannical? The Oyomesi.\n\nExample 2: Why was indirect rule more successful in the North? An existing centralised system with Emirs who collected taxes.\n\nElectoral bodies: INEC; registration of voters; secret ballot; electoral malpractices (rigging, vote buying) undermine democracy."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• First-past-the-post: the candidate with the most votes wins.\n• Parties seek power; pressure groups seek influence.\n• Civil servants are neutral, anonymous and permanent.\n• The Igbo system was decentralised and democratic."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name two pressure groups in Nigeria.\nSolution: The Nigeria Labour Congress (NLC) and ASUU (also NBA, NMA).\n\nQuestion 2: Who checked the powers of the Alaafin?\nSolution: The Oyomesi.\n\nQuestion 3: State two features of the civil service.\nSolution: Neutrality and permanence (also anonymity, hierarchy)."
+      }
+    ],
+    "relatedTopics": [
+      "Constitutional History & Foreign Policy",
+      "Sovereignty & Democracy",
+      "Federalism"
+    ],
+    "quiz": [
+      {
+        "question": "Which pre-colonial system was largely decentralised?",
+        "options": [
+          "Hausa-Fulani",
+          "Yoruba",
+          "Igbo",
+          "Benin"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Most Igbo communities had no central king.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "A group that influences policy without seeking power is a…",
+        "options": [
+          "Political party",
+          "Pressure group",
+          "Civil service",
+          "Cabinet"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Pressure groups lobby; they do not contest elections.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "The chief adviser to the Emir was the…",
+        "options": [
+          "Bashorun",
+          "Waziri",
+          "Ozo",
+          "Alaafin"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Waziri was the Emir's chief adviser.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

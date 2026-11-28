@@ -1,0 +1,84 @@
+{
+  "key": "jss 1 mathematics algebra linear equations",
+  "query": "JSS 1 Mathematics Algebra Linear Equations",
+  "grade": 7,
+  "subject": "Mathematics",
+  "lessonTitle": "Algebra & Equations",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.652Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Algebra & Equations (JSS 1 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 7 (JSS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to simplify algebraic expressions by collecting like terms, substitute values into expressions, and solve simple linear equations including those with brackets.",
+    "funFact": "📌 Key Memory Rule: Only like terms can be added or subtracted (3x + 2x = 5x, but 3x + 2y stays as it is). Balance the equation: same operation on both sides.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Term: a number, letter or product of both (5, x, 3y, 4ab).\n• Like terms: terms with exactly the same letters and powers (2x and 7x; 3ab and −ab).\n• Coefficient: the number in front of a letter (in 6x the coefficient is 6).\n• Expression: a collection of terms (4x + 3y − 2).\n• Linear equation: an equation where the highest power of the unknown is 1 (2x + 3 = 11).\n• Substitution: replacing letters with numbers."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (simplify): 5a + 3b − 2a + 4b = (5a − 2a) + (3b + 4b) = 3a + 7b.\n\nExample 2 (expand): 3(2x − 5) = 6x − 15.\n\nExample 3 (substitute): If x = 2 and y = −3, find 4x − 2y.\n• 4(2) − 2(−3) = 8 + 6 = 14.\n\nExample 4 (solve): 5x − 7 = 18\n• Add 7: 5x = 25. Divide by 5: x = 5. Check: 5(5) − 7 = 18 ✓\n\nExample 5 (brackets): 3(x + 2) = 2x + 11\n• 3x + 6 = 2x + 11 → 3x − 2x = 11 − 6 → x = 5.\n\nExample 6 (word problem): The sum of a number and twice the number is 36. Find it.\n• x + 2x = 36 → 3x = 36 → x = 12."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Collect like terms; keep the sign in front of each term.\n• Expand brackets before collecting terms.\n• Move letter terms to one side and numbers to the other, changing the sign when moving across.\n• Always check by substituting your answer."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Simplify 7p − 3q + 2p + 5q.\nSolution: 9p + 2q.\n\nQuestion 2: Solve 4(x − 3) = 20.\nSolution: 4x − 12 = 20 → 4x = 32 → x = 8.\n\nQuestion 3: Solve 7y + 4 = 3y + 24.\nSolution: 4y = 20 → y = 5."
+      }
+    ],
+    "relatedTopics": [
+      "Geometry & Statistics",
+      "Directed Numbers",
+      "Factorization"
+    ],
+    "quiz": [
+      {
+        "question": "Simplify: 6m + 2n − 4m + n",
+        "options": [
+          "2m + 3n",
+          "10m + 3n",
+          "2m + n",
+          "2m − 3n"
+        ],
+        "correctAnswer": 0,
+        "explanation": "6m − 4m = 2m; 2n + n = 3n.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Solve: 3x + 5 = 26",
+        "options": [
+          "x = 9",
+          "x = 7",
+          "x = 21",
+          "x = 31/3"
+        ],
+        "correctAnswer": 1,
+        "explanation": "3x = 21, so x = 7.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Solve: 2(x + 4) = x + 15",
+        "options": [
+          "x = 7",
+          "x = 11",
+          "x = 19",
+          "x = 4"
+        ],
+        "correctAnswer": 0,
+        "explanation": "2x + 8 = x + 15 → x = 7.",
+        "difficulty": "hard"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 technology computer devices",
+  "query": "Primary 4 Technology Computer Devices",
+  "grade": 4,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Technology & ICT",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.614Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Technology & ICT (Primary 4 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to care for simple tools, classify computer devices as input or output, and follow digital safety rules.",
+    "funFact": "📌 Key Memory Rule: Input devices send information INTO the computer; output devices bring information OUT.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Tool: an object that helps us do work, e.g. hammer, cutlass, screwdriver.\n• Maintenance: keeping tools in good condition.\n• Input device: sends data into a computer — keyboard, mouse, scanner, microphone, webcam.\n• Output device: shows or gives out results — monitor, printer, speakers, projector.\n• Digital safety: staying safe when using computers and the internet."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Caring for simple tools:\n• Clean tools after use; oil metal parts to prevent rust.\n• Store sharp tools safely, pointing downwards, out of reach of small children.\n• Sharpen blades with care and repair broken handles.\n\nExample 1: Why do we oil a hoe after use? To stop it from rusting.\n\nInput or output?\n• Scanner → input (sends pictures in).\n• Printer → output (prints results on paper).\n• Microphone → input; speakers → output.\n\nExample 2: A teacher uses a projector to show a lesson. Is it input or output? Output.\n\nDigital safety rules:\n• Never share passwords, home address or phone number online.\n• Tell a trusted adult if something online makes you uncomfortable.\n• Do not open messages from strangers."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Clean, oil and store tools safely.\n• Keyboard, mouse, scanner, microphone = input.\n• Monitor, printer, speakers, projector = output.\n• Keep personal information private online."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name two input devices.\nSolution: Keyboard and mouse (also scanner, microphone).\n\nQuestion 2: Is a printer an input or output device?\nSolution: Output.\n\nQuestion 3: Give one rule for staying safe online.\nSolution: Never share your password or home address with strangers."
+      }
+    ],
+    "relatedTopics": [
+      "Simple Machines",
+      "Computer Hardware",
+      "Online Safety"
+    ],
+    "quiz": [
+      {
+        "question": "Which is an output device?",
+        "options": [
+          "Keyboard",
+          "Mouse",
+          "Printer",
+          "Scanner"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A printer gives out information on paper.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Why do we oil metal tools?",
+        "options": [
+          "To make them shiny only",
+          "To prevent rust",
+          "To make them heavy",
+          "To change colour"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Oil keeps air and water away, preventing rust.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What should you do if a stranger online asks for your address?",
+        "options": [
+          "Give it",
+          "Ignore it and tell a trusted adult",
+          "Send a photo",
+          "Ask for theirs"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Never share personal details; tell a trusted adult.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

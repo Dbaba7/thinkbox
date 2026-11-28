@@ -1,0 +1,84 @@
+{
+  "key": "primary 3 mathematics measurement",
+  "query": "Primary 3 Mathematics Measurement",
+  "grade": 3,
+  "subject": "Mathematics",
+  "lessonTitle": "Measurement & Statistics",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.596Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Measurement & Statistics (Primary 3 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 3 (Primary 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to name the units for length, mass and capacity, choose the right unit for an object, change metres to centimetres, and read a simple bar chart.",
+    "funFact": "📌 Key Memory Rule: Length is measured in metres (m) and centimetres (cm), mass in kilograms (kg) and grams (g), capacity in litres (l). 1 m = 100 cm, 1 kg = 1,000 g, 1 l = 1,000 ml.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Length: how long, wide or tall something is. Units: centimetre (cm), metre (m).\n• Mass: how heavy something is. Units: gram (g), kilogram (kg).\n• Capacity: how much liquid a container can hold. Units: millilitre (ml), litre (l).\n• Bar chart: a picture of information that uses bars of different heights to compare numbers."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Choosing the right unit:\n• A pencil is measured in centimetres (about 15 cm).\n• A football field is measured in metres (about 100 m).\n• A bag of rice is weighed in kilograms (50 kg).\n• A bottle of water holds 75 cl or 0.75 l.\n\nExample 1: Change 3 m to centimetres.\n• 1 m = 100 cm, so 3 m = 3 × 100 = 300 cm.\n\nExample 2: Mama bought 2 kg of beans and 500 g of salt. How many grams is that altogether?\n• 2 kg = 2,000 g. Total = 2,000 g + 500 g = 2,500 g.\n\nReading a bar chart: A class counted fruits sold — Oranges 8, Mangoes 5, Bananas 10. The tallest bar is Bananas, so bananas sold the most."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Use cm for small things, m for long distances.\n• Use g for light things, kg for heavy things.\n• Use ml for small amounts of liquid, l for big amounts.\n• Always write the unit after your answer (5 m, not just 5).\n• On a bar chart, the tallest bar shows the biggest number."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Change 4 m into centimetres.\nSolution: 4 × 100 = 400 cm.\n\nQuestion 2: A bucket holds 10 l. How many millilitres is that?\nSolution: 10 × 1,000 = 10,000 ml.\n\nQuestion 3: A bar chart shows Red cars 6, Blue cars 9, White cars 4. Which colour has the most cars and by how many more than white?\nSolution: Blue has the most (9). 9 − 4 = 5 more than white."
+      }
+    ],
+    "relatedTopics": [
+      "Place Value & Numeration",
+      "Basic Operations",
+      "Fractions & Geometry"
+    ],
+    "quiz": [
+      {
+        "question": "Which unit is best for measuring the mass of a bag of rice?",
+        "options": [
+          "Centimetre",
+          "Kilogram",
+          "Litre",
+          "Metre"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Mass (how heavy) is measured in kilograms for heavy things like a bag of rice.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "How many centimetres are in 5 metres?",
+        "options": [
+          "50 cm",
+          "500 cm",
+          "5,000 cm",
+          "15 cm"
+        ],
+        "correctAnswer": 1,
+        "explanation": "1 m = 100 cm, so 5 × 100 = 500 cm.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "A jug holds 2 l. How many millilitres is that?",
+        "options": [
+          "200 ml",
+          "20 ml",
+          "2,000 ml",
+          "20,000 ml"
+        ],
+        "correctAnswer": 2,
+        "explanation": "1 l = 1,000 ml, so 2 l = 2,000 ml.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

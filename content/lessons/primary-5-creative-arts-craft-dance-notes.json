@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 creative arts craft dance notes",
+  "query": "Primary 5 Creative Arts Craft Dance Notes",
+  "grade": 5,
+  "subject": "Cultural & Creative Arts (CCA)",
+  "lessonTitle": "Visual Arts & Music",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.633Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Visual Arts & Music (Primary 5 Cultural & Creative Arts (CCA))",
+    "category": "Cultural & Creative Arts (CCA)",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to make a simple craft item, design motifs, name traditional Nigerian dances, and read basic musical notes and their time values.",
+    "funFact": "📌 Key Memory Rule: Semibreve = 4 beats, minim = 2 beats, crotchet = 1 beat, quaver = ½ beat.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Craft: making useful items by hand — basket weaving, bead-making, raffia work, paper craft.\n• Motif design: creating a single decorative shape used in patterns.\n• Traditional dance: dances that belong to a people's culture.\n• Musical notes: symbols that show the length (value) of a sound.\n• Stave: five lines on which music is written."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Making a paper basket:\n1. Cut strips of cardboard. 2. Weave them over and under. 3. Fold up the sides and glue the edges. 4. Decorate with motifs.\n\nTraditional dances of Nigeria:\n• Atilogwu (Igbo) — energetic and acrobatic.\n• Bata (Yoruba) — performed to bata drums.\n• Koroso (Hausa/Fulani) and Swange (Tiv).\n\nExample 1: Which dance is known for acrobatic jumps? Atilogwu.\n\nNote values:\n• Semibreve (whole note) = 4 beats.\n• Minim (half note) = 2 beats.\n• Crotchet (quarter note) = 1 beat.\n• Quaver (eighth note) = ½ beat.\n\nExample 2: How many crotchets equal one minim? 2.\nExample 3: How many beats do two minims and one crotchet make? 2 + 2 + 1 = 5 beats."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Crafts use local materials like raffia, beads, clay and fabric.\n• Atilogwu, Bata, Koroso and Swange are Nigerian dances.\n• Semibreve 4, minim 2, crotchet 1, quaver ½.\n• Music is written on a stave of five lines."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: How many beats does a semibreve have?\nSolution: 4 beats.\n\nQuestion 2: Name two traditional Nigerian dances.\nSolution: Atilogwu and Bata (also Koroso, Swange).\n\nQuestion 3: How many quavers make one crotchet?\nSolution: 2."
+      }
+    ],
+    "relatedTopics": [
+      "Pattern Designing",
+      "Traditional Instruments",
+      "Drama"
+    ],
+    "quiz": [
+      {
+        "question": "How many beats does a minim have?",
+        "options": [
+          "1",
+          "2",
+          "4",
+          "½"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A minim (half note) lasts 2 beats.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which dance is from the Igbo people?",
+        "options": [
+          "Bata",
+          "Atilogwu",
+          "Koroso",
+          "Swange"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Atilogwu is an Igbo acrobatic dance.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "How many crotchets equal one semibreve?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "8"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A semibreve = 4 beats = 4 crotchets.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

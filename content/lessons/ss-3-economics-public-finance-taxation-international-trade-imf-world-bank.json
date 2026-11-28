@@ -1,0 +1,84 @@
+{
+  "key": "ss 3 economics public finance taxation international trade imf world bank",
+  "query": "SS 3 Economics Public Finance Taxation International Trade IMF World Bank",
+  "grade": 12,
+  "subject": "Economics (Commercial / Humanities)",
+  "lessonTitle": "Public Finance & Global Economy",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.700Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Public Finance & Global Economy (SS 3 Economics (Commercial / Humanities))",
+    "category": "Economics (Commercial / Humanities)",
+    "gradeLabel": "Grade 12 (SS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain public finance and taxation, describe types of budgets, apply the principle of comparative advantage, explain the balance of payments, discuss economic planning, and describe the roles of the IMF and World Bank.",
+    "funFact": "📌 Key Memory Rule: Trade according to comparative advantage: specialise in the good with the LOWER opportunity cost.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Public finance: how government raises revenue, spends and borrows.\n• Direct tax: paid directly by the person taxed (personal income tax, company income tax).\n• Indirect tax: levied on goods and services and passed to consumers (VAT, customs and excise duties).\n• Tax types by rate: progressive (rate rises with income), proportional (same rate), regressive (higher burden on lower incomes).\n• Budget: estimate of revenue and expenditure — balanced, surplus or deficit.\n• Balance of payments (BOP): a record of a country's transactions with the rest of the world (current, capital and financial accounts)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Canons of taxation (Adam Smith): equity, certainty, convenience, economy.\n\nExample 1 (budget): Revenue ₦12 trillion, expenditure ₦15 trillion → deficit budget of ₦3 trillion (financed by borrowing).\n\nComparative advantage example: Nigeria produces 10 units of cocoa or 5 of cars; Japan produces 4 cocoa or 8 cars.\n• Opportunity cost of 1 cocoa: Nigeria 0.5 car; Japan 2 cars → Nigeria specialises in cocoa.\n• Opportunity cost of 1 car: Nigeria 2 cocoa; Japan 0.5 cocoa → Japan specialises in cars.\n\nCorrecting a BOP deficit: increase exports, restrict imports (tariffs, quotas), devaluation, borrowing from the IMF.\n\nEconomic planning in Nigeria: National Development Plans (1962–68 onwards), Vision 20:2020, Economic Recovery and Growth Plan (2017).\n\nInternational institutions:\n• IMF: helps countries with balance-of-payments problems, provides short-term loans and promotes exchange-rate stability.\n• World Bank (IBRD): long-term loans for development projects (roads, power, education)."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• VAT is indirect; income tax is direct.\n• A deficit budget spends more than it earns.\n• Specialise where the opportunity cost is lower.\n• IMF: short-term BOP support; World Bank: long-term development loans."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Give two examples of indirect taxes.\nSolution: VAT and customs duties (also excise duties).\n\nQuestion 2: What is a progressive tax?\nSolution: A tax whose rate increases as income increases.\n\nQuestion 3: State one function of the World Bank.\nSolution: Providing long-term loans for development projects."
+      }
+    ],
+    "relatedTopics": [
+      "Market Structures & Banking",
+      "Scarcity & Demand",
+      "Accounting"
+    ],
+    "quiz": [
+      {
+        "question": "VAT is an example of…",
+        "options": [
+          "Direct tax",
+          "Indirect tax",
+          "Poll tax",
+          "Capital tax"
+        ],
+        "correctAnswer": 1,
+        "explanation": "VAT is charged on goods and services and passed to consumers.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "When expenditure exceeds revenue, the budget is…",
+        "options": [
+          "Surplus",
+          "Balanced",
+          "Deficit",
+          "Neutral"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Spending more than revenue is a deficit budget.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which institution mainly gives short-term balance-of-payments support?",
+        "options": [
+          "World Bank",
+          "IMF",
+          "ECOWAS",
+          "CBN"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The IMF supports countries with BOP problems.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "key": "jss 3 mathematics trigonometry circle geometry compound interest",
+  "query": "JSS 3 Mathematics Trigonometry Circle Geometry Compound Interest",
+  "grade": 9,
+  "subject": "Mathematics",
+  "lessonTitle": "Trigonometry & Finance",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.671Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Trigonometry & Finance (JSS 3 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 9 (JSS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to use sine, cosine and tangent in right-angled triangles, apply basic circle facts, calculate simple and compound interest, and find the mean, median and mode of data.",
+    "funFact": "📌 Key Memory Rule: SOH CAH TOA: sin = Opposite/Hypotenuse, cos = Adjacent/Hypotenuse, tan = Opposite/Adjacent. Compound amount A = P(1 + r/100)ⁿ.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Opposite: side facing the angle. Adjacent: side next to the angle (not the hypotenuse).\n• Circle parts: radius, diameter (2r), chord, arc, sector, tangent.\n• Angle in a semicircle = 90°; angle at the centre = twice the angle at the circumference.\n• Simple interest: I = PRT/100. Compound interest: interest is added to the principal each year.\n• Mean = sum ÷ number. Median = middle value when arranged. Mode = most frequent value."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1: In a right triangle, the angle is 30° and the hypotenuse is 10 cm. Find the opposite side.\n• sin 30° = 0.5 → opposite = 10 × 0.5 = 5 cm.\n\nExample 2: Opposite = 4, adjacent = 4. tan θ = 1 → θ = 45°.\n\nExample 3 (circle): The angle at the circumference is 35°. The angle at the centre on the same arc = 70°.\n\nExample 4 (simple interest): ₦20,000 at 5% for 3 years: I = 20,000 × 5 × 3 / 100 = ₦3,000.\n\nExample 5 (compound interest): ₦10,000 at 10% for 2 years.\n• Year 1: 10,000 + 1,000 = 11,000. Year 2: 11,000 + 1,100 = 12,100. CI = ₦2,100.\n• Check: 10,000 × 1.1² = 12,100 ✓\n\nExample 6 (statistics): 3, 7, 7, 8, 10. Mean = 35/5 = 7; median = 7; mode = 7."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Label opposite, adjacent and hypotenuse before choosing a ratio.\n• Compound interest earns \"interest on interest\" and grows faster than simple interest.\n• Arrange data in order before finding the median.\n• The angle in a semicircle is always 90°."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: cos 60° = 0.5. The hypotenuse is 12 cm. Find the adjacent side.\nSolution: 12 × 0.5 = 6 cm.\n\nQuestion 2: Find the compound interest on ₦5,000 at 20% for 2 years.\nSolution: 5,000 × 1.2² = 7,200 → CI = ₦2,200.\n\nQuestion 3: Find the median of 9, 2, 6, 4, 7.\nSolution: Arranged: 2, 4, 6, 7, 9 → median = 6."
+      }
+    ],
+    "relatedTopics": [
+      "Simultaneous & Quadratic Equations",
+      "Pythagoras",
+      "Statistics"
+    ],
+    "quiz": [
+      {
+        "question": "Which ratio is Opposite/Hypotenuse?",
+        "options": [
+          "Sine",
+          "Cosine",
+          "Tangent",
+          "Secant"
+        ],
+        "correctAnswer": 0,
+        "explanation": "SOH: sin = O/H.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "₦1,000 at 10% compound interest for 2 years amounts to…",
+        "options": [
+          "₦1,200",
+          "₦1,210",
+          "₦1,100",
+          "₦1,020"
+        ],
+        "correctAnswer": 1,
+        "explanation": "1,000 × 1.1² = ₦1,210.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "What is the mode of 2, 4, 4, 5, 6, 4, 7?",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctAnswer": 0,
+        "explanation": "4 appears most often (three times).",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

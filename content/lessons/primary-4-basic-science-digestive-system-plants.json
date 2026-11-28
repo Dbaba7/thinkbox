@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 basic science digestive system plants",
+  "query": "Primary 4 Basic Science Digestive System Plants",
+  "grade": 4,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Basic Science",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.613Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Basic Science (Primary 4 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to trace the path of food through the digestive system, classify plants as flowering and non-flowering, and explain why a clean environment keeps us healthy.",
+    "funFact": "📌 Key Memory Rule: Food travels: mouth → gullet (oesophagus) → stomach → small intestine → large intestine → anus.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Digestion: breaking food down into tiny parts the body can use.\n• Digestive system: the organs that digest food.\n• Oesophagus (gullet): the tube from the mouth to the stomach.\n• Small intestine: where digested food is absorbed into the blood.\n• Flowering plants: produce flowers and seeds (mango, maize, hibiscus).\n• Non-flowering plants: do not produce flowers (ferns, mosses)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "The digestive journey:\n1. Mouth: teeth chew food; saliva softens it.\n2. Oesophagus: pushes food down to the stomach.\n3. Stomach: churns food with digestive juices.\n4. Small intestine: absorbs nutrients into the blood.\n5. Large intestine: absorbs water; waste leaves through the anus.\n\nExample 1: Where are nutrients absorbed into the blood?\n• In the small intestine.\n\nClassifying plants:\n• Flowering: mango, orange, sunflower, maize.\n• Non-flowering: fern, moss.\n\nExample 2: Is a fern flowering or non-flowering? Non-flowering — it reproduces by spores.\n\nEnvironmental cleanliness: dirty surroundings attract flies and mosquitoes, which spread diseases such as cholera and malaria."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Chew food well — digestion starts in the mouth.\n• The stomach mixes food with juices; the small intestine absorbs nutrients.\n• Flowering plants make seeds; ferns and mosses do not.\n• A clean environment prevents diseases."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name the organ that carries food from the mouth to the stomach.\nSolution: The oesophagus (gullet).\n\nQuestion 2: Give two examples of flowering plants.\nSolution: Mango and maize (also hibiscus, orange).\n\nQuestion 3: What is the main job of the large intestine?\nSolution: To absorb water from undigested food and form waste."
+      }
+    ],
+    "relatedTopics": [
+      "Healthy Eating",
+      "Parts of a Plant",
+      "Living Things"
+    ],
+    "quiz": [
+      {
+        "question": "Where does digestion begin?",
+        "options": [
+          "Stomach",
+          "Mouth",
+          "Small intestine",
+          "Anus"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Chewing and saliva begin digestion in the mouth.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Where are most nutrients absorbed into the blood?",
+        "options": [
+          "Mouth",
+          "Oesophagus",
+          "Small intestine",
+          "Large intestine"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The small intestine absorbs digested nutrients.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Which is a non-flowering plant?",
+        "options": [
+          "Mango",
+          "Maize",
+          "Fern",
+          "Hibiscus"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Ferns reproduce by spores, not flowers.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

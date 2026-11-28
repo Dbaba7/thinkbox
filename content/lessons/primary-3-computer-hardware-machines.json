@@ -1,0 +1,86 @@
+{
+  "key": "primary 3 computer hardware machines",
+  "query": "Primary 3 Computer Hardware Machines",
+  "grade": 3,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Basic Technology & ICT",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.600Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Basic Technology & ICT (Primary 3 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 3 (Primary 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain what a simple machine is, give examples of levers and pulleys at home, and name the main parts of a computer (mouse, keyboard, monitor, system unit) and what each does.",
+    "funFact": "📌 Key Memory Rule: Simple machines make work easier. Computer hardware is any part of a computer you can touch.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Machine: a tool that makes work easier.\n• Lever: a bar that turns on a point called a fulcrum, e.g. see-saw, bottle opener, scissors.\n• Pulley: a wheel with a rope used to lift loads, e.g. lifting a bucket from a well.\n• Hardware: the physical parts of a computer.\n• Mouse: used to point and click. Keyboard: used to type letters and numbers.\n• Monitor: the screen that shows information. System unit: the box that holds the computer's \"brain\" (CPU)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Simple machines at home and school:\n• A see-saw is a lever — the middle support is the fulcrum.\n• A bottle opener is a lever that helps lift a bottle cap.\n• Raising the national flag uses a pulley at the top of the pole.\n\nExample 1: Why is it easier to draw water with a pulley than with your hands alone?\n• The pulley lets you pull down instead of lifting up, using your body weight to help.\n\nParts of a computer:\n• Input devices (send information in): keyboard, mouse.\n• Output devices (show information out): monitor, printer, speakers.\n• The system unit processes the information.\n\nExample 2: Sade types her name and it appears on the screen. Which parts did she use?\n• The keyboard (input) and the monitor (output)."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Levers have a fulcrum (turning point), load and effort.\n• Pulleys use a wheel and rope to lift things.\n• Keyboard and mouse are input devices.\n• Monitor and printer are output devices.\n• Always handle computers with clean, dry hands."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name two levers you can find at home.\nSolution: Scissors and a bottle opener (also a see-saw, wheelbarrow).\n\nQuestion 2: Which part of the computer shows pictures and words?\nSolution: The monitor.\n\nQuestion 3: Is a mouse an input or an output device?\nSolution: Input — it sends your clicks and movements into the computer."
+      }
+    ],
+    "relatedTopics": [
+      "Computer Input & Output Devices",
+      "Living & Non-Living Things",
+      "Safety with Tools"
+    ],
+    "quiz": [
+      {
+        "question": "Which of these is a lever?",
+        "options": [
+          "A see-saw",
+          "A monitor",
+          "A ball",
+          "A rope"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A see-saw turns on a fulcrum in the middle, so it is a lever.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which part of a computer do you use to type letters?",
+        "options": [
+          "Monitor",
+          "Mouse",
+          "Keyboard",
+          "Speaker"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The keyboard is used to type letters and numbers.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which machine is used to lift the flag up a flagpole?",
+        "options": [
+          "Lever",
+          "Pulley",
+          "Wedge",
+          "Screw"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A pulley at the top of the pole lets you raise the flag by pulling the rope down.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  },
+  "reviewedAt": "2026-11-28T22:16:08.864Z",
+  "reviewNote": ""
+}

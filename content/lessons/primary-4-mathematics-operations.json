@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 mathematics operations",
+  "query": "Primary 4 Mathematics Operations",
+  "grade": 4,
+  "subject": "Mathematics",
+  "lessonTitle": "Operations & Numeration",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.607Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Operations & Numeration (Primary 4 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to add and subtract numbers up to 10,000, multiply 3-digit numbers by 2-digit numbers, and carry out long division with and without remainders.",
+    "funFact": "📌 Key Memory Rule: Line up digits by place value (units under units). In long division repeat: Divide, Multiply, Subtract, Bring down.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Sum: the answer to an addition.  • Difference: the answer to a subtraction.\n• Product: the answer to a multiplication.  • Quotient: the answer to a division.\n• Remainder: what is left over when a number does not divide exactly.\n• Dividend ÷ Divisor = Quotient (remainder)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (addition with carrying): 4,586 + 2,739\n• Units 6 + 9 = 15 → write 5, carry 1. Tens 8 + 3 + 1 = 12 → write 2, carry 1.\n• Hundreds 5 + 7 + 1 = 13 → write 3, carry 1. Thousands 4 + 2 + 1 = 7. Answer: 7,325.\n\nExample 2 (multiplication): 243 × 25\n• 243 × 5 = 1,215.  243 × 20 = 4,860.  1,215 + 4,860 = 6,075.\n\nExample 3 (long division): 864 ÷ 4\n• 8 ÷ 4 = 2. 6 ÷ 4 = 1 remainder 2. Bring down 4 → 24 ÷ 4 = 6. Answer: 216.\n\nExample 4 (with remainder): 157 ÷ 6\n• 15 ÷ 6 = 2 r 3. Bring down 7 → 37 ÷ 6 = 6 r 1. Answer: 26 remainder 1.\n• Check: 26 × 6 + 1 = 157 ✓"
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Always start adding and subtracting from the units column.\n• Multiply by the units digit first, then by the tens digit (remember the 0).\n• Check division by multiplying back: quotient × divisor + remainder = dividend.\n• Estimate first to see if your answer is sensible."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: 6,002 − 3,457\nSolution: Borrowing across the zeros gives 2,545. Check: 2,545 + 3,457 = 6,002.\n\nQuestion 2: 132 × 14\nSolution: 132 × 4 = 528; 132 × 10 = 1,320; total 1,848.\n\nQuestion 3: A school shares 950 exercise books equally among 8 classes. How many does each class get and how many are left?\nSolution: 950 ÷ 8 = 118 remainder 6. Each class gets 118; 6 are left."
+      }
+    ],
+    "relatedTopics": [
+      "Fractions & Measurement",
+      "Geometry & Data",
+      "Place Value"
+    ],
+    "quiz": [
+      {
+        "question": "What is 3,568 + 1,275?",
+        "options": [
+          "4,843",
+          "4,833",
+          "4,743",
+          "5,843"
+        ],
+        "correctAnswer": 0,
+        "explanation": "8+5=13 (write 3, carry 1); 6+7+1=14 (write 4, carry 1); 5+2+1=8; 3+1=4 → 4,843.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "What is 125 × 12?",
+        "options": [
+          "1,250",
+          "1,500",
+          "1,375",
+          "1,150"
+        ],
+        "correctAnswer": 1,
+        "explanation": "125 × 12 = 125 × 10 + 125 × 2 = 1,250 + 250 = 1,500.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "What is 95 ÷ 4?",
+        "options": [
+          "23 remainder 3",
+          "24 remainder 1",
+          "22 remainder 7",
+          "23 remainder 1"
+        ],
+        "correctAnswer": 0,
+        "explanation": "4 × 23 = 92 and 95 − 92 = 3, so 23 remainder 3.",
+        "difficulty": "hard"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

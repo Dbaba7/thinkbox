@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+/build
+next-env.d.ts
+*.tsbuildinfo
+
+# env files (copy .env.example to .env.local)
+.env*
+!.env.example
+
+# generated offline content (see README: npm run download:topic-images)
+/public/offline/topic-images/
+
+# logs / OS
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+.vercel

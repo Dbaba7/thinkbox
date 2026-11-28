@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 mathematics geometry data",
+  "query": "Primary 4 Mathematics Geometry Data",
+  "grade": 4,
+  "subject": "Mathematics",
+  "lessonTitle": "Geometry & Data",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.609Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Geometry & Data (Primary 4 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe the properties of 2D shapes, calculate the perimeter of squares, rectangles and triangles, collect data with tally marks, and draw a bar graph.",
+    "funFact": "📌 Key Memory Rule: Perimeter of a rectangle = 2 × (length + width). Perimeter of a square = 4 × side.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• 2D shape: a flat shape with length and width.\n• Square: 4 equal sides, 4 right angles.  • Rectangle: opposite sides equal, 4 right angles.\n• Triangle: 3 sides, 3 angles.  • Circle: round, no corners.\n• Perimeter: the distance around a shape.\n• Tally marks: lines used to count, grouped in fives (||||).\n• Bar graph: bars of different lengths showing data."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1: A rectangular garden is 12 m long and 7 m wide. Find its perimeter.\n• P = 2 × (12 + 7) = 2 × 19 = 38 m.\n\nExample 2: A square tile has a side of 9 cm. Find its perimeter.\n• P = 4 × 9 = 36 cm.\n\nExample 3 (data): Pupils' favourite fruits — Mango ||||  ||| (8), Orange |||| (5), Banana |||| | (6).\n• On the bar graph, draw bars of height 8, 5 and 6. Mango is the most popular.\n\nExample 4: A triangle has sides 5 cm, 7 cm and 8 cm. Perimeter = 5 + 7 + 8 = 20 cm."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Count sides and corners to name a shape.\n• Perimeter is measured in cm or m, not square units.\n• Tally marks are bundled in fives — four lines and one across.\n• A bar graph needs a title, labels and a sensible scale."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Find the perimeter of a rectangle 15 cm by 6 cm.\nSolution: 2 × (15 + 6) = 42 cm.\n\nQuestion 2: How many sides does a hexagon have?\nSolution: 6 sides.\n\nQuestion 3: What number is shown by these tally marks: ||||  ||||  ||?\nSolution: 5 + 5 + 2 = 12."
+      }
+    ],
+    "relatedTopics": [
+      "Operations & Numeration",
+      "Fractions & Measurement",
+      "Area"
+    ],
+    "quiz": [
+      {
+        "question": "What is the perimeter of a square with sides of 6 cm?",
+        "options": [
+          "12 cm",
+          "24 cm",
+          "36 cm",
+          "18 cm"
+        ],
+        "correctAnswer": 1,
+        "explanation": "4 × 6 = 24 cm.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "A rectangle is 10 m long and 4 m wide. What is its perimeter?",
+        "options": [
+          "14 m",
+          "40 m",
+          "28 m",
+          "24 m"
+        ],
+        "correctAnswer": 2,
+        "explanation": "2 × (10 + 4) = 28 m.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Which shape has 4 equal sides and 4 right angles?",
+        "options": [
+          "Rectangle",
+          "Square",
+          "Triangle",
+          "Pentagon"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Only the square has all four sides equal and four right angles.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

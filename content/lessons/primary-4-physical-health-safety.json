@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 physical health safety",
+  "query": "Primary 4 Physical Health Safety",
+  "grade": 4,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Physical & Health Education",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.615Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Physical & Health Education (Primary 4 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to perform fundamental movement skills, describe common track events, and apply safety practices during sports.",
+    "funFact": "📌 Key Memory Rule: Stay in your lane, start on the signal, and never push or trip others.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Fundamental movement skills: basic skills such as running, jumping, throwing, catching, kicking and balancing.\n• Track events: races run on a track — sprints (100 m, 200 m, 400 m), middle distance (800 m, 1,500 m) and relays.\n• Relay race: a team race where runners pass a baton.\n• Safety practice: actions that prevent injury."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Starting a sprint:\n• \"On your marks\" — get into position.\n• \"Get set\" — raise your hips, stay still.\n• \"Go\" (or the gun) — push off quickly.\n\nExample 1: In a 4 × 100 m relay, how far does each runner go and what is the total distance?\n• Each runner covers 100 m; total = 4 × 100 = 400 m.\n\nRelay baton passing:\n• Pass the baton inside the changeover zone; the receiver starts running before taking it.\n\nSafety practices:\n• Warm up and cool down.\n• Run only in your own lane.\n• Wear proper canvas shoes; keep the track clear.\n• Drink water and rest when tired.\n\nExample 2: What happens if a runner leaves their lane and blocks another runner?\n• They are disqualified — it is unsafe and against the rules."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Sprints are short, fast races; middle-distance races need pace.\n• Relay teams have four runners passing a baton.\n• Start only on the signal; a false start can lead to disqualification.\n• Safety first: warm-up, proper shoes, stay in your lane."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name two sprint races.\nSolution: 100 m and 200 m (also 400 m).\n\nQuestion 2: What object is passed in a relay race?\nSolution: A baton.\n\nQuestion 3: Give two safety rules for track events.\nSolution: Stay in your lane and warm up before racing."
+      }
+    ],
+    "relatedTopics": [
+      "Athletics",
+      "Field Events",
+      "First Aid"
+    ],
+    "quiz": [
+      {
+        "question": "How many runners are in a relay team?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A relay team has four runners.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What is passed between relay runners?",
+        "options": [
+          "A ball",
+          "A baton",
+          "A flag",
+          "A whistle"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Runners pass a baton.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which is a sprint race?",
+        "options": [
+          "1,500 m",
+          "100 m",
+          "Marathon",
+          "5,000 m"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The 100 m is a short, fast sprint.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

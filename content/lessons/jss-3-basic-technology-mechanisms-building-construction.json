@@ -1,0 +1,84 @@
+{
+  "key": "jss 3 basic technology mechanisms building construction",
+  "query": "JSS 3 Basic Technology Mechanisms Building Construction",
+  "grade": 9,
+  "subject": "Basic Technology",
+  "lessonTitle": "Applied Engineering",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.673Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Applied Engineering (JSS 3 Basic Technology)",
+    "category": "Basic Technology",
+    "gradeLabel": "Grade 9 (JSS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe common machine tools, explain mechanisms such as gears, belts and cams, outline the stages of building construction, and state the importance of maintenance.",
+    "funFact": "📌 Key Memory Rule: Gear ratio = teeth on driven gear ÷ teeth on driver gear. A small gear driving a large one gives slower speed but more turning force.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Machine tools: powered tools for shaping materials — lathe, drilling machine, grinding machine.\n• Mechanism: a device that changes motion or force.\n• Gears: toothed wheels that transmit rotary motion.\n• Belt and pulley: transmits motion between shafts with a belt (e.g. in grinding machines).\n• Cam and follower: changes rotary motion into reciprocating (up-and-down) motion, e.g. in car engines.\n• Maintenance: regular care to keep machines and buildings working well."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (gears): A driver gear with 20 teeth turns a driven gear with 60 teeth.\n• Gear ratio = 60/20 = 3 : 1. The driven gear turns 3 times slower.\n\nExample 2: If the driver turns at 90 rpm, the driven gear turns at 90 ÷ 3 = 30 rpm.\n\nTypes of motion: rotary (wheel), linear (straight line), reciprocating (back and forth), oscillating (swinging).\n\nStages of building construction:\n1. Site clearing and setting out.\n2. Foundation (excavation and concrete).\n3. Walls (block work, damp-proof course).\n4. Lintels and roofing.\n5. Finishing: plastering, flooring, painting, electrical and plumbing.\n\nTypes of maintenance: preventive (scheduled, e.g. oiling machines), corrective (repairing faults), and predictive (based on condition checks).\n\nExample 3: Why is a damp-proof course (DPC) laid in walls? To stop moisture rising from the ground into the walls."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Larger driven gear = slower speed and more force.\n• Cams change rotary into reciprocating motion.\n• Foundation first, finishing last.\n• Preventive maintenance reduces breakdowns and costs."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: A 15-tooth driver drives a 45-tooth gear. Find the gear ratio.\nSolution: 45/15 = 3 : 1.\n\nQuestion 2: Name two machine tools.\nSolution: Lathe and drilling machine.\n\nQuestion 3: What does a cam do?\nSolution: Changes rotary motion into reciprocating (up-and-down) motion."
+      }
+    ],
+    "relatedTopics": [
+      "Projections & Timber",
+      "Simple Machines",
+      "Electricity Transmission"
+    ],
+    "quiz": [
+      {
+        "question": "A 10-tooth gear drives a 40-tooth gear. What is the gear ratio?",
+        "options": [
+          "1 : 4",
+          "4 : 1",
+          "10 : 1",
+          "1 : 10"
+        ],
+        "correctAnswer": 1,
+        "explanation": "40 ÷ 10 = 4, so the ratio is 4 : 1.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Which mechanism changes rotary motion into reciprocating motion?",
+        "options": [
+          "Gear",
+          "Cam and follower",
+          "Belt",
+          "Lever"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A cam pushes the follower up and down.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Which stage comes first in building construction?",
+        "options": [
+          "Roofing",
+          "Painting",
+          "Site clearing and setting out",
+          "Plumbing"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The site must be cleared and set out first.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

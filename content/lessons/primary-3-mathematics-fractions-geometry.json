@@ -1,0 +1,84 @@
+{
+  "key": "primary 3 mathematics fractions geometry",
+  "query": "Primary 3 Mathematics Fractions Geometry",
+  "grade": 3,
+  "subject": "Mathematics",
+  "lessonTitle": "Fractions & Geometry",
+  "status": "draft",
+  "model": "gemini-3.8-flash",
+  "draftedAt": "2026-11-28T20:52:41.584Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Fractions & Geometry (Primary 3 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 3 (Primary 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to distinguish between proper and improper fractions, identify basic 2D shapes and polygons, and calculate the perimeter of simple regular and irregular shapes.",
+    "funFact": "📌 Key Memory Rule: A proper fraction is top-heavy's opposite because the top number is smaller than the bottom number, while perimeter simply means adding all the outer sides together.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Fraction: An equal part of a whole thing, like a slice of an orange or a piece of yam.\n• Numerator: The top number in a fraction that shows how many parts we have taken.\n• Denominator: The bottom number in a fraction that shows the total number of equal parts.\n• Proper Fraction: A fraction where the numerator is smaller than the denominator (for example, 1/2 or 3/4).\n• Improper Fraction: A fraction where the numerator is greater than or equal to the denominator (for example, 5/3 or 4/4).\n• 2D Shape: A flat shape that has only length and breadth, such as a square or circle.\n• Polygon: Any closed flat shape with three or more straight sides.\n• Perimeter: The total distance all the way around the outside edge of a flat shape."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Understanding Fractions:\nThink of sharing an agege bread into 4 equal slices. If Chidi eats 1 slice, he eats 1/4 (proper fraction). If he has 5 slices of such size, that is 5/4 (improper fraction).\n\nUnderstanding 2D Shapes and Polygons:\n• Triangle: A polygon with 3 straight sides.\n• Quadrilateral: Any polygon with 4 straight sides, like a rectangle or a square.\n• Pentagon: A polygon with 5 straight sides.\n\nPerimeter of Shapes:\nTo find the perimeter, walk around the shape and add every side together.\n\nExample 1: Identify whether each fraction is proper or improper: 2/5 and 7/3.\n• In 2/5, 2 is smaller than 5, so 2/5 is a Proper Fraction.\n• In 7/3, 7 is bigger than 3, so 7/3 is an Improper Fraction.\n\nExample 2: Uncle Musa has a rectangular vegetable bed on his farm. The length is 6 metres and the width is 4 metres. What is its perimeter?\n• A rectangle has 4 sides: two lengths (6 m each) and two widths (4 m each).\n• Perimeter = 6 m + 4 m + 6 m + 4 m = 20 metres."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• In a proper fraction, the top number is always smaller than the bottom number.\n• In an improper fraction, the top number is bigger than or equal to the bottom number.\n• Polygons are flat shapes made only with straight lines.\n• To find the perimeter of any shape, simply add the lengths of all its outer sides together."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Amina shared a watermelon into 8 equal parts and gave 3 parts to her brother. Write this fraction and state if it is proper or improper.\nSolution: The fraction is 3/8. Because the top number 3 is smaller than the bottom number 8, it is a Proper Fraction.\n\nQuestion 2: A triangular signboard in front of our school has sides measuring 5 cm, 6 cm, and 7 cm. Find the perimeter of the signboard.\nSolution: Perimeter = sum of all 3 sides = 5 cm + 6 cm + 7 cm = 18 cm.\n\nQuestion 3: A square mat in the classroom has each side measuring 3 metres. What is the perimeter of the mat?\nSolution: A square has 4 equal sides. Perimeter = 3 m + 3 m + 3 m + 3 m = 12 metres."
+      }
+    ],
+    "relatedTopics": [
+      "Place Value & Numeration",
+      "Basic Operations",
+      "Measurement of Length & Mass"
+    ],
+    "quiz": [
+      {
+        "question": "Which of these fractions is an improper fraction?",
+        "options": [
+          "1/4",
+          "2/3",
+          "3/8",
+          "7/4"
+        ],
+        "correctAnswer": 3,
+        "explanation": "7/4 is an improper fraction because the numerator (7) is greater than the denominator (4).",
+        "difficulty": "easy"
+      },
+      {
+        "question": "How many straight sides does a pentagon have?",
+        "options": [
+          "3 sides",
+          "4 sides",
+          "5 sides",
+          "6 sides"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A pentagon is a 2D polygon that has exactly 5 straight sides.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "A rectangular table in a market stall is 4 metres long and 2 metres wide. What is its perimeter?",
+        "options": [
+          "8 metres",
+          "12 metres",
+          "6 metres",
+          "16 metres"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The perimeter is the sum of all four sides: 4 m + 2 m + 4 m + 2 m = 12 metres.",
+        "difficulty": "hard"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

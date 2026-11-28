@@ -1,0 +1,84 @@
+{
+  "key": "jss 2 basic technology projections timber electricity",
+  "query": "JSS 2 Basic Technology Projections Timber Electricity",
+  "grade": 8,
+  "subject": "Basic Technology",
+  "lessonTitle": "Technical Drawing & Processing",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.664Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Technical Drawing & Processing (JSS 2 Basic Technology)",
+    "category": "Basic Technology",
+    "gradeLabel": "Grade 8 (JSS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to draw first-angle orthographic projections, carry out basic geometric constructions, describe timber conversion and seasoning, and outline how electricity is generated and transmitted.",
+    "funFact": "📌 Key Memory Rule: First-angle projection: the plan goes BELOW the front elevation, and the end view goes on the opposite side to where it is seen from.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Orthographic projection: showing a 3D object in 2D views — front elevation, end elevation and plan.\n• First-angle projection: the standard in Nigeria and Europe.\n• Geometric construction: drawing accurate shapes with compasses and a ruler (bisecting lines, constructing angles).\n• Timber conversion: sawing logs into usable planks — plain (through-and-through) sawing and quarter sawing.\n• Seasoning: drying timber to reduce moisture — natural (air) or artificial (kiln).\n• Transmission: carrying electricity from power stations to consumers."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Orthographic projection steps:\n1. Draw the front elevation (view from the front).\n2. Project the plan (view from above) directly below it.\n3. Project the end view to the side.\n4. Use thin projection lines and thick outlines.\n\nGeometric constructions:\n• Bisect a line: arcs from both ends meet above and below; join the intersections.\n• Construct 60°: an arc from point A cuts the line at B; the same arc from B cuts the first arc at C; angle CAB = 60°. Bisect it to get 30°.\n\nExample 1: Why is timber seasoned? To reduce moisture so it does not warp, shrink or rot, and becomes stronger and lighter.\n\nElectricity in Nigeria: generated at hydro stations (Kainji, Jebba, Shiroro) and gas-fired thermal plants (Egbin), stepped up by transformers to high voltage for transmission, then stepped down for homes.\n\nExample 2: Why is electricity transmitted at high voltage? To reduce energy lost as heat in the cables."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Front elevation, plan and end view make up orthographic projection.\n• Construct 60° with arcs; bisect it for 30°.\n• Seasoning prevents warping and decay.\n• Step-up transformers for transmission; step-down for homes."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: In first-angle projection, where is the plan placed?\nSolution: Below the front elevation.\n\nQuestion 2: Name two methods of seasoning timber.\nSolution: Natural (air) seasoning and kiln (artificial) seasoning.\n\nQuestion 3: Name one hydroelectric power station in Nigeria.\nSolution: Kainji (also Jebba, Shiroro)."
+      }
+    ],
+    "relatedTopics": [
+      "Hand Tools & Sketching",
+      "Mechanisms",
+      "Building Construction"
+    ],
+    "quiz": [
+      {
+        "question": "In first-angle projection, the plan is drawn…",
+        "options": [
+          "Above the front view",
+          "Below the front view",
+          "On the left only",
+          "Inside the front view"
+        ],
+        "correctAnswer": 1,
+        "explanation": "In first-angle, the plan goes below the front elevation.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Seasoning timber means…",
+        "options": [
+          "Painting it",
+          "Drying it to reduce moisture",
+          "Cutting it into logs",
+          "Polishing it"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Seasoning removes moisture.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which is a hydroelectric power station in Nigeria?",
+        "options": [
+          "Egbin",
+          "Kainji",
+          "Afam",
+          "Sapele"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Kainji uses water from the River Niger.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

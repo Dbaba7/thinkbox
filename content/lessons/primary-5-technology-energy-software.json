@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 technology energy software",
+  "query": "Primary 5 Technology Energy Software",
+  "grade": 5,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Technology & Software",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.629Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Technology & Software (Primary 5 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to name forms of energy and their sources, explain what an operating system does, and create, edit and save a simple document in a word processor.",
+    "funFact": "📌 Key Memory Rule: Energy cannot be created or destroyed — it changes from one form to another.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Energy: the ability to do work.\n• Heat energy: from the sun, fire, electric stoves.\n• Light energy: from the sun, bulbs, torches.\n• Sound energy: from voices, drums, loudspeakers.\n• Software: programs that tell the computer what to do.\n• Operating system (OS): the main software that runs the computer, e.g. Windows, macOS, Linux, Android.\n• Word processor: software for typing documents, e.g. Microsoft Word, Google Docs."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Energy changes:\n• A torch: chemical energy (battery) → electrical → light and heat.\n• A radio: electrical → sound.\n• Rubbing palms: movement → heat.\n\nExample 1: What energy change happens in a generator? Chemical energy (fuel) → electrical energy (plus heat and sound).\n\nWhat an operating system does:\n• Starts the computer, manages files and folders, runs other programs, and connects devices like printers.\n\nUsing a word processor:\n1. Open the program and create a new document.\n2. Type your text; use Backspace and Delete to correct mistakes.\n3. Format: Bold (Ctrl+B), Italic (Ctrl+I), Underline (Ctrl+U), change font size.\n4. Save (Ctrl+S) with a clear file name; print if needed.\n\nExample 2: Which shortcut saves your work? Ctrl+S."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Heat, light and sound are forms of energy; the sun gives heat and light.\n• Energy changes form — it is not lost.\n• The OS is the \"manager\" of the computer.\n• Save your document often to avoid losing work."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name two sources of light energy.\nSolution: The sun and a light bulb (also a torch, fire).\n\nQuestion 2: Give two examples of operating systems.\nSolution: Windows and Android (also macOS, Linux).\n\nQuestion 3: What does Ctrl+B do in a word processor?\nSolution: Makes selected text bold."
+      }
+    ],
+    "relatedTopics": [
+      "Computer Devices",
+      "Electricity & Circuits",
+      "Internet Safety"
+    ],
+    "quiz": [
+      {
+        "question": "Which is an operating system?",
+        "options": [
+          "Microsoft Word",
+          "Windows",
+          "Google",
+          "Keyboard"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Windows is an operating system; Word is an application.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What energy change happens in a loudspeaker?",
+        "options": [
+          "Sound to light",
+          "Electrical to sound",
+          "Heat to chemical",
+          "Light to electrical"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A loudspeaker changes electrical energy into sound.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Which keyboard shortcut saves a document?",
+        "options": [
+          "Ctrl+P",
+          "Ctrl+S",
+          "Ctrl+B",
+          "Ctrl+Z"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Ctrl+S saves the document.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "key": "jss 2 mathematics directed numbers factorization",
+  "query": "JSS 2 Mathematics Directed Numbers Factorization",
+  "grade": 8,
+  "subject": "Mathematics",
+  "lessonTitle": "Number Operations & Algebra",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.661Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Number Operations & Algebra (JSS 2 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 8 (JSS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to add, subtract, multiply and divide directed numbers, expand algebraic expressions, factorise by taking out common factors, and solve linear equations involving two operations.",
+    "funFact": "📌 Key Memory Rule: Same signs multiply or divide to give a positive; different signs give a negative. (−)(−) = +, (−)(+) = −.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Directed numbers: numbers with a sign showing direction (+5, −3), e.g. temperature, height above/below sea level.\n• Expansion: removing brackets by multiplying, e.g. 4(x − 3) = 4x − 12.\n• Factorisation: the reverse of expansion — writing an expression as a product, e.g. 6x + 9 = 3(2x + 3).\n• Common factor: a number or letter that divides every term."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Directed numbers:\n• (−7) + (+3) = −4.  • (−5) − (−8) = −5 + 8 = 3.\n• (−6) × (−4) = +24.  • (+20) ÷ (−5) = −4.\n\nExample 1: The temperature at night is −3 °C and rises by 8 °C by noon. Noon temperature = −3 + 8 = 5 °C.\n\nExpansion:\n• −2(3a − 5) = −6a + 10.\n• (x + 3)(x + 5) = x² + 5x + 3x + 15 = x² + 8x + 15.\n\nFactorisation:\n• 12y − 18 = 6(2y − 3).\n• 5ab + 10a = 5a(b + 2).\n• ax + ay + bx + by = a(x + y) + b(x + y) = (a + b)(x + y).\n\nExample 2 (equation with two operations): 3x − 4 = x + 10 → 2x = 14 → x = 7.\n\nExample 3: (x + 2)/3 = 5 → x + 2 = 15 → x = 13."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Subtracting a negative is the same as adding: a − (−b) = a + b.\n• Watch the sign when multiplying a bracket by a negative number.\n• Factorise by finding the HCF of all terms.\n• Check factorisation by expanding again."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Evaluate (−9) × (+3) ÷ (−3).\nSolution: −27 ÷ −3 = 9.\n\nQuestion 2: Factorise 14m − 21n.\nSolution: 7(2m − 3n).\n\nQuestion 3: Solve 5(x − 2) = 3x + 4.\nSolution: 5x − 10 = 3x + 4 → 2x = 14 → x = 7."
+      }
+    ],
+    "relatedTopics": [
+      "Pythagoras & Pie Charts",
+      "Simultaneous Equations",
+      "Algebraic Expressions"
+    ],
+    "quiz": [
+      {
+        "question": "What is (−8) − (−5)?",
+        "options": [
+          "−13",
+          "−3",
+          "3",
+          "13"
+        ],
+        "correctAnswer": 1,
+        "explanation": "−8 + 5 = −3.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Factorise: 9x + 15",
+        "options": [
+          "3(3x + 5)",
+          "9(x + 15)",
+          "3(3x + 15)",
+          "15(x + 9)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The HCF of 9 and 15 is 3: 3(3x + 5).",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Expand: (x + 4)(x + 2)",
+        "options": [
+          "x² + 6x + 8",
+          "x² + 8x + 6",
+          "x² + 6x + 6",
+          "2x + 6"
+        ],
+        "correctAnswer": 0,
+        "explanation": "x² + 2x + 4x + 8 = x² + 6x + 8.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

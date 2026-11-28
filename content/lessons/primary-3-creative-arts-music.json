@@ -1,0 +1,84 @@
+{
+  "key": "primary 3 creative arts music",
+  "query": "Primary 3 Creative Arts Music",
+  "grade": 3,
+  "subject": "Cultural & Creative Arts (CCA)",
+  "lessonTitle": "Arts, Crafts & Performing Arts",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.604Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Arts, Crafts & Performing Arts (Primary 3 Cultural & Creative Arts (CCA))",
+    "category": "Cultural & Creative Arts (CCA)",
+    "gradeLabel": "Grade 3 (Primary 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to draw simple objects using basic shapes, name local crafts, clap a steady rhythm, and take part in a short performance.",
+    "funFact": "📌 Key Memory Rule: Every drawing starts from simple shapes, and every song keeps a steady beat.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Drawing: making pictures with lines and shapes.\n• Craft: making useful or beautiful objects by hand, e.g. weaving, pottery, bead-making.\n• Rhythm: the pattern of long and short sounds in music.\n• Beat: the steady pulse you can clap along to.\n• Performing arts: arts presented to an audience — music, dance and drama."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Drawing with shapes:\n• A house = a square + a triangle roof.\n• A cup = a rectangle + a curved handle.\n• A face = a circle + two small circles for eyes + a curve for the smile.\n\nLocal crafts in Nigeria:\n• Pottery (clay pots) — Ladi Kwali of Abuja made Nigerian pottery famous.\n• Weaving (mats, baskets, aso-oke cloth).\n• Bead-making and tie-dye (adire).\n\nExample 1: What shapes would you use to draw a car?\n• A rectangle for the body and two circles for the wheels.\n\nRhythm and beat:\n• Clap and say: \"Ta Ta Ti-ti Ta\" (Ta = one clap, Ti-ti = two quick claps).\n• Local instruments that keep rhythm: talking drum, shekere, udu.\n\nExample 2: Clap the beat of \"Twinkle Twinkle Little Star\" — one clap for every syllable \"Twin-kle twin-kle lit-tle star\"."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Start drawings with simple shapes, then add details.\n• Pottery, weaving and bead-making are traditional Nigerian crafts.\n• The beat is steady; rhythm can change.\n• Drums and shekere keep rhythm in Nigerian music.\n• Performing builds confidence — speak and sing clearly."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Which two shapes make a simple house drawing?\nSolution: A square (walls) and a triangle (roof).\n\nQuestion 2: Name two traditional crafts.\nSolution: Pottery and weaving (also bead-making, tie-dye).\n\nQuestion 3: Name a Nigerian instrument that keeps rhythm.\nSolution: The talking drum (also shekere, udu)."
+      }
+    ],
+    "relatedTopics": [
+      "Pattern Designing",
+      "Traditional Musical Instruments",
+      "Drama & Role-Play"
+    ],
+    "quiz": [
+      {
+        "question": "Which shape is used for the wheels when drawing a car?",
+        "options": [
+          "Triangle",
+          "Square",
+          "Circle",
+          "Star"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Wheels are round, so we draw circles.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which of these is a traditional Nigerian craft?",
+        "options": [
+          "Pottery",
+          "Typing",
+          "Swimming",
+          "Driving"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Pottery — making pots from clay — is a traditional craft.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What is the steady pulse you clap along to in music called?",
+        "options": [
+          "Colour",
+          "Beat",
+          "Shape",
+          "Craft"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The beat is the steady pulse of a song.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

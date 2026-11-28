@@ -1,0 +1,84 @@
+{
+  "key": "jss 3 mathematics simultaneous quadratic variation",
+  "query": "JSS 3 Mathematics Simultaneous Quadratic Variation",
+  "grade": 9,
+  "subject": "Mathematics",
+  "lessonTitle": "Equations & Variation",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.670Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Equations & Variation (JSS 3 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 9 (JSS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to solve simultaneous linear equations by elimination and substitution, solve quadratic equations by factorisation, and solve problems on direct and inverse variation.",
+    "funFact": "📌 Key Memory Rule: If ab = 0 then a = 0 or b = 0. Direct variation: y = kx. Inverse variation: y = k/x.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Simultaneous equations: two equations with two unknowns solved together.\n• Elimination: add or subtract equations to remove one unknown.\n• Substitution: make one unknown the subject and substitute.\n• Quadratic equation: highest power of x is 2, e.g. x² − 5x + 6 = 0.\n• Direct variation: as x increases, y increases in proportion (y = kx).\n• Inverse variation: as x increases, y decreases (y = k/x).\n• k: the constant of variation."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (elimination): x + y = 10 and x − y = 4.\n• Add: 2x = 14 → x = 7; then y = 3.\n\nExample 2 (substitution): y = 2x + 1 and 3x + y = 16.\n• 3x + 2x + 1 = 16 → 5x = 15 → x = 3; y = 7.\n\nExample 3 (quadratic): x² − 5x + 6 = 0.\n• Factors of 6 that add to −5: −2 and −3 → (x − 2)(x − 3) = 0 → x = 2 or x = 3.\n\nExample 4: x² − 9 = 0 → (x − 3)(x + 3) = 0 → x = ±3.\n\nExample 5 (direct): y varies directly as x, and y = 12 when x = 3. Find y when x = 5.\n• k = 12/3 = 4 → y = 4 × 5 = 20.\n\nExample 6 (inverse): 6 men take 10 days to build a wall. How long would 12 men take?\n• Days = k/men; k = 60 → 60/12 = 5 days."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Make the coefficients of one unknown equal before eliminating.\n• Set a quadratic equal to zero before factorising.\n• A quadratic usually has two solutions.\n• Find k first, then use it."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Solve 2x + y = 11 and x + y = 7.\nSolution: Subtract: x = 4; y = 3.\n\nQuestion 2: Solve x² + 3x − 10 = 0.\nSolution: (x + 5)(x − 2) = 0 → x = −5 or 2.\n\nQuestion 3: y varies inversely as x; y = 8 when x = 3. Find y when x = 6.\nSolution: k = 24 → y = 24/6 = 4."
+      }
+    ],
+    "relatedTopics": [
+      "Trigonometry & Finance",
+      "Factorization",
+      "Linear Equations"
+    ],
+    "quiz": [
+      {
+        "question": "Solve: x + y = 9 and x − y = 3",
+        "options": [
+          "x = 6, y = 3",
+          "x = 3, y = 6",
+          "x = 5, y = 4",
+          "x = 12, y = −3"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Adding gives 2x = 12, x = 6; then y = 3.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Solve: x² − 7x + 12 = 0",
+        "options": [
+          "x = 3 or 4",
+          "x = −3 or −4",
+          "x = 2 or 6",
+          "x = 1 or 12"
+        ],
+        "correctAnswer": 0,
+        "explanation": "(x − 3)(x − 4) = 0.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "y = kx and y = 15 when x = 5. Find k.",
+        "options": [
+          "75",
+          "10",
+          "3",
+          "1/3"
+        ],
+        "correctAnswer": 2,
+        "explanation": "k = 15/5 = 3.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

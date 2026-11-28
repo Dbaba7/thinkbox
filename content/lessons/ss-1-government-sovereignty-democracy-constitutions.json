@@ -1,0 +1,84 @@
+{
+  "key": "ss 1 government sovereignty democracy constitutions",
+  "query": "SS 1 Government Sovereignty Democracy Constitutions",
+  "grade": 10,
+  "subject": "Government (Humanities)",
+  "lessonTitle": "Political Science Basics",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.687Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Political Science Basics (SS 1 Government (Humanities))",
+    "category": "Government (Humanities)",
+    "gradeLabel": "Grade 10 (SS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to define power, authority, legitimacy and sovereignty, compare political ideologies, classify constitutions, and explain the functions of the arms of government.",
+    "funFact": "📌 Key Memory Rule: Power is the ability to compel; authority is the right to command; legitimacy is the acceptance of that right by the governed.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Power: the ability to make others act as one wishes.\n• Authority: legitimate (rightful) power — traditional, charismatic or legal-rational (Max Weber).\n• Legitimacy: the acceptance by citizens that a government has the right to rule.\n• Sovereignty: supreme power of a state over its territory, free from external control.\n• Political ideologies: democracy, socialism, communism, capitalism, fascism.\n• Constitution: the body of fundamental laws and principles by which a state is governed."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Ideologies:\n• Democracy: government of the people, by the people, for the people (Abraham Lincoln). Features: free elections, rule of law, majority rule with minority rights.\n• Capitalism: private ownership of the means of production; a market economy.\n• Socialism: state or collective ownership of major means of production.\n• Communism: classless society with common ownership (Karl Marx).\n\nTypes of constitution:\n• Written (Nigeria, USA) or unwritten (United Kingdom).\n• Rigid (difficult to amend, e.g. Nigeria — requires approval by two-thirds of the National Assembly and two-thirds of State Houses of Assembly) or flexible (easy to amend).\n• Federal or unitary.\n\nExample 1: Which type of authority is held by a traditional ruler? Traditional authority.\n\nArms of government: Legislature (law-making, approving budgets, oversight), Executive (implementing laws, policy), Judiciary (interpreting laws, settling disputes, judicial review)."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Sovereignty can be internal (over citizens) and external (independence from other states).\n• Legitimacy makes power acceptable.\n• Nigeria has a written, rigid, federal constitution (1999).\n• Democracy requires free and fair elections and the rule of law."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Define sovereignty.\nSolution: The supreme, independent power of a state over its territory and people.\n\nQuestion 2: Give two features of democracy.\nSolution: Periodic free elections and the rule of law (also respect for rights, majority rule).\n\nQuestion 3: Is Nigeria's constitution rigid or flexible?\nSolution: Rigid."
+      }
+    ],
+    "relatedTopics": [
+      "Electoral Systems & Pre-colonial Nigeria",
+      "Constitutional History",
+      "Rule of Law"
+    ],
+    "quiz": [
+      {
+        "question": "Power accepted as rightful by the people is called…",
+        "options": [
+          "Coercion",
+          "Legitimacy",
+          "Influence",
+          "Force"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Legitimacy is acceptance of the right to rule.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "The United Kingdom has a(n)…",
+        "options": [
+          "Written constitution",
+          "Unwritten constitution",
+          "Rigid federal constitution",
+          "No constitution"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The UK constitution is largely unwritten.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "\"Government of the people, by the people, for the people\" defines…",
+        "options": [
+          "Monarchy",
+          "Democracy",
+          "Oligarchy",
+          "Fascism"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Abraham Lincoln's definition of democracy.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

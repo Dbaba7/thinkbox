@@ -1,0 +1,84 @@
+{
+  "key": "ss 2 biology homeostasis nervous system ecology reproduction",
+  "query": "SS 2 Biology Homeostasis Nervous System Ecology Reproduction",
+  "grade": 11,
+  "subject": "Biology (Science)",
+  "lessonTitle": "Physiology & Ecology",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.693Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Physiology & Ecology (SS 2 Biology (Science))",
+    "category": "Biology (Science)",
+    "gradeLabel": "Grade 11 (SS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain excretion and homeostasis, describe the nervous system and sense organs, explain ecological concepts such as food webs and biomes, and describe reproduction in flowering plants and mammals.",
+    "funFact": "📌 Key Memory Rule: Homeostasis keeps the internal environment constant (temperature, water, glucose) by negative feedback.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Excretion: removal of metabolic wastes — kidneys (urea), lungs (CO₂), skin (sweat), liver (bile pigments).\n• Homeostasis: maintaining a stable internal environment.\n• Nervous system: the central nervous system (brain, spinal cord) and the peripheral nervous system. Neurone types: sensory, relay, motor.\n• Reflex action: a rapid automatic response (stimulus → receptor → sensory neurone → spinal cord → motor neurone → effector).\n• Ecology: the study of organisms and their environment. Biome: a large ecological area (rainforest, savanna, desert).\n• Food chain: grass → grasshopper → frog → snake. A food web is interlinked food chains."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Homeostasis examples:\n• Temperature: when hot, we sweat and blood vessels dilate (vasodilation); when cold, we shiver and vessels constrict.\n• Blood sugar: insulin lowers it (glucose → glycogen in the liver); glucagon raises it.\n• Water balance: ADH makes the kidneys reabsorb more water when we are dehydrated.\n\nExample 1: Why does a diabetic person need insulin? Their pancreas does not produce enough insulin to control blood glucose.\n\nSense organs: eye (sight — retina, lens, iris), ear (hearing and balance), nose, tongue, skin.\n\nEcology: energy flows from producers to consumers; only about 10% passes to each higher trophic level. Nigerian biomes: rainforest (south), Guinea and Sudan savanna (middle belt and north), Sahel savanna (far north).\n\nReproduction:\n• Flowering plants: pollination (by insects or wind) → fertilisation → seed and fruit formation.\n• Mammals: internal fertilisation; the embryo develops in the uterus, nourished through the placenta."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Kidneys excrete urea and regulate water (ADH).\n• Reflex arc: receptor → sensory → relay → motor → effector.\n• Energy is lost at each trophic level.\n• Insect-pollinated flowers are bright and scented; wind-pollinated flowers are dull with feathery stigmas."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name the hormone that lowers blood sugar.\nSolution: Insulin.\n\nQuestion 2: Give the order of a reflex arc.\nSolution: Receptor → sensory neurone → relay neurone (spinal cord) → motor neurone → effector.\n\nQuestion 3: In grass → grasshopper → lizard → hawk, which is the primary consumer?\nSolution: The grasshopper."
+      }
+    ],
+    "relatedTopics": [
+      "Cell Biology & Nutrition",
+      "Genetics & Evolution",
+      "Ecosystems"
+    ],
+    "quiz": [
+      {
+        "question": "Which organ removes urea from the blood?",
+        "options": [
+          "Lungs",
+          "Kidney",
+          "Heart",
+          "Stomach"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The kidneys filter urea into urine.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which neurone carries impulses from the CNS to muscles?",
+        "options": [
+          "Sensory",
+          "Relay",
+          "Motor",
+          "Receptor"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Motor neurones carry impulses to effectors.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "In a food chain, plants are…",
+        "options": [
+          "Consumers",
+          "Producers",
+          "Decomposers",
+          "Predators"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Plants make food by photosynthesis — they are producers.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

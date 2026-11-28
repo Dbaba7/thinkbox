@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 english essays comprehension summary",
+  "query": "Primary 6 English Essays Comprehension Summary",
+  "grade": 6,
+  "subject": "English Studies",
+  "lessonTitle": "Essays & Rhetoric",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.642Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Essays & Rhetoric (Primary 6 English Studies)",
+    "category": "English Studies",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to plan and write persuasive and argumentative essays, summarise a passage in your own words, and answer comprehension questions accurately.",
+    "funFact": "📌 Key Memory Rule: Every essay needs an introduction, body paragraphs with one point each, and a conclusion.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Persuasive essay: tries to convince the reader to agree or act.\n• Argumentative essay: presents both sides of an issue, then takes a position.\n• Topic sentence: the first sentence of a paragraph that states its main point.\n• Summary: a short version of a passage in your own words, keeping only the main points.\n• Comprehension: understanding and answering questions about a passage."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Planning an argumentative essay — \"Should mobile phones be allowed in primary schools?\"\n• Introduction: state the topic and your position.\n• Body 1: points for (emergencies, learning apps).\n• Body 2: points against (distraction, cheating, theft).\n• Conclusion: restate your position — e.g. phones should be kept by teachers during lessons.\n\nPersuasive language: \"Surely…\", \"It is clear that…\", \"Imagine…\", rhetorical questions.\n\nSummary steps:\n1. Read the passage twice.\n2. Underline the main point of each paragraph.\n3. Leave out examples and repetition.\n4. Write the points in your own words and in full sentences.\n\nExample: Original — \"Trees give us shade, fruits, wood for building, and they also prevent erosion and clean the air we breathe.\" Summary — \"Trees provide food, shade and wood, prevent erosion and purify the air.\""
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Plan before you write.\n• One main idea per paragraph, starting with a topic sentence.\n• Argumentative essays show both sides; persuasive essays push one side.\n• Summaries are short, in your own words, without examples."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: What are the three main parts of an essay?\nSolution: Introduction, body and conclusion.\n\nQuestion 2: What should you leave out when summarising?\nSolution: Examples, repetition and unnecessary details.\n\nQuestion 3: What is a topic sentence?\nSolution: The sentence that states the main idea of a paragraph, usually the first one."
+      }
+    ],
+    "relatedTopics": [
+      "Advanced Grammar",
+      "Letter Writing",
+      "Speech Writing"
+    ],
+    "quiz": [
+      {
+        "question": "Which essay presents both sides before taking a position?",
+        "options": [
+          "Narrative",
+          "Argumentative",
+          "Descriptive",
+          "Informal letter"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Argumentative essays weigh both sides.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "A summary should…",
+        "options": [
+          "Copy the passage",
+          "Include every example",
+          "Give main points in your own words",
+          "Be longer than the passage"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Summaries keep only the main points, in your own words.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Where is the topic sentence usually found?",
+        "options": [
+          "At the end of the essay",
+          "At the start of a paragraph",
+          "In the title",
+          "In the conclusion only"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Topic sentences usually open a paragraph.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

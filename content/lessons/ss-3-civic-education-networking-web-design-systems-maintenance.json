@@ -1,0 +1,84 @@
+{
+  "key": "ss 3 civic education networking web design systems maintenance",
+  "query": "SS 3 Civic Education Networking Web Design Systems Maintenance",
+  "grade": 12,
+  "subject": "Civic Education & ICT",
+  "lessonTitle": "Civic Leadership & Advanced Systems",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.702Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Civic Leadership & Advanced Systems (SS 3 Civic Education & ICT)",
+    "category": "Civic Education & ICT",
+    "gradeLabel": "Grade 12 (SS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain the roles of civil society, discuss global security issues, describe types of computer networks and topologies, build a basic web page with HTML, and outline computer maintenance practices.",
+    "funFact": "📌 Key Memory Rule: Every web page is built from HTML elements: <html>, <head>, <title>, <body>, then content like <h1> and <p>.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Civil society: organised groups outside government — NGOs, professional bodies, religious groups, the media — that promote citizens' interests and hold government accountable.\n• Global security issues: terrorism, cybercrime, human and drug trafficking, climate change, pandemics.\n• Computer network: two or more connected computers sharing resources.\n• Types: LAN (local area, e.g. a school lab), MAN (city), WAN (wide area, e.g. the internet).\n• Topologies: bus, star, ring, mesh.\n• HTML: HyperText Markup Language, used to create web pages.\n• Maintenance: keeping hardware and software in good working order."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Network devices: router (connects networks), switch (connects devices in a LAN), modem, network interface card. Star topology is common: all devices connect to a central switch — if one cable fails only that computer is affected.\n\nExample 1: Which network type is a school's computer lab? A LAN.\n\nBasic HTML page:\n  <!DOCTYPE html>\n  <html>\n    <head><title>My School</title></head>\n    <body>\n      <h1>Welcome to Our School</h1>\n      <p>We love learning with ThinkBox.</p>\n      <a href=\"https://example.com\">Visit our site</a>\n    </body>\n  </html>\n• Tags usually come in pairs: opening <p> and closing </p>.\n\nComputer maintenance:\n• Hardware: keep the system clean and dust-free, use a UPS or stabiliser, ensure ventilation.\n• Software: install updates, run antivirus scans, uninstall unused programs, back up data regularly.\n\nCivil society roles: voter education, election monitoring, advocacy for human rights, and humanitarian support."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• LAN < MAN < WAN in coverage.\n• Star topology depends on a central switch.\n• HTML tags structure content; most need closing tags.\n• Regular updates, backups and antivirus protect systems."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name three network topologies.\nSolution: Star, bus and ring (also mesh).\n\nQuestion 2: Which HTML tag creates the largest heading?\nSolution: <h1>.\n\nQuestion 3: Give two roles of civil society organisations.\nSolution: Election monitoring and human rights advocacy."
+      }
+    ],
+    "relatedTopics": [
+      "Database Systems & Data Security",
+      "Data Processing & Hardware",
+      "Global Issues"
+    ],
+    "quiz": [
+      {
+        "question": "The internet is an example of a…",
+        "options": [
+          "LAN",
+          "MAN",
+          "WAN",
+          "PAN"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The internet is the largest wide area network.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which HTML tag creates a paragraph?",
+        "options": [
+          "<h1>",
+          "<p>",
+          "<a>",
+          "<title>"
+        ],
+        "correctAnswer": 1,
+        "explanation": "<p> defines a paragraph.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "In a star topology, all devices connect to a…",
+        "options": [
+          "Central switch or hub",
+          "Single long cable",
+          "Ring of computers",
+          "Printer"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A star topology uses a central switch or hub.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

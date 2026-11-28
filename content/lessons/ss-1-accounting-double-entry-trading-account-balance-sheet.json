@@ -1,0 +1,84 @@
+{
+  "key": "ss 1 accounting double entry trading account balance sheet",
+  "query": "SS 1 Accounting Double Entry Trading Account Balance Sheet",
+  "grade": 10,
+  "subject": "Financial Accounting (Commercial)",
+  "lessonTitle": "Accounting Fundamentals",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.686Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Accounting Fundamentals (SS 1 Financial Accounting (Commercial))",
+    "category": "Financial Accounting (Commercial)",
+    "gradeLabel": "Grade 10 (SS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to apply the double-entry principle, prepare the trading, profit and loss account and balance sheet of a sole trader, and prepare a bank reconciliation statement.",
+    "funFact": "📌 Key Memory Rule: Accounting equation: Assets = Capital + Liabilities. Every transaction keeps this equation in balance.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Double entry: every transaction affects two accounts — one debited, one credited.\n• Debit rules: increases in assets and expenses; decreases in liabilities, capital and income.\n• Trading account: Sales − Cost of sales = Gross profit.\n• Profit and loss account: Gross profit + other income − expenses = Net profit.\n• Balance sheet: a statement of assets, liabilities and capital at a date.\n• Bank reconciliation statement: explains differences between the cash book balance and the bank statement balance."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example (trading and P&L): Sales ₦800,000; returns inwards ₦20,000; opening stock ₦60,000; purchases ₦500,000; carriage inwards ₦10,000; closing stock ₦90,000; expenses ₦120,000.\n• Net sales = 780,000.\n• Cost of sales = 60,000 + 500,000 + 10,000 − 90,000 = ₦480,000.\n• Gross profit = 780,000 − 480,000 = ₦300,000.\n• Net profit = 300,000 − 120,000 = ₦180,000.\n\nBalance sheet layout: non-current assets (land, buildings, equipment) + current assets (stock, debtors, bank, cash) = capital (+ net profit − drawings) + current liabilities (creditors) + long-term liabilities (loans).\n\nBank reconciliation — common differences:\n• Unpresented cheques (issued but not yet paid by the bank).\n• Uncredited lodgements (deposited but not yet on the statement).\n• Bank charges and direct credits not yet recorded in the cash book.\nSteps: update the cash book first (charges, direct credits), then reconcile the remaining timing differences."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Debit what comes in (assets, expenses); credit what goes out (sources, income).\n• Carriage inwards is part of cost of sales; carriage outwards is an expense.\n• Drawings reduce capital.\n• Reconcile timing differences between the cash book and the bank statement."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: State the accounting equation.\nSolution: Assets = Capital + Liabilities.\n\nQuestion 2: Opening stock ₦30,000, purchases ₦150,000, closing stock ₦40,000. Find cost of sales.\nSolution: ₦140,000.\n\nQuestion 3: Give two causes of difference between the cash book and the bank statement.\nSolution: Unpresented cheques and bank charges (also uncredited lodgements, direct credits)."
+      }
+    ],
+    "relatedTopics": [
+      "Partnership & Company Accounts",
+      "Incomplete Records",
+      "Trial Balance"
+    ],
+    "quiz": [
+      {
+        "question": "Which is a current asset?",
+        "options": [
+          "Building",
+          "Motor van",
+          "Debtors",
+          "Loan"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Debtors are expected to pay within a year.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Carriage inwards is added to…",
+        "options": [
+          "Expenses in P&L",
+          "Cost of sales",
+          "Capital",
+          "Liabilities"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Carriage inwards is part of the cost of goods bought.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "A cheque issued but not yet paid by the bank is an…",
+        "options": [
+          "Uncredited lodgement",
+          "Unpresented cheque",
+          "Bank charge",
+          "Standing order"
+        ],
+        "correctAnswer": 1,
+        "explanation": "It has not yet been presented for payment.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

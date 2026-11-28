@@ -1,0 +1,84 @@
+{
+  "key": "jss 1 business studies office bookkeeping",
+  "query": "JSS 1 Business Studies Office Bookkeeping",
+  "grade": 7,
+  "subject": "Business Studies",
+  "lessonTitle": "Business Concepts",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.656Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Business Concepts (JSS 1 Business Studies)",
+    "category": "Business Studies",
+    "gradeLabel": "Grade 7 (JSS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe an office and office procedures, name departments in an organisation and their functions, describe the duties of a clerical officer, and explain the purpose of bookkeeping.",
+    "funFact": "📌 Key Memory Rule: Bookkeeping records every business transaction accurately, so the owner always knows the financial position.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Office: a place where clerical and administrative work is done.\n• Office procedure: the standard way office tasks are carried out (receiving mail, filing, keeping records).\n• Departments: sections of an organisation with specific jobs — Administration, Accounts, Sales/Marketing, Purchasing, Production, Human Resources.\n• Clerical officer: a worker who handles records, correspondence and filing.\n• Bookkeeping: the systematic recording of business transactions.\n• Source documents: invoices, receipts, cheques, credit notes."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Functions of departments:\n• Accounts: keeps financial records, pays salaries.\n• Sales/Marketing: sells products and advertises.\n• Purchasing: buys materials and supplies.\n• Human Resources: recruits, trains and cares for staff.\n\nDuties of a clerical officer: filing documents, handling mail, keeping records, answering phone calls, receiving visitors, typing letters.\n\nExample 1: Which department would order new printers for the company? Purchasing.\n\nBookkeeping:\n• Records sales, purchases, expenses and receipts.\n• Shows profit or loss and helps with tax and planning.\n• Prevents fraud.\n\nExample 2: A trader receives ₦50,000 from sales and pays ₦12,000 for rent. Both are recorded — sales as income and rent as an expense.\n\nQualities of a good office worker: honesty, punctuality, neatness, confidentiality and good communication."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Departments divide work by function.\n• Clerical staff handle records and correspondence.\n• Every transaction needs a source document.\n• Good records show profit or loss and prevent fraud."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name three departments in an organisation.\nSolution: Accounts, Sales and Human Resources (also Purchasing, Production, Administration).\n\nQuestion 2: Give two duties of a clerical officer.\nSolution: Filing documents and handling mail.\n\nQuestion 3: What is bookkeeping?\nSolution: The systematic recording of business transactions."
+      }
+    ],
+    "relatedTopics": [
+      "Double-Entry Bookkeeping",
+      "Consumer Rights",
+      "Business Communication"
+    ],
+    "quiz": [
+      {
+        "question": "Which department pays staff salaries?",
+        "options": [
+          "Sales",
+          "Accounts",
+          "Production",
+          "Purchasing"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Accounts department handles payments and financial records.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which is a source document?",
+        "options": [
+          "Calendar",
+          "Receipt",
+          "Poster",
+          "Notebook"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A receipt is evidence of a transaction.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Keeping office information secret shows…",
+        "options": [
+          "Punctuality",
+          "Confidentiality",
+          "Neatness",
+          "Speed"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Confidentiality means not sharing private information.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

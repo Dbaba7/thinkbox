@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 creative arts pattern music",
+  "query": "Primary 4 Creative Arts Pattern Music",
+  "grade": 4,
+  "subject": "Cultural & Creative Arts (CCA)",
+  "lessonTitle": "Arts & Music",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.618Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Arts & Music (Primary 4 Cultural & Creative Arts (CCA))",
+    "category": "Cultural & Creative Arts (CCA)",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to design patterns using repeated motifs, name traditional Nigerian musical instruments and their groups, and take part in drama and role-play.",
+    "funFact": "📌 Key Memory Rule: A pattern is a motif repeated in a regular way.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Motif: a single shape or design that is repeated.\n• Pattern: a design made by repeating a motif.\n• Traditional instruments: musical instruments made and used in our culture.\n• Percussion: instruments you hit or shake (drums, shekere, ogene).\n• Wind: instruments you blow (flute, kakaki trumpet).\n• String: instruments you pluck (goje, kora).\n• Drama: telling a story by acting. Role-play: acting out a real-life situation."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Making patterns:\n• Choose a motif (a triangle, leaf or dot).\n• Repeat it in rows (simple repeat), turn it around (rotation) or alternate two motifs.\n• Adire cloth from Abeokuta uses repeated patterns.\n\nExample 1: Draw a border pattern using triangles: ▲▼▲▼▲▼ — the motif alternates up and down.\n\nTraditional instruments:\n• Talking drum (gangan/dundun) — percussion, Yoruba.\n• Ogene (metal gong) — percussion, Igbo.\n• Kakaki (long trumpet) — wind, Hausa.\n• Goje (one-string fiddle) — string, Hausa.\n\nExample 2: Is the shekere a percussion, wind or string instrument? Percussion — it is shaken.\n\nDrama and role-play:\n• Characters, dialogue (what they say), and costumes.\n• Role-play example: a pupil acts as a shopkeeper, another as a customer, practising polite buying and selling."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Patterns repeat a motif regularly.\n• Percussion = hit or shake; wind = blow; string = pluck or bow.\n• Talking drum, ogene, kakaki and goje are Nigerian instruments.\n• In drama, speak clearly and face the audience."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: What is a motif?\nSolution: A single design or shape that is repeated to form a pattern.\n\nQuestion 2: Name one percussion and one wind instrument from Nigeria.\nSolution: Talking drum (percussion) and kakaki (wind).\n\nQuestion 3: What is role-play?\nSolution: Acting out a real-life situation to practise or learn."
+      }
+    ],
+    "relatedTopics": [
+      "Drawing & Crafts",
+      "Rhythm & Beat",
+      "Traditional Dances"
+    ],
+    "quiz": [
+      {
+        "question": "A design repeated to make a pattern is called a…",
+        "options": [
+          "Motif",
+          "Drum",
+          "Costume",
+          "Script"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A motif is the single design that is repeated.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which group does the talking drum belong to?",
+        "options": [
+          "String",
+          "Wind",
+          "Percussion",
+          "Keyboard"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Drums are played by hitting, so they are percussion.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "The kakaki is a…",
+        "options": [
+          "String instrument",
+          "Wind instrument",
+          "Percussion instrument",
+          "Type of dance"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The kakaki is a long trumpet that is blown.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

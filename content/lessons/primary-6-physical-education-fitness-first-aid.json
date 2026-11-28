@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 physical education fitness first aid",
+  "query": "Primary 6 Physical Education Fitness First Aid",
+  "grade": 6,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Physical & Health Education",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.646Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Physical & Health Education (Primary 6 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to state the rules of common ball games, measure basic physical fitness, and give simple first aid for cuts, nosebleeds, burns and sprains.",
+    "funFact": "📌 Key Memory Rule: First aid steps: stay calm, make the area safe, help the person, and call an adult or emergency services.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Ball games: football, basketball, volleyball, handball.\n• Physical fitness: the ability of the body to work well — strength, endurance, speed, flexibility.\n• First aid: the first help given to an injured person before a doctor arrives.\n• First aid box: contains bandages, plasters, antiseptic, cotton wool, scissors and gloves."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Ball game basics:\n• Football: 11 players a side; only the goalkeeper may handle the ball in the penalty area.\n• Basketball: 5 players a side; dribble while moving; a shot from beyond the arc scores 3 points.\n• Volleyball: 6 players a side; up to three touches before the ball goes over the net.\n\nFitness tests: sit-ups (strength), shuttle run (speed and agility), sit-and-reach (flexibility), 1 km run (endurance).\n\nFirst aid:\n• Cuts: wash with clean water, apply antiseptic, cover with a plaster.\n• Nosebleed: sit up, lean forward, pinch the soft part of the nose for 10 minutes.\n• Burns: cool under clean running water for at least 10 minutes; do not apply oil or toothpaste.\n• Sprains (RICE): Rest, Ice, Compression, Elevation.\n\nExample: Chika twists her ankle during a match. What should be done? Use RICE and tell the teacher."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Know the number of players and key rules of each game.\n• Fitness has many parts: strength, speed, endurance, flexibility.\n• Never put oil or toothpaste on burns — use cool running water.\n• RICE treats sprains."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: How many players are in a basketball team on court?\nSolution: 5.\n\nQuestion 2: How should a nosebleed be treated?\nSolution: Sit up, lean forward and pinch the soft part of the nose.\n\nQuestion 3: What does RICE stand for?\nSolution: Rest, Ice, Compression, Elevation."
+      }
+    ],
+    "relatedTopics": [
+      "Track & Field",
+      "Healthy Living",
+      "Safety"
+    ],
+    "quiz": [
+      {
+        "question": "How many players per side in a football match?",
+        "options": [
+          "5",
+          "6",
+          "11",
+          "15"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Football teams have 11 players on the pitch.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What should you put on a minor burn?",
+        "options": [
+          "Oil",
+          "Toothpaste",
+          "Cool running water",
+          "Sand"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cool running water reduces damage and pain.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "For a nosebleed you should…",
+        "options": [
+          "Lie flat and tilt head back",
+          "Lean forward and pinch the nose",
+          "Run around",
+          "Blow hard"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Leaning forward stops blood going down the throat.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 physical education gymnastics",
+  "query": "Primary 5 Physical Education Gymnastics",
+  "grade": 5,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Physical & Health Education",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.630Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Physical & Health Education (Primary 5 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe common field events, perform basic gymnastic skills safely, and explain ways to promote good health in the community.",
+    "funFact": "📌 Key Memory Rule: Field events are jumps and throws; gymnastics needs balance, flexibility and a safe landing.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Field events: athletic events that are jumps or throws.\n• Jumps: long jump, high jump, triple jump, pole vault.\n• Throws: shot put, discus, javelin, hammer.\n• Gymnastics: exercises showing strength, balance and flexibility — forward roll, cartwheel, handstand, balance.\n• Community health: actions that keep everyone healthy — clean water, vaccination, proper waste disposal."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Long jump phases: approach run → take-off from the board → flight → landing in the sand pit.\n\nExample 1: In the triple jump, what are the three phases? Hop, step and jump.\n\nForward roll safely:\n• Squat, place hands on the mat, tuck your chin to your chest, push off and roll on your back, come up to standing.\n• Always use a mat and have a teacher nearby.\n\nThrowing events: the shot put is pushed from the neck, not thrown like a ball; throwers stay inside the circle.\n\nCommunity health education:\n• Immunisation protects children from diseases like measles and polio.\n• Boil or treat drinking water.\n• Sleep under insecticide-treated mosquito nets.\n\nExample 2: Why are children vaccinated? To protect them against dangerous diseases."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Jumps: long, high, triple, pole vault. Throws: shot, discus, javelin, hammer.\n• Tuck your chin in for a forward roll and use a mat.\n• Never throw a javelin or shot when someone is in the landing area.\n• Clean water, vaccination and mosquito nets keep communities healthy."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name two throwing events.\nSolution: Shot put and javelin (also discus, hammer).\n\nQuestion 2: What are the phases of the triple jump?\nSolution: Hop, step, jump.\n\nQuestion 3: Give one way to prevent malaria in the community.\nSolution: Sleeping under treated mosquito nets (also clearing stagnant water)."
+      }
+    ],
+    "relatedTopics": [
+      "Track Events",
+      "First Aid",
+      "Personal Hygiene"
+    ],
+    "quiz": [
+      {
+        "question": "Which is a field event?",
+        "options": [
+          "100 m",
+          "Relay",
+          "Long jump",
+          "400 m"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Long jump is a jumping (field) event.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "In a forward roll, where should your chin be?",
+        "options": [
+          "Up high",
+          "Tucked to your chest",
+          "On the mat",
+          "Turned sideways"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Tucking the chin protects the neck.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "What are the three phases of the triple jump?",
+        "options": [
+          "Run, jump, fall",
+          "Hop, step, jump",
+          "Step, step, step",
+          "Jump, spin, land"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The triple jump is hop, step and jump.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

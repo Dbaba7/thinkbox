@@ -1,0 +1,84 @@
+{
+  "key": "ss 1 english essays summary clauses concord",
+  "query": "SS 1 English Essays Summary Clauses Concord",
+  "grade": 10,
+  "subject": "English Language",
+  "lessonTitle": "Composition & Analysis",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.682Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Composition & Analysis (SS 1 English Language)",
+    "category": "English Language",
+    "gradeLabel": "Grade 10 (SS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to write well-organised narrative and descriptive essays, summarise passages to WAEC standard, analyse sentences into clauses, and apply the major rules of concord.",
+    "funFact": "📌 Key Memory Rule: Concord: the verb agrees with the true subject, not the nearest noun — \"The quality of the mangoes is good.\"",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Narrative essay: tells a story with a clear sequence and climax, usually in the past tense.\n• Descriptive essay: creates a vivid picture of a person, place or event through sensory details.\n• Summary: extracting relevant points and expressing them concisely in one's own words.\n• Clause: a group of words with a finite verb. Main (independent) vs subordinate (dependent) clauses — noun, adjectival and adverbial clauses.\n• Concord: agreement between parts of a sentence, especially subject and verb."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Clause analysis:\n• Noun clause: \"What he said surprised everyone.\" (subject of \"surprised\")\n• Adjectival clause: \"The man who called you is my uncle.\" (qualifies \"man\")\n• Adverbial clause: \"We left early because it was raining.\" (reason)\n\nRules of concord:\n• Collective nouns: \"The committee has met\" (as one body) / \"The committee are divided\" (as individuals).\n• \"Either… or / neither… nor\": the verb agrees with the nearer subject — \"Neither the teacher nor the students were present.\"\n• \"Each/every/everyone\" takes a singular verb: \"Every boy and girl is here.\"\n• \"One of + plural noun\" takes a singular verb: \"One of the boys is absent.\"\n• Words joined by \"as well as / together with\" do not change the verb: \"The principal, together with the teachers, is coming.\"\n\nExample 1: Correct \"The number of students are increasing.\" → \"The number of students is increasing.\"\n\nEssay tips: plan with an outline; begin with an arresting introduction; use paragraphs with topic sentences; vary sentence length; end memorably."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Find the true subject before choosing the verb.\n• \"A number of\" is plural; \"the number of\" is singular.\n• Identify a clause type by its function in the sentence.\n• Summaries: relevant points, own words, required number of sentences."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Choose: \"Neither the boys nor their father (was/were) at home.\"\nSolution: was — it agrees with the nearer subject, \"father\".\n\nQuestion 2: Identify the clause: \"I know where she lives.\"\nSolution: \"where she lives\" — a noun clause (object of \"know\").\n\nQuestion 3: Correct: \"One of my friends are coming.\"\nSolution: One of my friends is coming."
+      }
+    ],
+    "relatedTopics": [
+      "Speech Writing & Phrasal Verbs",
+      "Literary Appreciation",
+      "Register"
+    ],
+    "quiz": [
+      {
+        "question": "Choose the correct verb: \"The team ___ won all its matches.\"",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Acting as one body (\"its\"), the team takes a singular verb.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "In \"The book which I bought is new\", the clause \"which I bought\" is…",
+        "options": [
+          "A noun clause",
+          "An adjectival clause",
+          "An adverbial clause",
+          "A main clause"
+        ],
+        "correctAnswer": 1,
+        "explanation": "It describes the noun \"book\".",
+        "difficulty": "medium"
+      },
+      {
+        "question": "\"A number of students ___ absent.\"",
+        "options": [
+          "is",
+          "was",
+          "are",
+          "has"
+        ],
+        "correctAnswer": 2,
+        "explanation": "\"A number of\" means \"many\" and takes a plural verb.",
+        "difficulty": "hard"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 mathematics decimals percentages ratios",
+  "query": "Primary 6 Mathematics Decimals Percentages Ratios",
+  "grade": 6,
+  "subject": "Mathematics",
+  "lessonTitle": "Decimals, Ratios & Percentages",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.636Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Decimals, Ratios & Percentages (Primary 6 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to multiply and divide decimals, calculate percentage increase and decrease, and solve problems on ratio and direct proportion.",
+    "funFact": "📌 Key Memory Rule: New value after an increase of r% = original × (100 + r)/100; after a decrease of r% = original × (100 − r)/100.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Decimal places: digits after the decimal point.\n• Percentage increase: how much a value has gone up, as a percentage of the original.\n• Percentage decrease: how much a value has gone down, as a percentage of the original.\n• Ratio: a comparison of quantities, e.g. 3 : 5.\n• Direct proportion: when one quantity doubles, the other doubles too (e.g. more items cost more money)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (decimals): 2.4 × 0.3\n• 24 × 3 = 72; there are 2 decimal places in total → 0.72.\n\nExample 2 (decimals): 7.2 ÷ 0.4\n• Multiply both by 10: 72 ÷ 4 = 18.\n\nExample 3 (percentage increase): A school had 400 pupils. Enrolment increased by 15%.\n• Increase = 15% of 400 = 60. New total = 460. (Or 400 × 115/100 = 460.)\n\nExample 4 (percentage decrease): A ₦5,000 shirt is reduced by 20%.\n• Discount = ₦1,000. New price = ₦4,000.\n\nExample 5 (proportion): If 4 exercise books cost ₦800, how much do 7 cost?\n• One book = 800 ÷ 4 = ₦200. Seven books = 7 × 200 = ₦1,400."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Count total decimal places when multiplying decimals.\n• Turn the divisor into a whole number before dividing decimals.\n• Percentage change is always on the ORIGINAL value.\n• Unitary method: find the value of ONE, then multiply."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Calculate 0.6 × 0.05.\nSolution: 6 × 5 = 30; 3 decimal places → 0.030 = 0.03.\n\nQuestion 2: A price of ₦2,500 rises by 10%. Find the new price.\nSolution: 10% of 2,500 = 250 → ₦2,750.\n\nQuestion 3: 5 workers take 12 days to finish a job. If one worker works alone at the same rate, how many days?\nSolution: Total work = 5 × 12 = 60 worker-days → 60 days (inverse proportion: fewer workers, more days)."
+      }
+    ],
+    "relatedTopics": [
+      "Geometry & Probability",
+      "Pre-Algebra",
+      "Profit & Loss"
+    ],
+    "quiz": [
+      {
+        "question": "What is 1.5 × 0.4?",
+        "options": [
+          "0.6",
+          "6.0",
+          "0.06",
+          "60"
+        ],
+        "correctAnswer": 0,
+        "explanation": "15 × 4 = 60; two decimal places → 0.60 = 0.6.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "₦1,200 is increased by 25%. What is the new amount?",
+        "options": [
+          "₦1,225",
+          "₦1,500",
+          "₦300",
+          "₦1,250"
+        ],
+        "correctAnswer": 1,
+        "explanation": "25% of 1,200 = 300; 1,200 + 300 = ₦1,500.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "If 3 pens cost ₦450, what do 5 pens cost?",
+        "options": [
+          "₦600",
+          "₦750",
+          "₦900",
+          "₦150"
+        ],
+        "correctAnswer": 1,
+        "explanation": "One pen = ₦150; 5 × 150 = ₦750.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

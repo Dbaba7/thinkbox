@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 computer software internet safety",
+  "query": "Primary 6 Computer Software Internet Safety",
+  "grade": 6,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Computer Studies",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.644Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Computer Studies (Primary 6 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to distinguish system software from application software, explain basic internet terms, search the web effectively, and follow rules for online safety and ethics.",
+    "funFact": "📌 Key Memory Rule: THINK before you post: is it True, Helpful, Inspiring, Necessary and Kind?",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• System software: runs the computer — operating systems (Windows, Android).\n• Application software: helps users do tasks — word processors, spreadsheets, browsers, games.\n• Internet: a worldwide network of connected computers.\n• Web browser: software for viewing websites (Chrome, Firefox, Edge).\n• Search engine: a website that finds information (Google, Bing).\n• URL: a website address, e.g. https://www.example.com.\n• Cyberbullying: using the internet to hurt or threaten others."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Using a search engine well:\n• Use key words: \"causes of erosion Nigeria\" instead of a long question.\n• Check the source: government, school and well-known organisations are more reliable.\n• Compare information from more than one website.\n\nExample 1: Is Microsoft Excel system or application software? Application software.\n\nOnline safety rules:\n• Use strong passwords (mix letters, numbers and symbols) and never share them.\n• Do not meet online \"friends\" in person.\n• Do not click unknown links or download from unsafe sites.\n• Report cyberbullying to a parent or teacher; do not reply.\n\nOnline ethics: do not copy other people's work without credit (plagiarism), respect others in comments, and only post photos of others with their permission.\n\nExample 2: Which is a stronger password: \"ada123\" or \"Ada#River2025!\"? The second — longer and mixed characters."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• System software runs the computer; application software does user tasks.\n• Browsers display websites; search engines find them.\n• Strong, private passwords protect your accounts.\n• Be kind and honest online; report bullying."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Give two examples of application software.\nSolution: Microsoft Word and a web browser (also Excel, PowerPoint).\n\nQuestion 2: What is a URL?\nSolution: The address of a website.\n\nQuestion 3: What should you do if you are cyberbullied?\nSolution: Don't reply; save the evidence and tell a parent or teacher."
+      }
+    ],
+    "relatedTopics": [
+      "Operating Systems",
+      "Word Processing",
+      "Digital Safety"
+    ],
+    "quiz": [
+      {
+        "question": "Which is system software?",
+        "options": [
+          "Microsoft Word",
+          "Android",
+          "A game",
+          "Paint"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Android is an operating system (system software).",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which is the strongest password?",
+        "options": [
+          "12345",
+          "password",
+          "Tobi2010",
+          "Tb#9kL!2qR"
+        ],
+        "correctAnswer": 3,
+        "explanation": "It is long and mixes letters, numbers and symbols.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Copying someone else's work without credit is called…",
+        "options": [
+          "Plagiarism",
+          "Browsing",
+          "Downloading",
+          "Typing"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Plagiarism is presenting others' work as your own.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

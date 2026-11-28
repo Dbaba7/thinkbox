@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 civic education security rights",
+  "query": "Primary 6 Civic Education Security Rights",
+  "grade": 6,
+  "subject": "National Values Education (NVE)",
+  "lessonTitle": "Civic & Security Education",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.647Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Civic & Security Education (Primary 6 National Values Education (NVE))",
+    "category": "National Values Education (NVE)",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to list fundamental human rights, explain ways to prevent crime, name Nigerian security agencies and their roles, and state constitutional obligations of citizens.",
+    "funFact": "📌 Key Memory Rule: Rights come with responsibilities: enjoy your rights without violating the rights of others.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Human rights: basic freedoms every person is entitled to.\n• Fundamental rights in Nigeria's 1999 Constitution: right to life, dignity, personal liberty, fair hearing, privacy, freedom of thought and religion, expression, peaceful assembly, movement, and freedom from discrimination.\n• Crime: an act that breaks the law and is punishable.\n• Security agencies: organisations that protect lives and property.\n• Constitution: the highest law of the country."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Security agencies and roles:\n• Nigeria Police Force: maintains law and order, arrests offenders.\n• Nigerian Army, Navy and Air Force: defend the country.\n• Nigeria Security and Civil Defence Corps (NSCDC): protects public infrastructure.\n• Federal Road Safety Corps (FRSC): road safety.\n• NDLEA: fights illegal drugs.\n\nExample 1: Which agency should you report a robbery to? The Nigeria Police Force.\n\nPreventing crime: report suspicious activities, avoid bad company, keep doors locked, and support community watch groups. \"If you see something, say something.\"\n\nConstitutional obligations: respect the Constitution and national symbols, obey laws, pay taxes, help security agencies, protect public property.\n\nExample 2: Ade is arrested and given no chance to defend himself. Which right is denied? The right to a fair hearing."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Every person has rights to life, dignity and fair hearing.\n• Different agencies handle defence, policing, roads and drugs.\n• Report crime early; avoid bad company.\n• Citizens must obey the Constitution and support security agencies."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: List three fundamental human rights.\nSolution: Right to life, right to dignity, freedom of religion.\n\nQuestion 2: Which agency fights illegal drugs in Nigeria?\nSolution: NDLEA (National Drug Law Enforcement Agency).\n\nQuestion 3: Give two ways to prevent crime.\nSolution: Reporting suspicious activities and avoiding bad company."
+      }
+    ],
+    "relatedTopics": [
+      "Arms of Government",
+      "Rule of Law",
+      "Road Safety"
+    ],
+    "quiz": [
+      {
+        "question": "Which agency is responsible for road safety in Nigeria?",
+        "options": [
+          "NDLEA",
+          "FRSC",
+          "NSCDC",
+          "Navy"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Federal Road Safety Corps manages road safety.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Being tried without a chance to defend yourself denies the right to…",
+        "options": [
+          "Movement",
+          "Fair hearing",
+          "Religion",
+          "Privacy"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Everyone has the right to be heard before judgement.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "What is the highest law in Nigeria?",
+        "options": [
+          "The Constitution",
+          "A bye-law",
+          "School rules",
+          "Police code"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The Constitution is the supreme law.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

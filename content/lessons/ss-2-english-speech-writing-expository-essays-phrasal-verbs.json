@@ -1,0 +1,84 @@
+{
+  "key": "ss 2 english speech writing expository essays phrasal verbs",
+  "query": "SS 2 English Speech Writing Expository Essays Phrasal Verbs",
+  "grade": 11,
+  "subject": "English Language",
+  "lessonTitle": "Speech & Advanced Composition",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.692Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Speech & Advanced Composition (SS 2 English Language)",
+    "category": "English Language",
+    "gradeLabel": "Grade 11 (SS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to write formal speeches and argumentative and expository essays, analyse complex sentences, use the active and passive voice appropriately, use common phrasal verbs correctly, and apply rules of stress and intonation.",
+    "funFact": "📌 Key Memory Rule: A phrasal verb (verb + particle) often has a meaning different from the verb alone: \"put off\" = postpone; \"call off\" = cancel.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Formal speech: addresses a specific audience on an occasion (prize-giving day, a debate, a public lecture).\n• Expository essay: explains a topic with facts and logical organisation.\n• Complex sentence: one main clause plus at least one subordinate clause.\n• Phrasal verb: a verb + adverb/preposition with a special meaning.\n• Stress: emphasis on a syllable or word. Emphatic stress highlights a particular word to change meaning.\n• Intonation: pitch pattern — falling (statements, commands, wh-questions), rising (yes/no questions, uncertainty)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Common phrasal verbs:\n• Look into = investigate. Put up with = tolerate. Turn down = reject. Give up = stop trying.\n• Bring up = raise (a child or topic). Carry out = perform. Run out of = exhaust.\n\nExample 1: \"The meeting has been ___ till Monday.\" → put off.\n\nEmphatic stress: \"KUNLE bought the car.\" (not someone else) vs \"Kunle bought the CAR.\" (not something else).\n\nExpository essay — \"The Causes and Effects of Examination Malpractice\":\n• Introduction: definition. Body: causes (poor preparation, pressure, corrupt officials), effects (devalued certificates, incompetent graduates), remedies. Conclusion.\n\nSpeech format: title and occasion; salutations (\"The Principal, members of staff, invited guests, my fellow students…\"); body; conclusion; \"Thank you.\"\n\nPassive use: preferred when the doer is unknown or unimportant — \"The bridge was commissioned in 2020.\""
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Learn phrasal verbs as whole units of meaning.\n• Emphatic stress depends on what is being contrasted.\n• Speeches need correct salutations and direct address.\n• Expository essays explain; argumentative essays persuade."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: What does \"turn down\" mean in \"She turned down the offer\"?\nSolution: Rejected.\n\nQuestion 2: Which word carries emphatic stress in answer to \"Did Ada buy the shoes?\" — \"No, she BORROWED them.\"?\nSolution: BORROWED.\n\nQuestion 3: Which intonation is used for \"Where are you going?\"\nSolution: Falling."
+      }
+    ],
+    "relatedTopics": [
+      "Essays, Summary & Concord",
+      "Register Analysis",
+      "Oral English"
+    ],
+    "quiz": [
+      {
+        "question": "\"The match was called off.\" \"Called off\" means…",
+        "options": [
+          "Postponed",
+          "Cancelled",
+          "Started",
+          "Won"
+        ],
+        "correctAnswer": 1,
+        "explanation": "\"Call off\" means cancel.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "\"We cannot put up with noise.\" \"Put up with\" means…",
+        "options": [
+          "Tolerate",
+          "Build",
+          "Increase",
+          "Report"
+        ],
+        "correctAnswer": 0,
+        "explanation": "\"Put up with\" means tolerate.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Wh-questions usually take…",
+        "options": [
+          "Rising intonation",
+          "Falling intonation",
+          "No intonation",
+          "Level stress"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Wh-questions normally end with a fall.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

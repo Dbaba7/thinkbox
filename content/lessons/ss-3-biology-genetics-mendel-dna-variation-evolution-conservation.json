@@ -1,0 +1,84 @@
+{
+  "key": "ss 3 biology genetics mendel dna variation evolution conservation",
+  "query": "SS 3 Biology Genetics Mendel DNA Variation Evolution Conservation",
+  "grade": 12,
+  "subject": "Biology (Science)",
+  "lessonTitle": "Genetics, Evolution & Ecology",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.699Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Genetics, Evolution & Ecology (SS 3 Biology (Science))",
+    "category": "Biology (Science)",
+    "gradeLabel": "Grade 12 (SS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain Mendel's laws of inheritance, solve monohybrid crosses, describe the structure of DNA, distinguish types of variation, explain theories of evolution, and discuss conservation of natural resources.",
+    "funFact": "📌 Key Memory Rule: Monohybrid cross of two heterozygotes (Tt × Tt) gives a 3 : 1 phenotypic ratio and a 1 : 2 : 1 genotypic ratio.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Gene: a unit of heredity on a chromosome. Allele: an alternative form of a gene (T or t).\n• Genotype: genetic make-up (TT, Tt, tt). Phenotype: observable trait (tall, short).\n• Homozygous (TT, tt) vs heterozygous (Tt). Dominant alleles mask recessive ones.\n• DNA: deoxyribonucleic acid — a double helix of nucleotides; bases pair A–T and C–G.\n• Variation: differences among organisms — continuous (height, weight) and discontinuous (blood group, tongue rolling).\n• Evolution: gradual change in organisms over generations."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Mendel's laws:\n1. Law of segregation: the two alleles separate during gamete formation.\n2. Law of independent assortment: different genes are inherited independently.\n\nExample 1: Tt × Tt → gametes T, t × T, t → TT, Tt, Tt, tt → 3 tall : 1 short.\n\nExample 2 (test cross): Crossing an unknown tall plant with tt — if any offspring are short, the tall parent was Tt.\n\nSex determination: XX (female), XY (male); the father's gamete decides the sex of the child.\nSickle-cell anaemia: HbAA (normal), HbAS (carrier), HbSS (sufferer). Two carriers (AS × AS) have a 1 in 4 chance of an SS child — hence genotype testing before marriage.\n\nEvolution theories: Lamarck (use and disuse, inheritance of acquired traits — rejected); Darwin (natural selection — survival of the fittest). Evidence: fossils, comparative anatomy, embryology, molecular biology.\n\nConservation: protecting forests, wildlife and soil — game reserves (Yankari, Kainji Lake National Park), afforestation, anti-poaching laws, and sustainable use."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Dominant traits appear with at least one dominant allele.\n• A–T and C–G base pairing in DNA.\n• Continuous variation shows a range; discontinuous falls into distinct groups.\n• Natural selection favours organisms best adapted to their environment."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: What fraction of offspring from AS × AS parents will be SS?\nSolution: 1/4.\n\nQuestion 2: Which base pairs with adenine in DNA?\nSolution: Thymine.\n\nQuestion 3: Give one example of discontinuous variation.\nSolution: Blood group (also tongue rolling)."
+      }
+    ],
+    "relatedTopics": [
+      "Homeostasis & Ecology",
+      "Cell Biology",
+      "Conservation"
+    ],
+    "quiz": [
+      {
+        "question": "A cross between Tt and Tt gives a phenotypic ratio of…",
+        "options": [
+          "1 : 1",
+          "3 : 1",
+          "1 : 2 : 1",
+          "9 : 3 : 3 : 1"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Three dominant-phenotype offspring to one recessive.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "In DNA, cytosine pairs with…",
+        "options": [
+          "Adenine",
+          "Thymine",
+          "Guanine",
+          "Uracil"
+        ],
+        "correctAnswer": 2,
+        "explanation": "C pairs with G.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Who proposed evolution by natural selection?",
+        "options": [
+          "Mendel",
+          "Lamarck",
+          "Darwin",
+          "Pasteur"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Charles Darwin proposed natural selection.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

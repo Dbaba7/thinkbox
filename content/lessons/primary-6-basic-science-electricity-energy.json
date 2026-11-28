@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 basic science electricity energy",
+  "query": "Primary 6 Basic Science Electricity Energy",
+  "grade": 6,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Science & Energy",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.643Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Science & Energy (Primary 6 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to build and explain a simple electric circuit, classify materials as conductors or insulators, describe energy conversions, and suggest ways to conserve energy and the environment.",
+    "funFact": "📌 Key Memory Rule: Current flows only in a closed (complete) circuit.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Electricity: a form of energy from the flow of electric charges.\n• Circuit: a complete path for electricity — cell (battery), wires, switch and bulb.\n• Conductor: a material that allows electricity to pass (copper, iron, aluminium).\n• Insulator: a material that does not allow electricity to pass (plastic, rubber, wood, glass).\n• Energy conversion: changing energy from one form to another.\n• Conservation: using resources wisely so they last."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "A simple circuit:\n• Battery → wire → switch → bulb → wire back to battery.\n• Switch ON (closed circuit): the bulb lights. Switch OFF (open circuit): no light.\n\nExample 1: Why are electric wires covered with plastic? Plastic is an insulator, so it prevents electric shock.\n\nEnergy conversions:\n• Solar panel: light → electrical.\n• Electric iron: electrical → heat.\n• Fan: electrical → movement (kinetic).\n• Plants: light → chemical (food) by photosynthesis.\n\nExample 2: What energy change happens in a torch? Chemical (battery) → electrical → light.\n\nConserving energy and the environment: switch off lights and fans when not in use, use energy-saving bulbs, plant trees, avoid bush burning, reuse and recycle materials.\n\nSafety: never touch switches with wet hands; never insert objects into sockets."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• A circuit must be closed for current to flow.\n• Metals conduct; plastic, rubber and wood insulate.\n• Energy changes form — it is not lost.\n• Saving energy saves money and protects the environment."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name the parts of a simple circuit.\nSolution: A cell (battery), connecting wires, a switch and a bulb.\n\nQuestion 2: Is rubber a conductor or an insulator?\nSolution: An insulator.\n\nQuestion 3: State the energy change in a solar panel.\nSolution: Light energy → electrical energy."
+      }
+    ],
+    "relatedTopics": [
+      "Forms of Energy",
+      "Computer Studies",
+      "Environmental Conservation"
+    ],
+    "quiz": [
+      {
+        "question": "Which material is a good conductor of electricity?",
+        "options": [
+          "Rubber",
+          "Copper",
+          "Plastic",
+          "Wood"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Copper is a metal and conducts electricity well.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "When the switch is open, the circuit is…",
+        "options": [
+          "Complete",
+          "Broken (open), so the bulb is off",
+          "Short",
+          "Stronger"
+        ],
+        "correctAnswer": 1,
+        "explanation": "An open switch breaks the path, so current stops.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "What energy change happens in an electric iron?",
+        "options": [
+          "Heat to electrical",
+          "Electrical to heat",
+          "Light to sound",
+          "Chemical to light"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The iron turns electrical energy into heat.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

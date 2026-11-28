@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 english grammar tenses",
+  "query": "Primary 5 English Grammar Tenses",
+  "grade": 5,
+  "subject": "English Studies",
+  "lessonTitle": "Grammar & Concord",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.625Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Grammar & Concord (Primary 5 English Studies)",
+    "category": "English Studies",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to form and use the present continuous, past continuous, present perfect and past perfect tenses, and make verbs agree with their subjects.",
+    "funFact": "📌 Key Memory Rule: Continuous = be + verb-ing (is eating, was eating). Perfect = have/has/had + past participle (has eaten, had eaten).",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Tense: the form of a verb that shows time.\n• Present continuous: an action happening now — \"She is reading.\"\n• Past continuous: an action that was going on in the past — \"They were playing.\"\n• Present perfect: an action completed recently or with effects now — \"I have finished my homework.\"\n• Past perfect: an action completed before another past action — \"The bus had left before we arrived.\"\n• Concord: agreement between subject and verb."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Forming the tenses with \"write\":\n• Present continuous: I am writing / he is writing / they are writing.\n• Past continuous: I was writing / they were writing.\n• Present perfect: I have written / she has written.\n• Past perfect: we had written.\n\nExample 1: Correct the error — \"She have eaten.\" → \"She has eaten.\" (She → has)\n\nExample 2: Choose the tense — \"When I got home, my mother ___ (cook) dinner.\"\n• Past continuous: was cooking.\n\nExample 3: \"By the time the teacher came, we ___ (finish) the work.\" → had finished (past perfect).\n\nConcord reminders: \"Neither the boy nor his friends were late.\" (verb agrees with the nearer subject, \"friends\") \"Everyone is here.\""
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Continuous tenses use a form of \"be\" + -ing.\n• Perfect tenses use have/has/had + past participle.\n• He/she/it takes \"has\"; I/you/we/they take \"have\".\n• Past perfect shows the earlier of two past actions."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Change to past continuous: \"They play football.\"\nSolution: They were playing football.\n\nQuestion 2: Fill in: \"Tunde ___ (visit) Abuja twice.\"\nSolution: has visited.\n\nQuestion 3: Correct: \"Everybody are happy.\"\nSolution: Everybody is happy."
+      }
+    ],
+    "relatedTopics": [
+      "Formal Letters & Figures of Speech",
+      "Parts of Speech",
+      "Direct & Indirect Speech"
+    ],
+    "quiz": [
+      {
+        "question": "Which sentence is in the present perfect tense?",
+        "options": [
+          "She is eating.",
+          "She has eaten.",
+          "She was eating.",
+          "She eats."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Has + past participle = present perfect.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Choose the correct form: \"They ___ sleeping when the phone rang.\"",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "has"
+        ],
+        "correctAnswer": 1,
+        "explanation": "\"They\" takes \"were\" in the past continuous.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "\"The train ___ left before we reached the station.\"",
+        "options": [
+          "has",
+          "have",
+          "had",
+          "is"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Past perfect shows the earlier past action: had left.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

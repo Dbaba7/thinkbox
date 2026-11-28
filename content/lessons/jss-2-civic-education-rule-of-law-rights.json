@@ -1,0 +1,84 @@
+{
+  "key": "jss 2 civic education rule of law rights",
+  "query": "JSS 2 Civic Education Rule of Law Rights",
+  "grade": 8,
+  "subject": "Social Studies & Civic Education",
+  "lessonTitle": "Governance & Rights",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.667Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Governance & Rights (JSS 2 Social Studies & Civic Education)",
+    "category": "Social Studies & Civic Education",
+    "gradeLabel": "Grade 8 (JSS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe the arms of government and separation of powers, explain the rule of law, discuss national consciousness, and state human rights and their limitations.",
+    "funFact": "📌 Key Memory Rule: Rule of law: no one is above the law, the law applies equally to all, and everyone is entitled to a fair hearing.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Separation of powers: the three arms of government (Legislature, Executive, Judiciary) have separate functions so no one has too much power.\n• Checks and balances: each arm limits the others (e.g. the President can veto a bill; the Senate confirms ministers; courts can declare actions unconstitutional).\n• Rule of law: the supremacy of the law over everyone, including leaders.\n• National consciousness: awareness of and loyalty to one's country.\n• Human rights: basic rights due to every person because they are human."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Principles of the rule of law (A.V. Dicey):\n1. Supremacy of the law.\n2. Equality before the law.\n3. Protection of fundamental human rights (fair hearing).\n\nExample 1: A governor ignores a court order. Which principle is violated? Supremacy of the law (and the separation of powers).\n\nPromoting national consciousness: honouring national symbols, buying made-in-Nigeria goods, the NYSC, national holidays, and patriotism.\n\nHuman rights and limitations: rights can be limited by law in the interest of public safety, public order, public health and the rights of others — e.g. freedom of movement may be restricted during a curfew.\n\nExample 2: Can freedom of expression be used to spread false and harmful stories about someone? No — defamation is limited by law.\n\nOrganisations that protect rights: the courts, the National Human Rights Commission, NGOs and the media."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Three arms, separate powers, mutual checks.\n• Nobody — not even a president — is above the law.\n• Rights carry responsibilities and lawful limits.\n• Patriotism builds national consciousness."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: State the three principles of the rule of law.\nSolution: Supremacy of the law, equality before the law, and protection of fundamental rights.\n\nQuestion 2: Give one example of checks and balances.\nSolution: The President can veto bills passed by the National Assembly.\n\nQuestion 3: Name one body that protects human rights in Nigeria.\nSolution: The National Human Rights Commission (also the courts)."
+      }
+    ],
+    "relatedTopics": [
+      "Social Values & History",
+      "State & Global Governance",
+      "Constitutional Development"
+    ],
+    "quiz": [
+      {
+        "question": "\"No one is above the law\" describes…",
+        "options": [
+          "Federalism",
+          "The rule of law",
+          "Monarchy",
+          "Censorship"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The rule of law means the law is supreme over everyone.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which arm can declare a law unconstitutional?",
+        "options": [
+          "Executive",
+          "Legislature",
+          "Judiciary",
+          "Police"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Courts interpret laws and the Constitution.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "A curfew limits which right?",
+        "options": [
+          "Freedom of movement",
+          "Right to life",
+          "Fair hearing",
+          "Religion"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Curfews restrict movement for public safety.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

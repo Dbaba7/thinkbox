@@ -1,0 +1,84 @@
+{
+  "key": "ss 1 biology cell structure nutrition transport respiration",
+  "query": "SS 1 Biology Cell Structure Nutrition Transport Respiration",
+  "grade": 10,
+  "subject": "Biology (Science)",
+  "lessonTitle": "Cell & Organismal Biology",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.684Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Cell & Organismal Biology (SS 1 Biology (Science))",
+    "category": "Biology (Science)",
+    "gradeLabel": "Grade 10 (SS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe the structure of plant and animal cells, explain levels of organisation and classification, compare plant and animal nutrition, and describe transport systems and respiration.",
+    "funFact": "📌 Key Memory Rule: Aerobic respiration: glucose + oxygen → carbon dioxide + water + energy (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy).",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Cell: the basic unit of life.\n• Organelles: nucleus (controls the cell), cell membrane (controls entry and exit), cytoplasm, mitochondria (respiration), chloroplasts (photosynthesis, plants only), cell wall (plants), large vacuole (plants).\n• Levels of organisation: cell → tissue → organ → system → organism.\n• Classification: Kingdom, Phylum, Class, Order, Family, Genus, Species. Kingdoms: Monera, Protista, Fungi, Plantae, Animalia.\n• Autotrophic nutrition: making food (photosynthesis). Heterotrophic nutrition: obtaining ready-made food."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Plant vs animal cells: only plant cells have a cell wall, chloroplasts and a large central vacuole; animal cells have centrioles.\n\nPhotosynthesis: 6CO₂ + 6H₂O → (light, chlorophyll) → C₆H₁₂O₆ + 6O₂.\n\nTransport systems:\n• Plants: xylem carries water and minerals up from the roots; phloem carries food (sugars) from the leaves (translocation). Transpiration pulls water up.\n• Mammals: the heart, arteries, veins and capillaries; blood consists of plasma, red cells (carry oxygen as oxyhaemoglobin), white cells (fight infection) and platelets (clotting).\n\nRespiration:\n• Aerobic (with oxygen) releases much energy (about 38 ATP per glucose).\n• Anaerobic (without oxygen): in yeast → ethanol + CO₂ (fermentation); in muscles → lactic acid (causes cramps).\n\nExample: Why do athletes feel muscle fatigue after a sprint? Anaerobic respiration builds up lactic acid."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Cell wall, chloroplasts and a large vacuole = plant cell.\n• Xylem carries water up; phloem carries food.\n• Aerobic respiration releases more energy than anaerobic.\n• Binomial nomenclature: Genus + species, e.g. Homo sapiens."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name two organelles found only in plant cells.\nSolution: Cell wall and chloroplast.\n\nQuestion 2: State the function of phloem.\nSolution: Transporting manufactured food (sugars) from leaves to other parts of the plant.\n\nQuestion 3: What are the products of anaerobic respiration in yeast?\nSolution: Ethanol and carbon dioxide (plus a little energy)."
+      }
+    ],
+    "relatedTopics": [
+      "Homeostasis & Ecology",
+      "Genetics & Evolution",
+      "Photosynthesis"
+    ],
+    "quiz": [
+      {
+        "question": "Which organelle is the site of aerobic respiration?",
+        "options": [
+          "Nucleus",
+          "Mitochondrion",
+          "Chloroplast",
+          "Vacuole"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Mitochondria release energy through respiration.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which tissue transports water in plants?",
+        "options": [
+          "Phloem",
+          "Xylem",
+          "Cambium",
+          "Epidermis"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Xylem carries water and minerals upward.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Anaerobic respiration in human muscles produces…",
+        "options": [
+          "Ethanol",
+          "Lactic acid",
+          "Oxygen",
+          "Starch"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Muscles produce lactic acid without enough oxygen.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

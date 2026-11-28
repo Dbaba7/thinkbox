@@ -1,0 +1,84 @@
+{
+  "key": "jss 2 ict word processing presentation internet",
+  "query": "JSS 2 ICT Word Processing Presentation Internet",
+  "grade": 8,
+  "subject": "Computer Studies / ICT",
+  "lessonTitle": "Software & Web Basics",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.665Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Software & Web Basics (JSS 2 Computer Studies / ICT)",
+    "category": "Computer Studies / ICT",
+    "gradeLabel": "Grade 8 (JSS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to create and format documents in a word processor, build a simple slide presentation, apply computer ethics, and browse and search the internet effectively.",
+    "funFact": "📌 Key Memory Rule: Save early, save often — and give files clear names.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Word processing: creating, editing, formatting and printing text documents (Microsoft Word, Google Docs, LibreOffice Writer).\n• Presentation software: creates slide shows (PowerPoint, Google Slides).\n• Computer ethics: rules of right behaviour when using computers.\n• Browser: software for viewing web pages. Search engine: finds information on the web.\n• Hyperlink: clickable text or an image that opens another page."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Word processing skills:\n• Formatting: font, size, bold, italics, alignment, line spacing, bullets.\n• Editing: cut (Ctrl+X), copy (Ctrl+C), paste (Ctrl+V), undo (Ctrl+Z), find and replace.\n• Page setup: margins, orientation, headers and footers, page numbers.\n\nPresentations:\n• One main idea per slide; few words, large text and clear pictures.\n• Use the same theme throughout; add transitions sparingly.\n\nExample 1: Which shortcut undoes your last action? Ctrl+Z.\n\nComputer ethics: do not use others' computers or accounts without permission; do not copy software illegally (piracy); respect privacy; cite your sources.\n\nSearch strategies:\n• Use specific keywords: \"causes of flooding Lagos 2022\".\n• Use quotation marks for exact phrases: \"national anthem of Nigeria\".\n• Use a minus sign to remove words: jaguar -car.\n• Evaluate sources: check the author, date and whether the site is trustworthy.\n\nExample 2: How would you search for the exact phrase \"rule of law\"? Put it in quotation marks."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Ctrl+C copy, Ctrl+V paste, Ctrl+Z undo, Ctrl+S save.\n• Good slides: few words, big text, consistent design.\n• Piracy and hacking are unethical and illegal.\n• Use specific keywords and check sources."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name two presentation software programs.\nSolution: Microsoft PowerPoint and Google Slides.\n\nQuestion 2: What is software piracy?\nSolution: Illegally copying or distributing software.\n\nQuestion 3: Give one tip for an effective web search.\nSolution: Use specific keywords (or quotation marks for exact phrases)."
+      }
+    ],
+    "relatedTopics": [
+      "Computer Generations & Keyboarding",
+      "Algorithms & Spreadsheets",
+      "Online Safety"
+    ],
+    "quiz": [
+      {
+        "question": "Which shortcut copies selected text?",
+        "options": [
+          "Ctrl+V",
+          "Ctrl+C",
+          "Ctrl+X",
+          "Ctrl+P"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Ctrl+C copies; Ctrl+V pastes.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which is presentation software?",
+        "options": [
+          "Excel",
+          "PowerPoint",
+          "Chrome",
+          "Paint"
+        ],
+        "correctAnswer": 1,
+        "explanation": "PowerPoint creates slide presentations.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "To search for an exact phrase you should…",
+        "options": [
+          "Use capital letters",
+          "Put it in quotation marks",
+          "Add many words",
+          "Use only one word"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Quotation marks find the exact phrase.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

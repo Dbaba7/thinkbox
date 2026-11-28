@@ -1,0 +1,51 @@
+{
+  "name": "thinkbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ThinkBox: a children's encyclopedia and learning app for ages 6-14, with curriculum lessons, quizzes, an offline dictionary and a local AI guide.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "seed:thinkbox": "node scripts/seed-thinkbox-articles.mjs",
+    "seed:thinkbox-access": "node scripts/seed-thinkbox-access.mjs",
+    "download:topic-images": "node scripts/download-topic-images.js",
+    "draft:lessons": "node --env-file-if-exists=.env.local scripts/draft-lessons.mjs",
+    "lessons:index": "node scripts/draft-lessons.mjs --index-only",
+    "lessons:build": "node scripts/build-authored-lessons.mjs",
+    "articles:build": "node scripts/build-authored-articles.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "5.2.10",
+    "@fontsource/nunito": "5.2.7",
+    "@fontsource/opendyslexic": "5.2.5",
+    "@google/genai": "1.40.0",
+    "@huggingface/transformers": "4.2.0",
+    "bcryptjs": "2.4.3",
+    "embla-carousel-autoplay": "8.6.0",
+    "embla-carousel-react": "8.6.0",
+    "jsonwebtoken": "9.0.3",
+    "lucide-react": "0.563.0",
+    "mongoose": "8.23.0",
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "resend": "4.8.0",
+    "wordnet-db": "3.1.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.18",
+    "@types/bcryptjs": "2.4.6",
+    "@types/jsonwebtoken": "9.0.10",
+    "@types/node": "20.19.30",
+    "@types/react": "19.2.10",
+    "@types/react-dom": "19.2.3",
+    "dotenv": "17.3.1",
+    "eslint": "9.39.2",
+    "eslint-config-next": "16.1.6",
+    "tailwindcss": "4.1.18",
+    "typescript": "5.9.3"
+  }
+}

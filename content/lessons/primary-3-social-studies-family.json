@@ -1,0 +1,84 @@
+{
+  "key": "primary 3 social studies family",
+  "query": "Primary 3 Social Studies Family",
+  "grade": 3,
+  "subject": "National Values Education (NVE)",
+  "lessonTitle": "Social & Civic Studies",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.602Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Social & Civic Studies (Primary 3 National Values Education (NVE))",
+    "category": "National Values Education (NVE)",
+    "gradeLabel": "Grade 3 (Primary 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe nuclear and extended families, list the duties of family members, and name leaders in the community and their roles.",
+    "funFact": "📌 Key Memory Rule: A family works well when every member does their duty; a community works well when leaders and people cooperate.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Family: a group of people related by blood, marriage or adoption who live together and care for one another.\n• Nuclear family: father, mother and their children.\n• Extended family: the nuclear family plus grandparents, uncles, aunts and cousins.\n• Duty: something you are expected to do.\n• Community: people living together in one area, such as a village or town.\n• Community leader: a person who guides the community, e.g. the Oba, Emir, Obi, village head or councillor."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Duties of family members:\n• Father and mother: provide food, shelter, clothing, school fees, love and good training.\n• Children: obey parents, help with house chores, study hard, respect elders.\n• Grandparents: give advice, tell stories that teach culture and values.\n\nExample 1: Which type of family does Emeka have? He lives with his father, mother, sister and grandmother.\n• Extended family, because the grandmother lives with them.\n\nCommunity leaders and their roles:\n• Traditional rulers settle quarrels and keep customs.\n• Local government councillors bring projects like roads and boreholes.\n• Religious leaders teach good morals.\n\nExample 2: Two neighbours quarrel over land. Who can help settle it?\n• The village head or traditional ruler."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Nuclear family = parents and children.\n• Extended family includes grandparents, uncles, aunts and cousins.\n• Every family member has duties.\n• Children show respect by greeting elders and helping at home.\n• Community leaders keep peace and help development."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name the members of a nuclear family.\nSolution: Father, mother and children.\n\nQuestion 2: Give two duties of children in a family.\nSolution: Obeying parents and helping with house chores (also studying hard).\n\nQuestion 3: Name one traditional ruler title in Nigeria.\nSolution: Oba (also Emir, Obi, Olu)."
+      }
+    ],
+    "relatedTopics": [
+      "National Symbols",
+      "Community Helpers",
+      "Good Manners"
+    ],
+    "quiz": [
+      {
+        "question": "Which family includes grandparents, uncles and cousins?",
+        "options": [
+          "Nuclear family",
+          "Extended family",
+          "School family",
+          "Small family"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The extended family includes relatives beyond parents and children.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which is a duty of parents?",
+        "options": [
+          "Collecting taxes",
+          "Providing food and shelter",
+          "Making laws",
+          "Building roads"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Parents care for their children by providing food, shelter and clothing.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Who settles quarrels in a traditional community?",
+        "options": [
+          "A footballer",
+          "A traditional ruler",
+          "A trader",
+          "A pupil"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Traditional rulers help keep peace and settle disputes.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

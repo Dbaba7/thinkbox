@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 mathematics decimals ratios",
+  "query": "Primary 5 Mathematics Decimals Ratios",
+  "grade": 5,
+  "subject": "Mathematics",
+  "lessonTitle": "Numeration & Decimals",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.622Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Numeration & Decimals (Primary 5 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to write numbers up to 1,000 in Roman numerals, convert between fractions, decimals and percentages, and simplify and share quantities in a given ratio.",
+    "funFact": "📌 Key Memory Rule: Percent means \"out of 100\": 1/2 = 0.5 = 50%. To share in a ratio, add the parts, then find one part.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Roman numerals: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1,000.\n• Decimal: a number with a decimal point, e.g. 0.25.\n• Percentage: a number out of 100, e.g. 25%.\n• Ratio: a comparison of two quantities, e.g. 2 : 3.\n• Simplest form: a ratio or fraction divided by the highest common factor."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Roman numerals:\n• A smaller numeral before a bigger one is subtracted: IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.\n• Example 1: Write 749. 700 = DCC, 40 = XL, 9 = IX → DCCXLIX.\n\nConverting:\n• 3/4 = 3 ÷ 4 = 0.75 = 75%.\n• 0.6 = 60% = 60/100 = 3/5.\n\nExample 2: Simplify 12 : 18. HCF is 6 → 2 : 3.\n\nExample 3: Share ₦600 between Ada and Bayo in the ratio 2 : 3.\n• Total parts = 2 + 3 = 5. One part = 600 ÷ 5 = ₦120.\n• Ada gets 2 × 120 = ₦240; Bayo gets 3 × 120 = ₦360. Check: 240 + 360 = 600 ✓"
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Never repeat a Roman numeral more than three times in a row (IIII is wrong; IV is correct).\n• Fraction → decimal: divide top by bottom. Decimal → percentage: multiply by 100.\n• Simplify ratios like fractions.\n• Ratio sharing: add the parts, divide, then multiply."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Write 94 in Roman numerals.\nSolution: 90 = XC, 4 = IV → XCIV.\n\nQuestion 2: Change 2/5 to a percentage.\nSolution: 2 ÷ 5 = 0.4 → 40%.\n\nQuestion 3: Share 45 sweets in the ratio 4 : 5.\nSolution: 9 parts; one part = 5. Shares: 20 and 25."
+      }
+    ],
+    "relatedTopics": [
+      "Factors & Financial Math",
+      "Geometry & Measurement",
+      "Fractions"
+    ],
+    "quiz": [
+      {
+        "question": "What is 40 in Roman numerals?",
+        "options": [
+          "XXXX",
+          "XL",
+          "LX",
+          "IL"
+        ],
+        "correctAnswer": 1,
+        "explanation": "40 is 10 less than 50: XL.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "What is 0.35 as a percentage?",
+        "options": [
+          "3.5%",
+          "35%",
+          "350%",
+          "0.35%"
+        ],
+        "correctAnswer": 1,
+        "explanation": "0.35 × 100 = 35%.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Share ₦500 in the ratio 3 : 2. What is the larger share?",
+        "options": [
+          "₦200",
+          "₦250",
+          "₦300",
+          "₦350"
+        ],
+        "correctAnswer": 2,
+        "explanation": "5 parts; one part = ₦100; larger share = 3 × 100 = ₦300.",
+        "difficulty": "hard"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "key": "jss 3 business studies trial balance final accounts",
+  "query": "JSS 3 Business Studies Trial Balance Final Accounts",
+  "grade": 9,
+  "subject": "Business Studies",
+  "lessonTitle": "Financial Accounting & Commerce",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.676Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Financial Accounting & Commerce (JSS 3 Business Studies)",
+    "category": "Business Studies",
+    "gradeLabel": "Grade 9 (JSS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to prepare a trial balance, draw up the trading and profit and loss account and balance sheet of a sole trader, use appropriate business communication, and describe careers in commerce.",
+    "funFact": "📌 Key Memory Rule: Gross profit = Net sales − Cost of goods sold. Net profit = Gross profit − Expenses. Assets = Capital + Liabilities.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Trial balance: a list of all ledger balances; total debits should equal total credits.\n• Trading account: finds gross profit.\n• Profit and loss account: finds net profit after expenses.\n• Balance sheet: shows assets, liabilities and capital on a date.\n• Cost of goods sold (COGS) = opening stock + purchases − closing stock.\n• Business communication: letters, memos, emails, reports, phone calls."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example: Ada Stores, year ended 31 December.\n• Sales ₦500,000; opening stock ₦40,000; purchases ₦300,000; closing stock ₦60,000; expenses ₦80,000.\n• COGS = 40,000 + 300,000 − 60,000 = ₦280,000.\n• Gross profit = 500,000 − 280,000 = ₦220,000.\n• Net profit = 220,000 − 80,000 = ₦140,000.\n\nTrial balance rule: debit balances (assets, expenses, purchases, drawings) and credit balances (capital, liabilities, sales, income) must total the same.\n\nBalance sheet: fixed assets (buildings, equipment) + current assets (stock, debtors, cash) = capital + net profit − drawings + liabilities.\n\nBusiness communication: be clear, concise, courteous and correct; a memo is used for internal communication.\n\nCareers in commerce: accountant, banker, insurance broker, marketer, auditor, customs officer, entrepreneur."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• If the trial balance does not agree, look for errors.\n• Gross profit before expenses; net profit after expenses.\n• Assets = Capital + Liabilities.\n• Memos are internal; letters are usually external."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Opening stock ₦10,000, purchases ₦50,000, closing stock ₦15,000. Find COGS.\nSolution: 10,000 + 50,000 − 15,000 = ₦45,000.\n\nQuestion 2: Gross profit ₦90,000; expenses ₦35,000. Find net profit.\nSolution: ₦55,000.\n\nQuestion 3: Name two careers in commerce.\nSolution: Banker and accountant (also insurance broker, marketer)."
+      }
+    ],
+    "relatedTopics": [
+      "Bookkeeping & Ledgers",
+      "Financial Accounting",
+      "Entrepreneurship"
+    ],
+    "quiz": [
+      {
+        "question": "Net sales ₦200,000 and COGS ₦120,000. Gross profit is…",
+        "options": [
+          "₦80,000",
+          "₦320,000",
+          "₦120,000",
+          "₦200,000"
+        ],
+        "correctAnswer": 0,
+        "explanation": "200,000 − 120,000 = ₦80,000.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "In a trial balance, sales is a…",
+        "options": [
+          "Debit balance",
+          "Credit balance",
+          "Asset",
+          "Expense"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sales (income) is a credit balance.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Which document is used for internal communication?",
+        "options": [
+          "Invoice",
+          "Memo",
+          "Receipt",
+          "Cheque"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Memos are internal messages.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

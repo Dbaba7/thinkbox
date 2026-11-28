@@ -1,0 +1,84 @@
+{
+  "key": "jss 2 mathematics pythagoras geometry pie charts",
+  "query": "JSS 2 Mathematics Pythagoras Geometry Pie Charts",
+  "grade": 8,
+  "subject": "Mathematics",
+  "lessonTitle": "Geometry & Data",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.662Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Geometry & Data (JSS 2 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 8 (JSS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to use Pythagoras' theorem to find missing sides in right-angled triangles, solve related word problems, and draw and interpret pie charts.",
+    "funFact": "📌 Key Memory Rule: Pythagoras: hypotenuse² = (side 1)² + (side 2)². Pie chart angle = (value ÷ total) × 360°.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Right-angled triangle: a triangle with one 90° angle.\n• Hypotenuse: the longest side, opposite the right angle.\n• Pythagoras' theorem: c² = a² + b², where c is the hypotenuse.\n• Pythagorean triples: whole-number sets that fit the theorem — (3, 4, 5), (5, 12, 13), (8, 15, 17).\n• Pie chart: a circle divided into sectors to show parts of a whole.\n• Sector angle: the angle at the centre for each category."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1: Find the hypotenuse when the other sides are 6 cm and 8 cm.\n• c² = 36 + 64 = 100 → c = 10 cm.\n\nExample 2: The hypotenuse is 13 m and one side is 5 m. Find the other side.\n• b² = 169 − 25 = 144 → b = 12 m.\n\nExample 3 (word problem): A ladder 10 m long leans against a wall. Its foot is 6 m from the wall. How high up the wall does it reach?\n• h² = 100 − 36 = 64 → h = 8 m.\n\nExample 4 (pie chart): 60 pupils' favourite subjects — Maths 20, English 15, Science 25.\n• Maths = 20/60 × 360 = 120°. English = 15/60 × 360 = 90°. Science = 25/60 × 360 = 150°. Check: 120 + 90 + 150 = 360° ✓\n\nInterpreting: if a sector is 72° out of 360° for 200 people, it represents 72/360 × 200 = 40 people."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• The hypotenuse is always the longest side.\n• To find the hypotenuse, add the squares; to find a shorter side, subtract.\n• Sector angles must add up to 360°.\n• Label every sector or provide a key."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Find the hypotenuse of a right triangle with sides 9 cm and 12 cm.\nSolution: √(81 + 144) = √225 = 15 cm.\n\nQuestion 2: In a pie chart of 90 students, 30 chose football. What is the sector angle?\nSolution: 30/90 × 360 = 120°.\n\nQuestion 3: Is a triangle with sides 7, 24 and 25 right-angled?\nSolution: 7² + 24² = 49 + 576 = 625 = 25² → yes."
+      }
+    ],
+    "relatedTopics": [
+      "Directed Numbers",
+      "Trigonometry",
+      "Statistics"
+    ],
+    "quiz": [
+      {
+        "question": "A right triangle has sides 5 cm and 12 cm. Find the hypotenuse.",
+        "options": [
+          "13 cm",
+          "17 cm",
+          "7 cm",
+          "15 cm"
+        ],
+        "correctAnswer": 0,
+        "explanation": "√(25 + 144) = √169 = 13 cm.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "In a pie chart, 25% of the data takes an angle of…",
+        "options": [
+          "25°",
+          "45°",
+          "90°",
+          "180°"
+        ],
+        "correctAnswer": 2,
+        "explanation": "25% of 360° = 90°.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "A 15 m ladder reaches 12 m up a wall. How far is its foot from the wall?",
+        "options": [
+          "3 m",
+          "9 m",
+          "27 m",
+          "6 m"
+        ],
+        "correctAnswer": 1,
+        "explanation": "√(225 − 144) = √81 = 9 m.",
+        "difficulty": "hard"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

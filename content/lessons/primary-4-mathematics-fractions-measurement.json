@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 mathematics fractions measurement",
+  "query": "Primary 4 Mathematics Fractions Measurement",
+  "grade": 4,
+  "subject": "Mathematics",
+  "lessonTitle": "Fractions & Measurement",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.608Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Fractions & Measurement (Primary 4 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to find equivalent fractions, compare fractions, convert between units of length and mass, and calculate time intervals.",
+    "funFact": "📌 Key Memory Rule: Multiply or divide the top and bottom of a fraction by the same number to get an equivalent fraction.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Equivalent fractions: fractions that have the same value, e.g. 1/2 = 2/4 = 4/8.\n• Comparing fractions: deciding which fraction is bigger.\n• Common denominator: the same bottom number used to compare fractions.\n• Units: 1 km = 1,000 m; 1 m = 100 cm; 1 kg = 1,000 g.\n• Time: 1 hour = 60 minutes; 1 minute = 60 seconds."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (equivalent): Find two fractions equal to 2/3.\n• 2/3 × 2/2 = 4/6. 2/3 × 3/3 = 6/9.\n\nExample 2 (comparing): Which is bigger, 3/4 or 5/8?\n• Change 3/4 to eighths: 3/4 = 6/8. Since 6/8 > 5/8, 3/4 is bigger.\n\nExample 3 (length): Change 3.5 km to metres.\n• 3.5 × 1,000 = 3,500 m.\n\nExample 4 (time): A school assembly starts at 7:45 a.m. and ends at 8:20 a.m. How long is it?\n• 7:45 to 8:00 = 15 minutes; 8:00 to 8:20 = 20 minutes. Total = 35 minutes."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Same denominator → the bigger numerator is the bigger fraction.\n• To compare, first make the denominators the same.\n• Multiply to change big units to small units (km → m).\n• Divide to change small units to big units (g → kg).\n• Count time in steps to the next hour."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Fill in: 3/5 = ?/10\nSolution: 5 × 2 = 10, so 3 × 2 = 6 → 6/10.\n\nQuestion 2: Change 4,500 g to kg.\nSolution: 4,500 ÷ 1,000 = 4.5 kg.\n\nQuestion 3: A film starts at 2:30 p.m. and lasts 1 hour 45 minutes. When does it end?\nSolution: 2:30 + 1 hour = 3:30; + 45 minutes = 4:15 p.m."
+      }
+    ],
+    "relatedTopics": [
+      "Operations & Numeration",
+      "Geometry & Data",
+      "Decimals"
+    ],
+    "quiz": [
+      {
+        "question": "Which fraction is equivalent to 1/2?",
+        "options": [
+          "2/3",
+          "3/6",
+          "1/4",
+          "2/5"
+        ],
+        "correctAnswer": 1,
+        "explanation": "1/2 × 3/3 = 3/6.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which is bigger: 2/3 or 7/12?",
+        "options": [
+          "2/3",
+          "7/12",
+          "They are equal",
+          "Cannot tell"
+        ],
+        "correctAnswer": 0,
+        "explanation": "2/3 = 8/12, and 8/12 > 7/12.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "How many minutes are in 2 hours 15 minutes?",
+        "options": [
+          "115",
+          "135",
+          "215",
+          "125"
+        ],
+        "correctAnswer": 1,
+        "explanation": "2 × 60 = 120, plus 15 = 135 minutes.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

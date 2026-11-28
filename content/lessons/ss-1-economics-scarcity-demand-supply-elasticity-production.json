@@ -1,0 +1,84 @@
+{
+  "key": "ss 1 economics scarcity demand supply elasticity production",
+  "query": "SS 1 Economics Scarcity Demand Supply Elasticity Production",
+  "grade": 10,
+  "subject": "Economics (Commercial / Humanities)",
+  "lessonTitle": "Microeconomics & Production",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.685Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Microeconomics & Production (SS 1 Economics (Commercial / Humanities))",
+    "category": "Economics (Commercial / Humanities)",
+    "gradeLabel": "Grade 10 (SS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain scarcity, choice, scale of preference and opportunity cost, state the laws of demand and supply, calculate price elasticity of demand, describe the factors of production, and explain the Malthusian theory of population.",
+    "funFact": "📌 Key Memory Rule: Opportunity cost is the alternative forgone. Price elasticity of demand = % change in quantity demanded ÷ % change in price.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Scarcity: limited resources compared with unlimited wants.\n• Choice: selecting among alternatives because of scarcity.\n• Scale of preference: a list of wants arranged in order of importance.\n• Opportunity cost: the next best alternative forgone.\n• Demand: quantity of a good consumers are willing and able to buy at a given price.\n• Supply: quantity producers are willing and able to offer for sale at a given price.\n• Factors of production: land (rent), labour (wages), capital (interest), entrepreneur (profit)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Laws:\n• Law of demand: the higher the price, the lower the quantity demanded (other things being equal).\n• Law of supply: the higher the price, the higher the quantity supplied.\n• Equilibrium: where demand equals supply.\n\nExample 1 (opportunity cost): Tola has ₦5,000 and chooses a textbook over a shirt. The opportunity cost is the shirt.\n\nExample 2 (elasticity): Price rises from ₦100 to ₦120 (20%), and quantity falls from 50 to 40 (20%).\n• PED = 20% ÷ 20% = 1 → unitary elastic.\n• PED > 1: elastic (luxuries); PED < 1: inelastic (necessities such as salt).\n\nProduction: division of labour increases efficiency; the law of diminishing returns says that adding more of a variable factor to a fixed factor eventually reduces extra output.\n\nMalthusian theory: population grows geometrically (2, 4, 8, 16…) while food supply grows arithmetically (1, 2, 3, 4…), leading to shortages unless checked. Criticisms: Malthus underestimated technology and the effects of family planning."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Scarcity forces choice; choice involves opportunity cost.\n• Demand falls as price rises; supply rises as price rises.\n• Necessities are price-inelastic; luxuries are elastic.\n• Rewards: land → rent, labour → wages, capital → interest, entrepreneur → profit."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Define opportunity cost.\nSolution: The alternative forgone when a choice is made.\n\nQuestion 2: Price falls by 10% and quantity demanded rises by 30%. Find PED and classify.\nSolution: 30 ÷ 10 = 3 → elastic.\n\nQuestion 3: What is the reward for capital?\nSolution: Interest."
+      }
+    ],
+    "relatedTopics": [
+      "Market Structures & National Income",
+      "Public Finance & Trade",
+      "Financial Accounting"
+    ],
+    "quiz": [
+      {
+        "question": "The reward for land as a factor of production is…",
+        "options": [
+          "Wages",
+          "Rent",
+          "Interest",
+          "Profit"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Land earns rent.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "If a 10% price rise causes a 5% fall in quantity demanded, demand is…",
+        "options": [
+          "Elastic",
+          "Inelastic",
+          "Unitary",
+          "Perfectly elastic"
+        ],
+        "correctAnswer": 1,
+        "explanation": "PED = 5/10 = 0.5 < 1, so inelastic.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Malthus said population grows…",
+        "options": [
+          "Arithmetically",
+          "Geometrically",
+          "Not at all",
+          "At the same rate as food"
+        ],
+        "correctAnswer": 1,
+        "explanation": "He argued population grows geometrically.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

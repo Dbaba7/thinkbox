@@ -1,0 +1,84 @@
+{
+  "key": "ss 1 civic education data processing hardware",
+  "query": "SS 1 Civic Education Data Processing Hardware",
+  "grade": 10,
+  "subject": "Civic Education & ICT",
+  "lessonTitle": "Civic Values & Data Processing",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.688Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Civic Values & Data Processing (SS 1 Civic Education & ICT)",
+    "category": "Civic Education & ICT",
+    "gradeLabel": "Grade 10 (SS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain citizenship values and democratic processes, describe the data processing cycle, classify computer hardware, and explain the layers of software architecture.",
+    "funFact": "📌 Key Memory Rule: Data processing cycle: Input → Processing → Output → Storage (with feedback).",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Citizenship values: honesty, integrity, patriotism, responsibility, tolerance.\n• Democratic processes: elections, voter registration, political party participation, and public debate.\n• Data: raw facts. Information: processed data with meaning.\n• Data processing: converting data into information.\n• Hardware: input devices, the system unit (CPU: control unit, ALU, registers), memory (RAM, ROM), storage (HDD, SSD, flash), and output devices.\n• Software architecture: hardware → operating system → application software → user."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Democratic processes in Nigeria: INEC conducts elections; citizens aged 18 and above register and vote; participation includes joining parties, campaigning peacefully and holding leaders accountable.\n\nExample 1: Which body conducts elections in Nigeria? INEC (Independent National Electoral Commission).\n\nData processing methods: manual, mechanical and electronic (computer). Modes: batch processing (payroll), real-time processing (ATM transactions), online processing.\n\nExample 2: Students' scores (data) are entered, totals and averages are calculated (processing), and report cards are printed (output) and saved (storage).\n\nCPU parts: the Control Unit directs operations; the ALU performs arithmetic and logic; registers hold data temporarily.\n\nMemory: RAM is volatile (lost when power is off); ROM is non-volatile (keeps start-up instructions). Units: 8 bits = 1 byte; 1 KB = 1,024 bytes; then MB, GB and TB."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Good citizens vote, obey laws and promote tolerance.\n• Data becomes information through processing.\n• CPU = Control Unit + ALU + registers.\n• RAM is temporary; ROM is permanent."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Differentiate data from information.\nSolution: Data are raw facts; information is processed, meaningful data.\n\nQuestion 2: Name the three parts of the CPU.\nSolution: Control Unit, ALU and registers.\n\nQuestion 3: What is the minimum voting age in Nigeria?\nSolution: 18 years."
+      }
+    ],
+    "relatedTopics": [
+      "Database Systems & Data Security",
+      "Networking & Web Design",
+      "Democracy"
+    ],
+    "quiz": [
+      {
+        "question": "Which memory loses its contents when power is off?",
+        "options": [
+          "ROM",
+          "RAM",
+          "Hard disk",
+          "Flash drive"
+        ],
+        "correctAnswer": 1,
+        "explanation": "RAM is volatile.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which part of the CPU performs calculations?",
+        "options": [
+          "Control Unit",
+          "ALU",
+          "RAM",
+          "Monitor"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Arithmetic and Logic Unit does calculations and comparisons.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "ATM withdrawals are an example of…",
+        "options": [
+          "Batch processing",
+          "Real-time processing",
+          "Manual processing",
+          "Mechanical processing"
+        ],
+        "correctAnswer": 1,
+        "explanation": "ATMs update accounts immediately.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

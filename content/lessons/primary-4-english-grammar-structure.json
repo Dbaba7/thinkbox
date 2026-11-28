@@ -1,0 +1,84 @@
+{
+  "key": "primary 4 english grammar structure",
+  "query": "Primary 4 English Grammar Structure",
+  "grade": 4,
+  "subject": "English Studies",
+  "lessonTitle": "Grammar & Structure",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.611Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Grammar & Structure (Primary 4 English Studies)",
+    "category": "English Studies",
+    "gradeLabel": "Grade 4 (Primary 4)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to identify adverbs, prepositions and conjunctions in sentences, use them correctly, and make the verb agree with its subject.",
+    "funFact": "📌 Key Memory Rule: A singular subject takes a singular verb (She runs); a plural subject takes a plural verb (They run).",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Adverb: a word that tells how, when or where an action happens (quickly, yesterday, here).\n• Preposition: a word that shows position or relationship (in, on, under, beside, between).\n• Conjunction: a joining word (and, but, or, because, so).\n• Subject: who or what the sentence is about.\n• Subject-verb agreement: the verb must match the subject in number."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Adverbs: \"Chika sang beautifully.\" (how) \"We travelled yesterday.\" (when)\nPrepositions: \"The book is on the table.\" \"The cat hid under the chair.\"\nConjunctions: \"I was hungry, so I ate.\" \"She is tired but happy.\"\n\nExample 1: Underline the adverb: \"The boy ran quickly to school.\"\n• quickly — it tells how he ran.\n\nExample 2 (agreement):\n• The girl plays football. (singular subject → plays)\n• The girls play football. (plural subject → play)\n• Each of the pupils has a book. (\"each\" is singular → has)"
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Many adverbs end in -ly, but not all (fast, well, soon).\n• Prepositions usually come before a noun or pronoun.\n• Conjunctions join words, phrases or sentences.\n• Singular subject + verb with -s; plural subject + verb without -s."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Choose the correct verb: \"My brother (go/goes) to school.\"\nSolution: goes — \"my brother\" is singular.\n\nQuestion 2: Join with a conjunction: \"It rained. We stayed indoors.\"\nSolution: It rained, so we stayed indoors.\n\nQuestion 3: Identify the preposition: \"The ball is between the two chairs.\"\nSolution: between."
+      }
+    ],
+    "relatedTopics": [
+      "Composition & Reading",
+      "Tenses",
+      "Parts of Speech"
+    ],
+    "quiz": [
+      {
+        "question": "Which word is an adverb? \"She spoke softly.\"",
+        "options": [
+          "She",
+          "spoke",
+          "softly",
+          "none"
+        ],
+        "correctAnswer": 2,
+        "explanation": "\"Softly\" tells how she spoke.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "The dogs barks loudly.",
+          "The dog bark loudly.",
+          "The dogs bark loudly.",
+          "The dog are barking."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Plural subject \"dogs\" takes the plural verb \"bark\".",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Which word is a conjunction?",
+        "options": [
+          "Under",
+          "Because",
+          "Quickly",
+          "Table"
+        ],
+        "correctAnswer": 1,
+        "explanation": "\"Because\" joins two ideas.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "key": "ss 2 civic education database systems data security",
+  "query": "SS 2 Civic Education Database Systems Data Security",
+  "grade": 11,
+  "subject": "Civic Education & ICT",
+  "lessonTitle": "Rights & Database Systems",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.696Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Rights & Database Systems (SS 2 Civic Education & ICT)",
+    "category": "Civic Education & ICT",
+    "gradeLabel": "Grade 11 (SS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain the rule of law, describe human trafficking and how to prevent it, explain database management systems, and apply data security and computer ethics.",
+    "funFact": "📌 Key Memory Rule: Data security rests on Confidentiality, Integrity and Availability (the CIA triad).",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Rule of law: the supremacy of the law, equality before the law, and protection of rights.\n• Human trafficking: the recruitment and movement of persons by force, fraud or deception for exploitation (forced labour, sexual exploitation).\n• Database Management System (DBMS): software for creating and managing databases (MS Access, MySQL, Oracle).\n• Table, record (row), field (column), primary key, query, form, report.\n• Data security: protecting data from unauthorised access, corruption or loss.\n• Computer ethics: moral principles for computer use."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Human trafficking in Nigeria: lures include fake job offers abroad and fake scholarships. Agency: NAPTIP. Prevention: verify offers, insist on proper travel documents, report suspicious recruiters, and educate communities.\n\nExample 1: A stranger promises a free job abroad but asks you to travel without a passport. What should you do? Refuse and report to NAPTIP or the police.\n\nDBMS functions: data storage, retrieval with queries (SQL: SELECT name FROM students WHERE class = 'SS2';), updating, security (user permissions), and backup.\n\nExample 2: Which object in Access asks a question of the data? A query.\n\nData security measures: strong passwords and two-factor authentication, encryption, firewalls, antivirus software, regular backups, physical security.\nThreats: viruses and malware, phishing, hacking, data theft, power failure.\n\nComputer ethics: respect privacy, avoid piracy and plagiarism, do not hack, and use resources responsibly. Nigeria's Cybercrimes (Prohibition, Prevention, etc.) Act 2015 punishes cybercrime."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Report trafficking to NAPTIP or the police.\n• A DBMS stores, retrieves and protects data.\n• Back up data and use encryption and strong passwords.\n• Phishing tricks users into revealing information — verify before you click."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: State the three elements of the CIA triad.\nSolution: Confidentiality, integrity and availability.\n\nQuestion 2: Give two examples of DBMS software.\nSolution: MySQL and Microsoft Access (also Oracle).\n\nQuestion 3: Name the agency that fights human trafficking in Nigeria.\nSolution: NAPTIP."
+      }
+    ],
+    "relatedTopics": [
+      "Data Processing & Hardware",
+      "Networking & Web Design",
+      "Human Rights"
+    ],
+    "quiz": [
+      {
+        "question": "A fake email asking for your bank password is…",
+        "options": [
+          "Encryption",
+          "Phishing",
+          "Backup",
+          "Firewall"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Phishing tricks users into revealing information.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "In a database, a column is called a…",
+        "options": [
+          "Record",
+          "Field",
+          "Report",
+          "Form"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Columns are fields; rows are records.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which law punishes cybercrime in Nigeria?",
+        "options": [
+          "Land Use Act",
+          "Cybercrimes Act 2015",
+          "Electoral Act",
+          "Companies Act"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Cybercrimes (Prohibition, Prevention, etc.) Act 2015.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

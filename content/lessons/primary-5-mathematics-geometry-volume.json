@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 mathematics geometry volume",
+  "query": "Primary 5 Mathematics Geometry Volume",
+  "grade": 5,
+  "subject": "Mathematics",
+  "lessonTitle": "Geometry & Measurement",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.624Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Geometry & Measurement (Primary 5 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to calculate the area of rectangles and squares, find the volume of cubes and cuboids, and identify types of lines and angles.",
+    "funFact": "📌 Key Memory Rule: Area = length × width (square units). Volume of a cuboid = length × width × height (cubic units).",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Area: the space inside a flat shape, in cm² or m².\n• Volume: the space inside a solid, in cm³ or m³.\n• Cube: a solid with 6 equal square faces. Cuboid: a box with rectangular faces.\n• Parallel lines: never meet. Perpendicular lines: meet at a right angle (90°).\n• Angles: acute (less than 90°), right (90°), obtuse (between 90° and 180°), straight (180°), reflex (more than 180°)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1: Find the area of a classroom floor 8 m by 6 m.\n• Area = 8 × 6 = 48 m².\n\nExample 2: Find the volume of a cuboid 10 cm × 5 cm × 4 cm.\n• V = 10 × 5 × 4 = 200 cm³.\n\nExample 3: A cube has edges of 3 cm. Find its volume.\n• V = 3 × 3 × 3 = 27 cm³.\n\nExample 4 (angles): Name each angle — 45° (acute), 90° (right), 120° (obtuse), 200° (reflex).\n\nExample 5: A water tank is 2 m long, 1 m wide and 1.5 m high. How many cubic metres of water can it hold?\n• V = 2 × 1 × 1.5 = 3 m³."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Area uses square units; volume uses cubic units.\n• Volume of a cube = side × side × side.\n• Acute < 90° < obtuse < 180° < reflex.\n• Railway lines are a good example of parallel lines."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Find the area of a square of side 7 cm.\nSolution: 7 × 7 = 49 cm².\n\nQuestion 2: Find the volume of a box 6 cm × 4 cm × 5 cm.\nSolution: 6 × 4 × 5 = 120 cm³.\n\nQuestion 3: What type of angle measures 135°?\nSolution: Obtuse."
+      }
+    ],
+    "relatedTopics": [
+      "Perimeter",
+      "Decimals & Ratios",
+      "Composite Shapes"
+    ],
+    "quiz": [
+      {
+        "question": "What is the volume of a cube with sides of 4 cm?",
+        "options": [
+          "16 cm³",
+          "48 cm³",
+          "64 cm³",
+          "12 cm³"
+        ],
+        "correctAnswer": 2,
+        "explanation": "4 × 4 × 4 = 64 cm³.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "An angle of 75° is…",
+        "options": [
+          "Acute",
+          "Right",
+          "Obtuse",
+          "Reflex"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Angles less than 90° are acute.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What is the area of a rectangle 9 m by 4 m?",
+        "options": [
+          "13 m²",
+          "26 m²",
+          "36 m²",
+          "18 m²"
+        ],
+        "correctAnswer": 2,
+        "explanation": "9 × 4 = 36 m².",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

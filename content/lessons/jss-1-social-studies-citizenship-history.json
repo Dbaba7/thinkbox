@@ -1,0 +1,84 @@
+{
+  "key": "jss 1 social studies citizenship history",
+  "query": "JSS 1 Social Studies Citizenship History",
+  "grade": 7,
+  "subject": "Social Studies & Civic Education",
+  "lessonTitle": "Civic & Social Values",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.657Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Civic & Social Values (JSS 1 Social Studies & Civic Education)",
+    "category": "Social Studies & Civic Education",
+    "gradeLabel": "Grade 7 (JSS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe our social environment, explain how a person becomes a Nigerian citizen, discuss positive values and cultural diversity, and outline key events in Nigerian history.",
+    "funFact": "📌 Key Memory Rule: Unity in diversity: Nigeria's many cultures are a strength when we respect one another.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Social environment: the people, institutions and relationships around us — family, school, religious bodies, community.\n• Citizen: a legal member of a country with rights and duties.\n• Ways of becoming a Nigerian citizen: by birth, by registration (e.g. marriage) and by naturalisation.\n• Values: beliefs that guide behaviour — honesty, integrity, respect, hard work.\n• Culture: the total way of life of a people — language, food, dress, religion, festivals.\n• Cultural diversity: many cultures existing together."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Key dates in Nigerian history:\n• 1914: Amalgamation of the Northern and Southern Protectorates by Lord Lugard.\n• 1 October 1960: Independence from Britain.\n• 1963: Nigeria became a republic.\n• 1967–1970: Civil War.\n• 1976: The 19-state structure (today 36 states and the FCT, Abuja).\n• 1991: Abuja became the Federal Capital.\n• 1999: Return to democratic rule (Fourth Republic).\n\nExample 1: Who amalgamated Nigeria in 1914? Lord Frederick Lugard.\n\nExample 2: Name three major ethnic groups. Hausa, Yoruba and Igbo — alongside many others such as Ijaw, Kanuri, Tiv, Ibibio, Fulani and Edo.\n\nPromoting unity: inter-ethnic marriages, Unity Schools, NYSC, sports, and respecting other people's religions and languages."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Citizenship is by birth, registration or naturalisation.\n• Good values make good citizens.\n• Nigeria has 36 states plus the FCT and over 250 ethnic groups.\n• 1914 amalgamation; 1960 independence; 1963 republic; 1999 democracy."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: State three ways of becoming a Nigerian citizen.\nSolution: By birth, registration and naturalisation.\n\nQuestion 2: When did Nigeria gain independence?\nSolution: 1 October 1960.\n\nQuestion 3: Give two ways of promoting national unity.\nSolution: The NYSC scheme and Unity Schools (also sports, inter-ethnic marriage)."
+      }
+    ],
+    "relatedTopics": [
+      "Rule of Law & Rights",
+      "State & Federal Government",
+      "Culture & Traditions"
+    ],
+    "quiz": [
+      {
+        "question": "In which year was Nigeria amalgamated?",
+        "options": [
+          "1900",
+          "1914",
+          "1960",
+          "1963"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Lord Lugard amalgamated the protectorates in 1914.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which is NOT a way of becoming a Nigerian citizen?",
+        "options": [
+          "Birth",
+          "Registration",
+          "Naturalisation",
+          "Visiting as a tourist"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Tourists do not become citizens.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "How many states does Nigeria have?",
+        "options": [
+          "19",
+          "21",
+          "36",
+          "37"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Nigeria has 36 states plus the FCT.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

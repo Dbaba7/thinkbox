@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 agriculture pests meal planning",
+  "query": "Primary 6 Agriculture Pests Meal Planning",
+  "grade": 6,
+  "subject": "Pre-Vocational Studies (PVS)",
+  "lessonTitle": "Agriculture & Home Economics",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.648Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Agriculture & Home Economics (Primary 6 Pre-Vocational Studies (PVS))",
+    "category": "Pre-Vocational Studies (PVS)",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to keep simple farm records, identify common crop pests and how to control them, apply consumer education when buying goods, and plan balanced meals for a family.",
+    "funFact": "📌 Key Memory Rule: Good records help farmers know whether they make a profit; a balanced diet includes every food class.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Farm records: written information about farm activities — inventory, sales, expenses, production.\n• Pest: an animal that damages crops — locusts, weevils, stem borers, grasshoppers, rodents.\n• Pest control: methods to reduce pests — chemical, biological, cultural, physical.\n• Consumer: a person who buys goods and services.\n• Meal planning: deciding in advance what meals to prepare, considering nutrition, budget and family needs."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Farm records:\n• Sales record: what was sold, quantity and price.\n• Expenditure record: money spent on seeds, fertiliser and labour.\n• Profit = total sales − total expenses.\n\nExample 1: A farmer spent ₦60,000 and sold maize for ₦95,000. Profit = ₦35,000.\n\nPest control methods:\n• Cultural: crop rotation, early planting, clearing weeds.\n• Physical/mechanical: hand-picking, traps.\n• Chemical: insecticides (used with care and protective clothing).\n• Biological: using natural enemies (e.g. ladybirds eat aphids).\n\nConsumer education: check expiry dates, ask for receipts, compare prices, avoid fake products, know your right to complain.\n\nMeal planning: plan breakfast, lunch and dinner; include carbohydrates, proteins, vitamins, fats and water; consider age (children and pregnant women need more protein) and the family budget.\n\nExample 2: A balanced lunch — rice (carbohydrate), beans and fish (protein), vegetables (vitamins), palm oil (fat), and water."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Records show profit or loss.\n• Combine pest control methods; use chemicals safely.\n• Always check expiry dates and keep receipts.\n• Plan meals with all the food classes and within the budget."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name two crop pests.\nSolution: Locusts and weevils (also stem borers, grasshoppers).\n\nQuestion 2: What is biological pest control?\nSolution: Using natural enemies of pests to reduce them.\n\nQuestion 3: Give two things a wise consumer should check before buying.\nSolution: The expiry date and the price (also quality and the receipt)."
+      }
+    ],
+    "relatedTopics": [
+      "Soil & Animal Husbandry",
+      "Food Nutrients",
+      "Farm Tools"
+    ],
+    "quiz": [
+      {
+        "question": "Which is a crop pest?",
+        "options": [
+          "Earthworm",
+          "Weevil",
+          "Bee",
+          "Butterfly"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Weevils damage stored grains.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Using ladybirds to eat aphids is…",
+        "options": [
+          "Chemical control",
+          "Biological control",
+          "Cultural control",
+          "Irrigation"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Using natural enemies is biological control.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "A farmer spent ₦40,000 and sold produce for ₦70,000. What is the profit?",
+        "options": [
+          "₦110,000",
+          "₦30,000",
+          "₦40,000",
+          "₦70,000"
+        ],
+        "correctAnswer": 1,
+        "explanation": "70,000 − 40,000 = ₦30,000.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

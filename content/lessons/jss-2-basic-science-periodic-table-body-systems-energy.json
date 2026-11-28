@@ -1,0 +1,84 @@
+{
+  "key": "jss 2 basic science periodic table body systems energy",
+  "query": "JSS 2 Basic Science Periodic Table Body Systems Energy",
+  "grade": 8,
+  "subject": "Basic Science",
+  "lessonTitle": "Biology & Chemistry Basics",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.662Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Biology & Chemistry Basics (JSS 2 Basic Science)",
+    "category": "Basic Science",
+    "gradeLabel": "Grade 8 (JSS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to describe changes during adolescence and human reproduction, outline the respiratory and skeletal systems, give an overview of the periodic table, and explain work, energy, power and heat transfer.",
+    "funFact": "📌 Key Memory Rule: Work = Force × Distance (joules). Power = Work ÷ Time (watts). Heat travels by conduction, convection and radiation.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Puberty: the stage when the body becomes able to reproduce (about 10–16 years).\n• Respiratory system: nose, trachea, bronchi, lungs (alveoli) — takes in oxygen and removes carbon dioxide.\n• Periodic table: an arrangement of elements by atomic number; vertical columns are groups, horizontal rows are periods.\n• Work: done when a force moves an object. Energy: the ability to do work. Power: the rate of doing work.\n• Heat transfer: conduction (solids), convection (liquids and gases), radiation (no medium needed)."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Adolescence: growth spurts; voice deepens in boys; breasts develop and menstruation begins in girls; hygiene and good nutrition become even more important. Reproduction begins when a male sperm cell fertilises a female egg cell.\n\nBreathing: inhaled air reaches the alveoli, where oxygen passes into the blood and carbon dioxide passes out.\n\nPeriodic table: the first 20 elements are H, He, Li, Be, B, C, N, O, F, Ne, Na, Mg, Al, Si, P, S, Cl, Ar, K, Ca. Group 1 = alkali metals; Group 18 (0) = noble gases.\n\nExample 1: A boy pushes a box with 50 N over 4 m. Work = 50 × 4 = 200 J.\nExample 2: If he does this in 10 s, Power = 200 ÷ 10 = 20 W.\n\nHeat transfer examples: a metal spoon in hot tea (conduction); a pot of boiling water (convection); warmth from the sun (radiation)."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Puberty brings physical and emotional changes — ask trusted adults for guidance.\n• Gas exchange happens in the alveoli.\n• Groups are columns; periods are rows.\n• Work in joules, power in watts."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Where does gas exchange take place in the lungs?\nSolution: In the alveoli.\n\nQuestion 2: A crane lifts a 2,000 N load 5 m in 20 s. Find the power.\nSolution: Work = 10,000 J; Power = 10,000 ÷ 20 = 500 W.\n\nQuestion 3: How does heat reach the Earth from the sun?\nSolution: By radiation."
+      }
+    ],
+    "relatedTopics": [
+      "Genetics & Petrochemicals",
+      "Human Body Systems",
+      "Electricity"
+    ],
+    "quiz": [
+      {
+        "question": "What is the SI unit of power?",
+        "options": [
+          "Joule",
+          "Newton",
+          "Watt",
+          "Metre"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Power is measured in watts.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Heat moving through a metal rod is called…",
+        "options": [
+          "Radiation",
+          "Convection",
+          "Conduction",
+          "Evaporation"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Heat moves through solids by conduction.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "A force of 30 N moves an object 5 m. How much work is done?",
+        "options": [
+          "6 J",
+          "35 J",
+          "150 J",
+          "25 J"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Work = 30 × 5 = 150 J.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

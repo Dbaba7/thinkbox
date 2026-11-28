@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 civic education government rights",
+  "query": "Primary 5 Civic Education Government Rights",
+  "grade": 5,
+  "subject": "National Values Education (NVE)",
+  "lessonTitle": "Civic & Social Rights",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.631Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Civic & Social Rights (Primary 5 National Values Education (NVE))",
+    "category": "National Values Education (NVE)",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain the importance of national unity, state civic obligations, describe the three arms of government, and recognise and report child trafficking.",
+    "funFact": "📌 Key Memory Rule: The Legislature makes laws, the Executive carries them out, and the Judiciary interprets them.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• National unity: people of different tribes and religions living together peacefully as one nation.\n• Civic obligation: a duty a citizen owes the country.\n• Government: the people and institutions that run a country.\n• Legislature: the National Assembly (Senate and House of Representatives) — makes laws.\n• Executive: the President, ministers and civil servants — carries out laws.\n• Judiciary: the courts — interpret laws and settle disputes.\n• Child trafficking: moving children from their homes to exploit them for labour or abuse."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Promoting national unity: the NYSC scheme, Unity Schools (Federal Government Colleges), national sports, and respect for all cultures.\n\nCivic obligations: obeying laws, paying taxes, voting (adults 18+), respecting national symbols, protecting public property.\n\nExample 1: Which arm of government would decide if a law has been broken? The Judiciary (courts).\n\nExample 2: The governor of a state belongs to which arm of government? The Executive (at state level).\n\nChild trafficking warning signs: strangers promising good jobs or free schooling in a city, children taken without their parents' full knowledge.\nWhat to do: tell parents, teachers or the police. NAPTIP (National Agency for the Prohibition of Trafficking in Persons) fights trafficking in Nigeria."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Unity is strength — Nigeria has over 250 ethnic groups.\n• Legislature: makes laws; Executive: implements; Judiciary: interprets.\n• Citizens have rights and duties.\n• Report suspected trafficking to adults, police or NAPTIP."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Name the three arms of government.\nSolution: Legislature, Executive and Judiciary.\n\nQuestion 2: Which arm makes laws?\nSolution: The Legislature.\n\nQuestion 3: Name the agency that fights human trafficking in Nigeria.\nSolution: NAPTIP."
+      }
+    ],
+    "relatedTopics": [
+      "Road Safety",
+      "Human Rights",
+      "National Symbols"
+    ],
+    "quiz": [
+      {
+        "question": "Which arm of government makes laws?",
+        "options": [
+          "Executive",
+          "Judiciary",
+          "Legislature",
+          "Police"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Legislature (National Assembly) makes laws.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which arm interprets laws and settles disputes?",
+        "options": [
+          "Judiciary",
+          "Executive",
+          "Legislature",
+          "Army"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Courts (the Judiciary) interpret laws.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What should you do if a stranger offers to take you to the city for a \"good job\"?",
+        "options": [
+          "Go quickly",
+          "Tell your parents or a teacher",
+          "Keep it secret",
+          "Pack your bag"
+        ],
+        "correctAnswer": 1,
+        "explanation": "This could be trafficking; tell a trusted adult.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

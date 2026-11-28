@@ -1,0 +1,84 @@
+{
+  "key": "jss 1 mathematics geometry statistics",
+  "query": "JSS 1 Mathematics Geometry Statistics",
+  "grade": 7,
+  "subject": "Mathematics",
+  "lessonTitle": "Geometry & Statistics",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.653Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Geometry & Statistics (JSS 1 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 7 (JSS 1)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to calculate the perimeter and area of plane shapes, find unknown angles using angle facts and parallel lines, and collect and present data in tables, bar charts and pictograms.",
+    "funFact": "📌 Key Memory Rule: Angles in a triangle sum to 180°; angles on a straight line sum to 180°; angles at a point sum to 360°. With parallel lines, alternate angles are equal and corresponding angles are equal.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Perimeter: total length around a shape. Area: space inside it.\n• Area formulas: rectangle l × b; triangle ½bh; parallelogram bh; trapezium ½(a + b)h; circle πr².\n• Vertically opposite angles: equal.\n• Alternate angles (Z-shape) and corresponding angles (F-shape) on parallel lines: equal.\n• Co-interior angles (C-shape): add up to 180°.\n• Frequency table: shows how often each value occurs."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (trapezium): Parallel sides 8 cm and 12 cm, height 5 cm.\n• Area = ½(8 + 12) × 5 = 50 cm².\n\nExample 2 (circle): Radius 7 cm, π = 22/7.\n• Circumference = 2πr = 44 cm. Area = πr² = 154 cm².\n\nExample 3 (triangle angles): Two angles are 48° and 75°. Third = 180 − 48 − 75 = 57°.\n\nExample 4 (parallel lines): A line crosses two parallel lines making an angle of 65°. The alternate angle is 65°, and the co-interior angle is 180 − 65 = 115°.\n\nExample 5 (data): Shoe sizes of 10 pupils: 4, 5, 5, 6, 4, 5, 7, 6, 5, 4.\n• Frequency: size 4 → 3, size 5 → 4, size 6 → 2, size 7 → 1. Most common (mode) = 5.\n• Present as a bar chart or a pictogram (one symbol = 1 pupil)."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Perimeter in units; area in square units.\n• Use 180° and 360° angle facts to find missing angles.\n• Z = alternate (equal), F = corresponding (equal), C = co-interior (sum 180°).\n• Tables, bar charts and pictograms all need titles and keys."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Find the area of a parallelogram with base 9 cm and height 4 cm.\nSolution: 9 × 4 = 36 cm².\n\nQuestion 2: Angles at a point are 110°, 95°, 70° and x. Find x.\nSolution: 360 − 275 = 85°.\n\nQuestion 3: A co-interior angle is 72°. Find its partner.\nSolution: 180 − 72 = 108°."
+      }
+    ],
+    "relatedTopics": [
+      "Algebra & Equations",
+      "Pythagoras",
+      "Pie Charts"
+    ],
+    "quiz": [
+      {
+        "question": "Two angles of a triangle are 60° and 70°. What is the third?",
+        "options": [
+          "40°",
+          "50°",
+          "60°",
+          "130°"
+        ],
+        "correctAnswer": 1,
+        "explanation": "180 − 60 − 70 = 50°.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Alternate angles on parallel lines are…",
+        "options": [
+          "Equal",
+          "Add up to 90°",
+          "Add up to 180°",
+          "Always 45°"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Alternate (Z) angles are equal.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Find the area of a circle with radius 14 cm (π = 22/7).",
+        "options": [
+          "88 cm²",
+          "308 cm²",
+          "616 cm²",
+          "154 cm²"
+        ],
+        "correctAnswer": 2,
+        "explanation": "22/7 × 14 × 14 = 616 cm².",
+        "difficulty": "hard"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "key": "jss 3 basic science genetics petrochemicals magnetism",
+  "query": "JSS 3 Basic Science Genetics Petrochemicals Magnetism",
+  "grade": 9,
+  "subject": "Basic Science",
+  "lessonTitle": "Advanced Science Foundations",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.672Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Advanced Science Foundations (JSS 3 Basic Science)",
+    "category": "Basic Science",
+    "gradeLabel": "Grade 9 (JSS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain heredity and simple genetic crosses, describe crude oil refining and petrochemical products, compare metals and non-metals, and explain basic properties of light, sound, magnetism and electric circuits.",
+    "funFact": "📌 Key Memory Rule: Like poles repel, unlike poles attract. In a series circuit there is one path for current; in a parallel circuit there are several paths.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Heredity: passing traits from parents to offspring through genes.\n• Gene: a unit of inheritance on a chromosome. Dominant traits show over recessive ones.\n• Crude oil (petroleum): a mixture of hydrocarbons separated by fractional distillation.\n• Petrochemicals: products made from petroleum — plastics, fertilisers, detergents, synthetic fibres.\n• Metals: shiny, conduct heat and electricity, malleable. Non-metals: dull, poor conductors (except graphite), brittle.\n• Magnetism: the force exerted by magnets, which attract iron, nickel and cobalt."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Genetic cross: in tall (T) × short (t) pea plants, TT × tt gives all Tt (tall). Crossing Tt × Tt gives TT : Tt : tt = 1 : 2 : 1, so 3 tall : 1 short.\n\nCrude oil refining in Nigeria: refineries at Port Harcourt, Warri and Kaduna, and the Dangote Refinery in Lagos. Fractions: refinery gas (cooking gas, LPG), petrol, kerosene, diesel, lubricating oil, bitumen (roads).\n\nExample 1: Which fraction is used to surface roads? Bitumen.\n\nLight and sound: light travels in straight lines and reflects (mirrors) and refracts (bends in water). Sound needs a medium and travels faster in solids than in air.\n\nMagnetism: magnets have N and S poles; a compass needle points north; electromagnets are used in electric bells and cranes.\n\nCircuits: in series, the same current flows through all bulbs, and if one bulb blows, all go out. In parallel, each bulb has its own path, so the others stay on (house wiring).\n\nExample 2: Why is house wiring done in parallel? So each appliance works independently."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Genes carry traits; dominant hides recessive.\n• Fractional distillation separates crude oil.\n• Metals conduct; non-metals mostly insulate.\n• Like poles repel; homes use parallel circuits."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: What ratio of tall to short plants results from Tt × Tt?\nSolution: 3 tall : 1 short.\n\nQuestion 2: Give two petrochemical products.\nSolution: Plastics and fertilisers (also detergents, synthetic fibres).\n\nQuestion 3: What happens when two north poles are brought together?\nSolution: They repel each other."
+      }
+    ],
+    "relatedTopics": [
+      "Periodic Table & Energy",
+      "Biology: Genetics",
+      "Electricity"
+    ],
+    "quiz": [
+      {
+        "question": "Two unlike magnetic poles will…",
+        "options": [
+          "Repel",
+          "Attract",
+          "Do nothing",
+          "Melt"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Unlike poles attract.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Crude oil is separated by…",
+        "options": [
+          "Filtration",
+          "Fractional distillation",
+          "Evaporation only",
+          "Magnetism"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Fractional distillation separates fractions by boiling point.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "In which circuit do other bulbs stay on if one blows?",
+        "options": [
+          "Series",
+          "Parallel",
+          "Open",
+          "Broken"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Parallel circuits have separate paths.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

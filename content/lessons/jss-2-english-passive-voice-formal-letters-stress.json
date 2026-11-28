@@ -1,0 +1,84 @@
+{
+  "key": "jss 2 english passive voice formal letters stress",
+  "query": "JSS 2 English Passive Voice Formal Letters Stress",
+  "grade": 8,
+  "subject": "English Studies",
+  "lessonTitle": "Grammar & Writing",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.666Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Grammar & Writing (JSS 2 English Studies)",
+    "category": "English Studies",
+    "gradeLabel": "Grade 8 (JSS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to change sentences between active and passive voice, write a formal letter, compose an expository essay, and use correct word stress and intonation.",
+    "funFact": "📌 Key Memory Rule: Passive = object becomes subject + form of \"be\" + past participle (+ by …): \"The boy kicked the ball\" → \"The ball was kicked by the boy.\"",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Active voice: the subject does the action — \"Chidi wrote the letter.\"\n• Passive voice: the subject receives the action — \"The letter was written by Chidi.\"\n• Expository essay: explains or informs (e.g. \"How to prevent malaria\").\n• Word stress: the syllable spoken more strongly (TEAcher, comPUter).\n• Intonation: the rise and fall of the voice — falling for statements and wh-questions, rising for yes/no questions."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Active → passive:\n• \"The teacher marks the scripts.\" → \"The scripts are marked by the teacher.\"\n• \"They will build a new school.\" → \"A new school will be built (by them).\"\n• \"Someone has stolen my bag.\" → \"My bag has been stolen.\"\n\nExample 1: Change to active — \"The match was won by Kano Pillars.\" → \"Kano Pillars won the match.\"\n\nFormal letter checklist: writer's address and date; recipient's address; \"Dear Sir/Madam,\"; a heading; an introduction stating the purpose; body; conclusion; \"Yours faithfully,\" and full name.\n\nExpository essay plan — \"How to Prevent Malaria\":\n• Introduction: what malaria is. Body: sleep under treated nets, clear stagnant water, use repellents, keep surroundings clean, seek early treatment. Conclusion: prevention is better than cure.\n\nStress: noun vs verb pairs — a REcord (noun) / to reCORD (verb); a PREsent / to preSENT.\nIntonation: \"Are you coming?\" ↗ (rising); \"Where are you going?\" ↘ (falling)."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Passive uses \"be\" + past participle; the doer may be omitted.\n• Formal letters need a heading and \"Yours faithfully\".\n• Expository essays explain clearly with facts.\n• Stress can change a word's meaning; intonation changes with sentence type."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Change to passive: \"Musa painted the house.\"\nSolution: The house was painted by Musa.\n\nQuestion 2: Where is the stress in the verb \"object\"?\nSolution: obJECT (second syllable).\n\nQuestion 3: Does a yes/no question usually take rising or falling intonation?\nSolution: Rising."
+      }
+    ],
+    "relatedTopics": [
+      "Parts of Speech & Phonetics",
+      "Argumentative Essays",
+      "Comprehension"
+    ],
+    "quiz": [
+      {
+        "question": "Passive of \"The cat chased the rat\":",
+        "options": [
+          "The rat chased the cat.",
+          "The rat was chased by the cat.",
+          "The cat was chased by the rat.",
+          "The rat is chasing the cat."
+        ],
+        "correctAnswer": 1,
+        "explanation": "The object (rat) becomes the subject + was chased.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "In the noun \"PREsent\", which syllable is stressed?",
+        "options": [
+          "First",
+          "Second",
+          "Both",
+          "Neither"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Nouns like PREsent stress the first syllable.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "An essay that explains how to do something is…",
+        "options": [
+          "Narrative",
+          "Expository",
+          "Descriptive",
+          "Informal"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Expository essays explain and inform.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

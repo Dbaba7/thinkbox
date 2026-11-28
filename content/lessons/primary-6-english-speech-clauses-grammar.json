@@ -1,0 +1,84 @@
+{
+  "key": "primary 6 english speech clauses grammar",
+  "query": "Primary 6 English Speech Clauses Grammar",
+  "grade": 6,
+  "subject": "English Studies",
+  "lessonTitle": "Advanced Grammar",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.639Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Advanced Grammar (Primary 6 English Studies)",
+    "category": "English Studies",
+    "gradeLabel": "Grade 6 (Primary 6)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to change sentences from direct to indirect speech, identify main and subordinate clauses, and use relative clauses with who, which, that and whose.",
+    "funFact": "📌 Key Memory Rule: In reported speech, move the tense one step back: \"I am tired\" → she said that she was tired.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Direct speech: the exact words spoken, inside quotation marks — Ada said, \"I am hungry.\"\n• Indirect (reported) speech: reporting what was said without quotation marks — Ada said that she was hungry.\n• Clause: a group of words with a subject and a verb.\n• Main clause: can stand alone as a sentence.\n• Subordinate clause: cannot stand alone (because I was late…).\n• Relative clause: gives more information about a noun, using who, whom, whose, which or that."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Changes in reported speech:\n• Tense: is → was, are → were, will → would, can → could, has → had.\n• Pronouns: I → he/she, my → his/her.\n• Time words: today → that day, tomorrow → the next day, now → then.\n\nExample 1: Tunde said, \"I will come tomorrow.\" → Tunde said that he would come the next day.\n\nExample 2: \"Are you ready?\" the teacher asked. → The teacher asked if we were ready.\n\nRelative clauses:\n• The boy who won the race is my cousin. (who → people)\n• The book which I borrowed is interesting. (which → things)\n• The girl whose bag was lost is crying. (whose → possession)\n\nExample 3: Identify the clauses — \"We stayed indoors because it was raining.\"\n• Main: We stayed indoors. Subordinate: because it was raining."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Remove quotation marks and add \"that\" in reported statements.\n• Shift tenses back and change pronouns and time words.\n• Use \"who\" for people and \"which\" for things.\n• A complex sentence has a main clause and at least one subordinate clause."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Change to reported speech: Mary said, \"I can swim.\"\nSolution: Mary said that she could swim.\n\nQuestion 2: Fill in: \"The woman ___ son won the prize is happy.\"\nSolution: whose.\n\nQuestion 3: Underline the subordinate clause: \"I will call you when I get home.\"\nSolution: when I get home."
+      }
+    ],
+    "relatedTopics": [
+      "Essays & Summary",
+      "Tenses",
+      "Formal Letters"
+    ],
+    "quiz": [
+      {
+        "question": "Change to reported speech: He said, \"I am busy.\"",
+        "options": [
+          "He said that he is busy.",
+          "He said that he was busy.",
+          "He said that I was busy.",
+          "He says he busy."
+        ],
+        "correctAnswer": 1,
+        "explanation": "\"Am\" shifts back to \"was\" and \"I\" becomes \"he\".",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Choose the right word: \"The man ___ fixed our car is a mechanic.\"",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "what"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Use \"who\" for people.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Which part of \"She smiled because she passed\" is the main clause?",
+        "options": [
+          "because she passed",
+          "She smiled",
+          "she passed",
+          "because"
+        ],
+        "correctAnswer": 1,
+        "explanation": "\"She smiled\" can stand alone as a sentence.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

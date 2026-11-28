@@ -1,0 +1,84 @@
+{
+  "key": "ss 3 accounting incomplete records manufacturing non-profit public sector",
+  "query": "SS 3 Accounting Incomplete Records Manufacturing Non-profit Public Sector",
+  "grade": 12,
+  "subject": "Financial Accounting (Commercial)",
+  "lessonTitle": "Advanced & Public Accounting",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.701Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Advanced & Public Accounting (SS 3 Financial Accounting (Commercial))",
+    "category": "Financial Accounting (Commercial)",
+    "gradeLabel": "Grade 12 (SS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to prepare accounts from incomplete records, draw up a manufacturing account, prepare the receipts and payments and income and expenditure accounts of non-profit organisations, and explain basic public sector accounting.",
+    "funFact": "📌 Key Memory Rule: Incomplete records: Profit = Closing capital − Opening capital + Drawings − Capital introduced.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Incomplete records (single entry): records where double entry is not fully maintained.\n• Statement of affairs: lists assets and liabilities to find capital at a date.\n• Manufacturing account: computes the cost of production — prime cost + factory overheads ± work-in-progress adjustment.\n• Prime cost: direct materials + direct labour + direct expenses.\n• Non-profit organisations (clubs, societies): prepare a receipts and payments account (cash summary) and an income and expenditure account (accruals basis).\n• Accumulated fund: the equivalent of capital for a non-profit organisation.\n• Public sector accounting: accounting for government — budgets, the Consolidated Revenue Fund, and accountability to the legislature."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (incomplete records): Opening capital ₦200,000; closing capital ₦260,000; drawings ₦30,000; additional capital ₦10,000.\n• Profit = 260,000 − 200,000 + 30,000 − 10,000 = ₦80,000.\n\nExample 2 (manufacturing): Raw materials used ₦150,000; direct labour ₦90,000; direct expenses ₦10,000; factory overheads ₦50,000; opening WIP ₦20,000; closing WIP ₦30,000.\n• Prime cost = ₦250,000.\n• Cost of production = 250,000 + 50,000 + 20,000 − 30,000 = ₦290,000.\n\nNon-profit accounts: the receipts and payments account records cash in and out (including capital items); the income and expenditure account records revenue items for the period only — a surplus (income > expenditure) or deficit.\n\nExample 3: A club received subscriptions of ₦50,000, including ₦5,000 paid in advance for next year. Income for this year = ₦45,000.\n\nPublic sector: funds — Consolidated Revenue Fund, Development Fund, Contingencies Fund; the Accountant-General prepares accounts; the Auditor-General audits them; the Public Accounts Committee examines them."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Use the capital comparison method to find profit from incomplete records.\n• Prime cost covers direct costs only; add overheads for the cost of production.\n• Non-profits record a surplus or deficit, not profit or loss.\n• Public funds are accountable to the legislature."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: State the formula for profit using the capital comparison method.\nSolution: Closing capital − opening capital + drawings − capital introduced.\n\nQuestion 2: Define prime cost.\nSolution: Direct materials + direct labour + direct expenses.\n\nQuestion 3: What is the \"capital\" of a club called?\nSolution: The accumulated fund."
+      }
+    ],
+    "relatedTopics": [
+      "Partnership & Company Accounts",
+      "Double Entry & Balance Sheet",
+      "Public Finance"
+    ],
+    "quiz": [
+      {
+        "question": "A club's capital is called the…",
+        "options": [
+          "Share capital",
+          "Accumulated fund",
+          "Goodwill",
+          "Reserve"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Non-profit organisations use the accumulated fund.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Prime cost includes…",
+        "options": [
+          "Factory rent",
+          "Direct materials and direct labour",
+          "Selling expenses",
+          "Office salaries"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Prime cost is the total of direct costs.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Opening capital ₦100,000, closing ₦150,000, drawings ₦20,000, no new capital. Profit is…",
+        "options": [
+          "₦30,000",
+          "₦50,000",
+          "₦70,000",
+          "₦170,000"
+        ],
+        "correctAnswer": 2,
+        "explanation": "150,000 − 100,000 + 20,000 = ₦70,000.",
+        "difficulty": "hard"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "key": "ss 2 mathematics inequalities circle theorems sequence series vectors probability",
+  "query": "SS 2 Mathematics Inequalities Circle Theorems Sequence Series Vectors Probability",
+  "grade": 11,
+  "subject": "General Mathematics",
+  "lessonTitle": "Advanced Algebra & Geometry",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.690Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Advanced Algebra & Geometry (SS 2 General Mathematics)",
+    "category": "General Mathematics",
+    "gradeLabel": "Grade 11 (SS 2)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to solve linear inequalities, apply circle theorems, find terms and sums of arithmetic and geometric progressions, perform basic 2D vector operations, and calculate probabilities of combined events.",
+    "funFact": "📌 Key Memory Rule: AP: Tₙ = a + (n − 1)d, Sₙ = n/2[2a + (n − 1)d]. GP: Tₙ = arⁿ⁻¹, Sₙ = a(rⁿ − 1)/(r − 1). Reverse the inequality sign when multiplying or dividing by a negative.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Linear inequality: e.g. 3x − 2 < 10; the solution is a range of values.\n• Circle theorems: angle at the centre = 2 × angle at the circumference; angles in the same segment are equal; opposite angles of a cyclic quadrilateral add to 180°; tangent ⟂ radius.\n• Arithmetic progression (AP): constant difference d.\n• Geometric progression (GP): constant ratio r.\n• Vector: a quantity with magnitude and direction, written as a column (x, y). Magnitude |v| = √(x² + y²).\n• Probability: P(A or B) = P(A) + P(B) for mutually exclusive events; P(A and B) = P(A) × P(B) for independent events."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1 (inequality): 5 − 2x ≥ 11 → −2x ≥ 6 → x ≤ −3 (sign reversed).\n\nExample 2 (AP): 3, 7, 11, … Find T₁₀ and S₁₀.\n• a = 3, d = 4. T₁₀ = 3 + 9(4) = 39. S₁₀ = 10/2 × (6 + 36) = 210.\n\nExample 3 (GP): 2, 6, 18, … Find T₅. a = 2, r = 3 → T₅ = 2 × 3⁴ = 162.\n\nExample 4 (circle): A cyclic quadrilateral has one angle of 115°. Its opposite angle = 65°.\n\nExample 5 (vectors): a = (3, 4). |a| = √(9 + 16) = 5. If b = (1, −2), then a + b = (4, 2) and 2a = (6, 8).\n\nExample 6 (probability): A fair coin is tossed and a die is rolled. P(head and 6) = 1/2 × 1/6 = 1/12.\n\nExample 7: A bag has 4 red and 6 blue balls. Two are drawn with replacement. P(both red) = 4/10 × 4/10 = 4/25."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Flip the inequality sign when multiplying or dividing by a negative.\n• Identify AP (add d) or GP (multiply by r) before using formulas.\n• Tangent meets radius at 90°.\n• \"And\" → multiply; \"or\" (mutually exclusive) → add."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Solve 4x + 3 > 2x + 11.\nSolution: 2x > 8 → x > 4.\n\nQuestion 2: Find the sum of the first 20 terms of 5, 8, 11, …\nSolution: S₂₀ = 10 × (10 + 57) = 670.\n\nQuestion 3: Find |v| for v = (6, −8).\nSolution: √(36 + 64) = 10."
+      }
+    ],
+    "relatedTopics": [
+      "Logarithms",
+      "Matrices & Calculus",
+      "Trigonometry"
+    ],
+    "quiz": [
+      {
+        "question": "Solve: −3x < 12",
+        "options": [
+          "x < −4",
+          "x > −4",
+          "x > 4",
+          "x < 4"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dividing by −3 reverses the sign: x > −4.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "The 6th term of the AP 2, 5, 8, … is",
+        "options": [
+          "15",
+          "17",
+          "18",
+          "20"
+        ],
+        "correctAnswer": 1,
+        "explanation": "T₆ = 2 + 5 × 3 = 17.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "Opposite angles of a cyclic quadrilateral add up to…",
+        "options": [
+          "90°",
+          "180°",
+          "270°",
+          "360°"
+        ],
+        "correctAnswer": 1,
+        "explanation": "They are supplementary (180°).",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

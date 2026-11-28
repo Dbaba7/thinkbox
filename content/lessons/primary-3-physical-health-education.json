@@ -1,0 +1,84 @@
+{
+  "key": "primary 3 physical health education",
+  "query": "Primary 3 Physical Health Education",
+  "grade": 3,
+  "subject": "Basic Science & Technology (BST)",
+  "lessonTitle": "Physical & Health Education",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.601Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Physical & Health Education (Primary 3 Basic Science & Technology (BST))",
+    "category": "Basic Science & Technology (BST)",
+    "gradeLabel": "Grade 3 (Primary 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to perform basic movements (running, jumping, throwing), explain why warming up matters, and state simple safety rules for play and sports.",
+    "funFact": "📌 Key Memory Rule: Warm up before exercise, play by the rules, and stop if you feel pain.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Physical Education: lessons that help our bodies grow strong through movement and games.\n• Locomotor movements: moving from place to place — walking, running, hopping, skipping, jumping.\n• Non-locomotor movements: moving without changing place — bending, stretching, twisting.\n• Warm-up: light exercise before sports that prepares muscles.\n• Safety: ways to avoid getting hurt."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Athletic fundamentals:\n• Running: stay on your toes, swing your arms, look ahead.\n• Jumping: bend your knees, swing your arms, land softly on both feet.\n• Throwing: step forward with the opposite foot to your throwing arm.\n\nExample 1: Why do we warm up?\n• Warming up (jogging, arm circles, stretching) makes muscles warm and loose so they do not tear easily.\n\nPersonal safety rules:\n• Wear the right clothes and canvas shoes.\n• Play on a clear, flat field — remove stones and broken bottles.\n• Drink clean water, especially on hot days.\n• Tell a teacher immediately if someone is hurt.\n\nExample 2: Bola feels pain in her leg during a race. What should she do?\n• Stop running, sit down and tell the teacher."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Locomotor = moving from place to place; non-locomotor = moving in one place.\n• Always warm up before and cool down after exercise.\n• Land softly with bent knees when jumping.\n• A safe playground is clean and free of sharp objects.\n• Exercise keeps the heart, lungs and muscles healthy."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Give two locomotor movements.\nSolution: Running and hopping (also walking, skipping, jumping).\n\nQuestion 2: Why should you clear stones from a field before playing?\nSolution: So nobody trips, falls or gets cut.\n\nQuestion 3: Is stretching locomotor or non-locomotor?\nSolution: Non-locomotor — you stretch without moving from your place."
+      }
+    ],
+    "relatedTopics": [
+      "Healthy Habits",
+      "Personal Hygiene",
+      "Athletics"
+    ],
+    "quiz": [
+      {
+        "question": "Which of these is a locomotor movement?",
+        "options": [
+          "Bending",
+          "Twisting",
+          "Hopping",
+          "Stretching"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Hopping moves you from one place to another.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "Why do we warm up before exercise?",
+        "options": [
+          "To get tired quickly",
+          "To prepare our muscles and avoid injury",
+          "To finish the game early",
+          "To make the field clean"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Warming up loosens muscles so they are less likely to be injured.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "How should you land after a jump?",
+        "options": [
+          "On straight legs",
+          "On your hands",
+          "Softly with bent knees",
+          "On one heel"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Bending the knees absorbs the shock and protects your joints.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

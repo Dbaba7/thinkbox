@@ -1,0 +1,84 @@
+{
+  "key": "primary 5 mathematics factors profit loss",
+  "query": "Primary 5 Mathematics Factors Profit Loss",
+  "grade": 5,
+  "subject": "Mathematics",
+  "lessonTitle": "Factors & Financial Math",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.623Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Factors & Financial Math (Primary 5 Mathematics)",
+    "category": "Mathematics",
+    "gradeLabel": "Grade 5 (Primary 5)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to find the LCM and HCF of numbers, solve money problems, and calculate profit, loss and percentage profit or loss.",
+    "funFact": "📌 Key Memory Rule: Profit = Selling Price − Cost Price. Loss = Cost Price − Selling Price. % profit = (Profit ÷ Cost Price) × 100.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Factor: a number that divides exactly into another (factors of 12: 1, 2, 3, 4, 6, 12).\n• Multiple: the result of multiplying a number (multiples of 4: 4, 8, 12, 16…).\n• HCF (Highest Common Factor): the biggest factor two numbers share.\n• LCM (Lowest Common Multiple): the smallest multiple two numbers share.\n• Cost Price (CP): what a trader paid. Selling Price (SP): what the trader sold for."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Example 1: Find the HCF and LCM of 12 and 18.\n• Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 18: 1, 2, 3, 6, 9, 18. HCF = 6.\n• Multiples of 12: 12, 24, 36… Multiples of 18: 18, 36… LCM = 36.\n• Check: HCF × LCM = 6 × 36 = 216 = 12 × 18 ✓\n\nExample 2: Mama Tunde bought a bag of rice for ₦45,000 and sold it for ₦52,000.\n• Profit = 52,000 − 45,000 = ₦7,000.\n• % profit = (7,000 ÷ 45,000) × 100 ≈ 15.6%.\n\nExample 3: A bicycle bought for ₦20,000 was sold for ₦17,000.\n• Loss = 20,000 − 17,000 = ₦3,000. % loss = (3,000 ÷ 20,000) × 100 = 15%.\n\nExample 4 (money): Ade buys 3 pens at ₦150 each and pays with ₦1,000. Change = 1,000 − 450 = ₦550."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• HCF is used for sharing into the biggest equal groups.\n• LCM is used for finding when events happen together again.\n• If SP > CP there is profit; if SP < CP there is loss.\n• Percentage profit or loss is always worked out on the cost price."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Find the LCM of 4 and 6.\nSolution: Multiples of 4: 4, 8, 12; of 6: 6, 12 → LCM = 12.\n\nQuestion 2: Find the HCF of 24 and 36.\nSolution: 12.\n\nQuestion 3: A trader buys a radio for ₦8,000 and sells it for ₦10,000. Find the percentage profit.\nSolution: Profit ₦2,000; (2,000 ÷ 8,000) × 100 = 25%."
+      }
+    ],
+    "relatedTopics": [
+      "Decimals & Ratios",
+      "Simple Interest",
+      "Money"
+    ],
+    "quiz": [
+      {
+        "question": "What is the HCF of 8 and 12?",
+        "options": [
+          "2",
+          "4",
+          "24",
+          "6"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Common factors are 1, 2 and 4; the highest is 4.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "What is the LCM of 3 and 5?",
+        "options": [
+          "8",
+          "15",
+          "30",
+          "1"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The first common multiple of 3 and 5 is 15.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "A book bought for ₦2,000 is sold for ₦2,500. What is the percentage profit?",
+        "options": [
+          "20%",
+          "25%",
+          "50%",
+          "500%"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Profit ₦500; 500 ÷ 2,000 × 100 = 25%.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

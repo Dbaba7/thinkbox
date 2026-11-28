@@ -1,0 +1,84 @@
+{
+  "key": "jss 3 english argumentative essays literature summary",
+  "query": "JSS 3 English Argumentative Essays Literature Summary",
+  "grade": 9,
+  "subject": "English Studies",
+  "lessonTitle": "Rhetoric & Literature",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.677Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Rhetoric & Literature (JSS 3 English Studies)",
+    "category": "English Studies",
+    "gradeLabel": "Grade 9 (JSS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to write argumentative essays and formal speeches, analyse prose, poetry and drama using literary terms, and write accurate summaries in the number of sentences required.",
+    "funFact": "📌 Key Memory Rule: In summary questions, write exactly the number of points asked for, one sentence per point, in your own words.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Argumentative essay: takes a clear stand, supported by reasons and examples, and answers the opposing view.\n• Speech: written to be delivered to an audience — greets the audience and uses direct address.\n• Prose: stories in sentences and paragraphs (novels, short stories).\n• Poetry: language in lines and stanzas using rhythm and imagery.\n• Drama: written to be performed, with characters, dialogue and stage directions.\n• Literary devices: simile, metaphor, personification, alliteration, hyperbole, irony."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Speech format — \"Debate: Social Media Does More Harm Than Good\":\n• Salutation: \"The Chairman, panel of judges, accurate timekeeper, co-debaters, ladies and gentlemen…\"\n• Introduction: \"I am here to support the motion that…\"\n• Body: three strong points with examples.\n• Conclusion: restate the stand; \"Thank you for listening.\"\n\nLiterary analysis: theme (main idea), setting (time and place), characterisation, plot, point of view, diction and imagery.\n\nExample 1: \"Peter Piper picked a peck of pickled peppers\" — alliteration (repeated p sound).\nExample 2: \"I have told you a million times\" — hyperbole (exaggeration).\n\nSummary technique (WAEC style):\n• Read the question to know what points to find (e.g. \"in four sentences, the benefits of trees\").\n• Locate each point; ignore examples and repetition.\n• Write one complete sentence per point in your own words."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Argumentative = one clear position defended well.\n• Speeches use salutations and direct address.\n• Theme, setting, character and plot are key to literary analysis.\n• Summaries: exact number of points, own words, full sentences."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Identify the device: \"The wind howled in anger.\"\nSolution: Personification.\n\nQuestion 2: How should a debate speech begin?\nSolution: With a salutation to the chairman, judges, timekeeper and audience.\n\nQuestion 3: What should you leave out when summarising?\nSolution: Examples, illustrations and repetition."
+      }
+    ],
+    "relatedTopics": [
+      "Passive Voice & Formal Letters",
+      "Comprehension",
+      "Oral English"
+    ],
+    "quiz": [
+      {
+        "question": "\"Busy bees buzz\" is an example of…",
+        "options": [
+          "Simile",
+          "Alliteration",
+          "Irony",
+          "Metaphor"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Repeated initial b sounds = alliteration.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "The main idea of a literary work is its…",
+        "options": [
+          "Setting",
+          "Plot",
+          "Theme",
+          "Diction"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The theme is the central idea.",
+        "difficulty": "easy"
+      },
+      {
+        "question": "In a summary answer you should…",
+        "options": [
+          "Copy whole sentences",
+          "Include examples",
+          "Write the required points in your own words",
+          "Write a title only"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Summaries use your own words for the main points.",
+        "difficulty": "medium"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}

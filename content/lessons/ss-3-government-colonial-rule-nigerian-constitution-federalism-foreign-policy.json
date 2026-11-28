@@ -1,0 +1,84 @@
+{
+  "key": "ss 3 government colonial rule nigerian constitution federalism foreign policy",
+  "query": "SS 3 Government Colonial Rule Nigerian Constitution Federalism Foreign Policy",
+  "grade": 12,
+  "subject": "Government (Humanities)",
+  "lessonTitle": "Constitutional History & Foreign Policy",
+  "status": "draft",
+  "model": "authored (Claude)",
+  "draftedAt": "2026-11-28T21:10:22.702Z",
+  "checks": {
+    "structure": [],
+    "quiz": []
+  },
+  "lesson": {
+    "title": "Constitutional History & Foreign Policy (SS 3 Government (Humanities))",
+    "category": "Government (Humanities)",
+    "gradeLabel": "Grade 12 (SS 3)",
+    "isCurriculumNote": true,
+    "intro": "Lesson Objectives: At the end of this lesson, you will be able to explain colonial administration and indirect rule, trace Nigeria's constitutional development from 1922 to 1999, explain federalism, and describe Nigeria's foreign policy and membership of the AU, ECOWAS and UN.",
+    "funFact": "📌 Key Memory Rule: Constitutions in order: Clifford 1922 → Richards 1946 → Macpherson 1951 → Lyttelton 1954 → Independence 1960 → Republican 1963 → 1979 → 1999.",
+    "sections": [
+      {
+        "subtitle": "1. Core Definitions & Key Vocabulary",
+        "content": "• Indirect rule: the British governed through traditional rulers — introduced by Lord Lugard, most successful in the North.\n• Clifford Constitution (1922): introduced the elective principle (elections in Lagos and Calabar).\n• Richards (1946): regionalism (three regions). Macpherson (1951): more Nigerian participation. Lyttelton (1954): introduced federalism.\n• 1960: Independence Constitution. 1963: Republican Constitution (Nigeria became a republic).\n• 1979: presidential system introduced. 1999: the current constitution (Fourth Republic).\n• Federalism: division of powers between the centre and component units, with a written constitution.\n• Foreign policy: principles guiding a country's relations with others."
+      },
+      {
+        "subtitle": "2. Detailed Lesson Notes & Worked Examples",
+        "content": "Why indirect rule failed in the South-East: the Igbo had no centralised chiefs, so the British created \"warrant chiefs\", leading to resistance such as the Aba Women's Riot of 1929.\n\nExample 1: Which constitution first introduced the elective principle in Nigeria? The Clifford Constitution of 1922.\n\nFeatures of Nigerian federalism: a written and rigid constitution, the Exclusive List (federal only — defence, currency, foreign affairs), the Concurrent List (shared — education, health), the Residual List (states), and a Supreme Court that settles disputes.\n\nProblems of federalism: revenue allocation, the creation of states, minority fears, census disputes.\n\nNigeria's foreign policy: Africa as the centrepiece; non-alignment; respect for sovereignty; peaceful settlement of disputes; and the fight against colonialism and apartheid.\n\nInternational organisations: the UN (Nigeria joined in 1960), the OAU (1963), which became the AU in 2002, and ECOWAS (1975). Nigeria led ECOMOG peacekeeping in Liberia and Sierra Leone."
+      },
+      {
+        "subtitle": "3. Key Revision Takeaways",
+        "content": "• Indirect rule succeeded in the North and failed in the East.\n• Lyttelton 1954 introduced federalism; 1979 introduced the presidential system.\n• Exclusive, Concurrent and Residual lists divide powers.\n• Africa is the centrepiece of Nigeria's foreign policy."
+      },
+      {
+        "subtitle": "4. Practice Exercises & Solutions",
+        "content": "Question 1: Which constitution introduced federalism in Nigeria?\nSolution: The Lyttelton Constitution of 1954.\n\nQuestion 2: Give two items on the Exclusive Legislative List.\nSolution: Defence and currency (also foreign affairs, immigration).\n\nQuestion 3: When did the OAU become the African Union?\nSolution: 2002."
+      }
+    ],
+    "relatedTopics": [
+      "Electoral Systems & Pre-colonial Nigeria",
+      "Sovereignty & Constitutions",
+      "Federalism"
+    ],
+    "quiz": [
+      {
+        "question": "The elective principle was first introduced by the…",
+        "options": [
+          "Richards Constitution",
+          "Clifford Constitution",
+          "Lyttelton Constitution",
+          "1999 Constitution"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Clifford Constitution of 1922 introduced elections in Lagos and Calabar.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "The presidential system was introduced in…",
+        "options": [
+          "1960",
+          "1963",
+          "1979",
+          "1999"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The 1979 constitution introduced the presidential system.",
+        "difficulty": "medium"
+      },
+      {
+        "question": "The centrepiece of Nigeria's foreign policy is…",
+        "options": [
+          "Europe",
+          "Africa",
+          "Asia",
+          "America"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Africa has been the centrepiece since independence.",
+        "difficulty": "easy"
+      }
+    ],
+    "reviewStatus": "review"
+  }
+}
