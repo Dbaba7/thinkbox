@@ -64,7 +64,7 @@ export default function ResetPasswordPage() {
     <div style={{ minHeight: '100vh', background: '#F7F7F7', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '24px' }}>
       <div style={{ width: '100%', maxWidth: '420px' }}>
         {/* Back link */}
-        <Link href="/?tab=login" style={{ display: 'flex', alignItems: 'center', minHeight: '44px', gap: '8px', color: '#58CC02', fontWeight: 700, fontSize: '14px', textDecoration: 'none', marginBottom: '32px' }}>
+        <Link href="/about?tab=login" style={{ display: 'flex', alignItems: 'center', minHeight: '44px', gap: '8px', color: '#58CC02', fontWeight: 700, fontSize: '14px', textDecoration: 'none', marginBottom: '32px' }}>
           <ArrowLeft size={18} /> Back to Sign In
         </Link>
 
@@ -93,7 +93,7 @@ export default function ResetPasswordPage() {
                 <CheckCircle style={{ color: '#58CC02', marginTop: '2px', flexShrink: 0 }} size={20} />
                 <div>
                   <div style={{ fontWeight: 700, color: '#15803D', fontSize: '13px' }}>Password Reset</div>
-                  <p style={{ color: '#166534', fontSize: '13px', marginTop: '4px' }}>{message} <Link href="/?tab=login" style={{ color: '#58CC02', fontWeight: 700, textDecoration: 'none' }}>Sign in now →</Link></p>
+                  <p style={{ color: '#166534', fontSize: '13px', marginTop: '4px' }}>{message} <Link href="/about?tab=login" style={{ color: '#58CC02', fontWeight: 700, textDecoration: 'none' }}>Sign in now →</Link></p>
                 </div>
               </div>
             )}

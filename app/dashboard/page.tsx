@@ -26,7 +26,7 @@ export default function DashboardPage() {
         });
 
         if (!response.ok) {
-          router.push('/?tab=login');
+          router.push('/about?tab=login');
           return;
         }
 
@@ -39,7 +39,7 @@ export default function DashboardPage() {
         });
       } catch (error) {
         console.error('Failed to fetch user info:', error);
-        router.push('/?tab=login');
+        router.push('/about?tab=login');
       } finally {
         setLoading(false);
       }
@@ -79,7 +79,7 @@ export default function DashboardPage() {
       <div className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-800 to-black flex items-center justify-center px-4">
         <div className="text-center">
           <p className="text-red-400 mb-4">Unable to load your profile</p>
-          <Link href="/?tab=login" className="text-[#BBFD6A] hover:underline">
+          <Link href="/about?tab=login" className="text-[#BBFD6A] hover:underline">
             Go back to ThinkBox
           </Link>
         </div>

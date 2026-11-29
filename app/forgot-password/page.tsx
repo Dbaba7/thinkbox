@@ -44,7 +44,7 @@ export default function ForgotPasswordPage() {
     <div style={{ minHeight: '100vh', background: '#F7F7F7', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '24px' }}>
       <div style={{ width: '100%', maxWidth: '420px' }}>
         {/* Back link */}
-        <Link href="/?tab=login" style={{ display: 'flex', alignItems: 'center', minHeight: '44px', gap: '8px', color: '#58CC02', fontWeight: 700, fontSize: '14px', textDecoration: 'none', marginBottom: '32px' }}>
+        <Link href="/about?tab=login" style={{ display: 'flex', alignItems: 'center', minHeight: '44px', gap: '8px', color: '#58CC02', fontWeight: 700, fontSize: '14px', textDecoration: 'none', marginBottom: '32px' }}>
           <ArrowLeft size={18} /> Back to Sign In
         </Link>
 
