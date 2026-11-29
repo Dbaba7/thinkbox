@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ACADEMIC_CURRICULUM } from '../curriculum';
 import { CATEGORY_CONFIG, STATIC_TOPICS, SUBCATEGORIES_DATA } from '../constants';
 import { Category, ReadHistoryItem, TopicPreview } from '../types';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Sprout, BarChart3, Globe2 } from 'lucide-react';
 
 interface HomeViewProps {
   onTopicClick: (topic: string) => void;
@@ -11,6 +11,7 @@ interface HomeViewProps {
   onCategoryChange?: (category: Category) => void;
   readHistory?: ReadHistoryItem[];
   onCategoryClick?: (category: Category, subcategoryId?: string) => void;
+  onImpactLab?: () => void;
 }
 
 type PublishedTopic = {
@@ -25,6 +26,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   searchFilter,
   exploredCategories,
   onCategoryClick,
+  onImpactLab,
 }) => {
   const orderedCategories: Category[] = [
     Category.ANIMALS,
@@ -213,6 +215,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </p>
       )}
 
+      {onImpactLab && (
+        <section className="tb-il-entry" aria-labelledby="impactlab-title">
+          <button type="button" className="tb-il-entry__card" onClick={onImpactLab}>
+            <span className="tb-il-entry__emoji" aria-hidden="true"><Sprout size={30} strokeWidth={2.2} /></span>
+            <span className="tb-il-entry__text">
+              <span className="tb-il-entry__kicker">New · Real-world problem solving</span>
+              <h2 id="impactlab-title">ThinkBox ImpactLab</h2>
+              <p>Spot a real problem at school or at home, like waste, water or energy. Investigate it, plan a fix, take action and build your Impact Portfolio.</p>
+            </span>
+            <span className="tb-il-entry__cta">Open ImpactLab <ArrowRight size={18} aria-hidden="true" /></span>
+          </button>
+        </section>
+      )}
+
       <section className="tb-curriculum" aria-labelledby="curriculum-title">
         <div className="tb-curriculum-heading">
           <div>
@@ -277,6 +293,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
             ))}
           </div>
         )}
+      </section>
+          <section className="tb-schools" aria-labelledby="tb-schools-title">
+        <div className="tb-schools__text">
+          <span className="tb-stage-menu-kicker">For teachers &amp; schools</span>
+          <h2 id="tb-schools-title">See how your class is learning</h2>
+          <p>Track progress and ImpactLab projects, or explore where learning support is needed most.</p>
+        </div>
+        <div className="tb-schools__links">
+          <a href="/teacher" className="tb-schools__link"><span><BarChart3 size={20} /></span><strong>Teacher dashboard</strong><small>Progress, approvals and reports</small><ArrowRight size={16} /></a>
+          <a href="/insights" className="tb-schools__link"><span><Globe2 size={20} /></span><strong>Global insights</strong><small>Where learning is lost, worldwide</small><ArrowRight size={16} /></a>
+        </div>
       </section>
     </div>
   );

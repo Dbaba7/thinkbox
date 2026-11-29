@@ -36,13 +36,13 @@ export const Button: React.FC<ButtonProps> = ({
     },
     secondary: {
       background: 'var(--tb-surface)',
-      color: 'var(--tb-primary)',
+      color: 'var(--tb-link)',
       boxShadow: '0 4px 0 var(--tb-border)',
       border: '2px solid var(--tb-primary)',
     },
     ghost: {
       background: 'transparent',
-      color: 'var(--tb-primary)',
+      color: 'var(--tb-link)',
     },
   };
 

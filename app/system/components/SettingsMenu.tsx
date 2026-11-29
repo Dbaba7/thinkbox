@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { UserSettings } from '../types';
-import { Settings, Type, BookOpen } from 'lucide-react';
+import { Settings, Type, BookOpen, BarChart3, Globe2, Info } from 'lucide-react';
 
 interface SettingsMenuProps {
   settings: UserSettings;
@@ -97,6 +97,14 @@ export const SettingsMenu: React.FC<SettingsMenuProps> = ({ settings, onUpdate }
               />
               <span className="tb-switch-slider"></span>
             </label>
+          </div>
+
+          {/* Teachers and schools */}
+          <div className="tb-settings-links">
+            <h4 className="tb-settings-title">For teachers &amp; schools</h4>
+            <a href="/teacher"><BarChart3 size={17} /> Teacher dashboard</a>
+            <a href="/insights"><Globe2 size={17} /> Global insights</a>
+            <a href="/about"><Info size={17} /> About ThinkBox &amp; sign in</a>
           </div>
         </div>
       )}

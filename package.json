@@ -15,7 +15,8 @@
     "draft:lessons": "node --env-file-if-exists=.env.local scripts/draft-lessons.mjs",
     "lessons:index": "node scripts/draft-lessons.mjs --index-only",
     "lessons:build": "node scripts/build-authored-lessons.mjs",
-    "articles:build": "node scripts/build-authored-articles.mjs"
+    "articles:build": "node scripts/build-authored-articles.mjs",
+    "insights:build": "node scripts/build-insights.mjs"
   },
   "dependencies": {
     "@fontsource/fredoka": "5.2.10",

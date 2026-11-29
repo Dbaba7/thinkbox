@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import { Search, Dice5, Backpack, BookOpen, Trophy, User } from 'lucide-react';
+import { Search, Dice5, Backpack, BookOpen, Trophy, User, Sprout } from 'lucide-react';
 import { getGuideCharacter, UserSettings } from '../types';
 import { SettingsMenu } from './SettingsMenu';
 
@@ -92,6 +92,15 @@ export const Header: React.FC<HeaderProps> = ({
         {/* Right section: Settings + Backpack + AI guide + Streak + Avatar */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <button
+            onClick={() => window.dispatchEvent(new CustomEvent('tb-impactlab-open'))}
+            className="tb-btn-icon tb-btn-secondary"
+            title="ImpactLab: solve real problems"
+            aria-label="Open ImpactLab"
+          >
+            <Sprout size={22} />
+          </button>
+
+          <button
             onClick={onBackpack}
             className="tb-btn-icon"
             style={{ position: 'relative' }}
@@ -103,7 +112,7 @@ export const Header: React.FC<HeaderProps> = ({
 
           <button
             onClick={() => window.dispatchEvent(new CustomEvent('tb-dictionary-open'))}
-            className="tb-btn-icon tb-btn-secondary"
+            className="tb-btn-icon tb-btn-secondary tb-hide-phone"
             title="Offline dictionary"
             aria-label="Open offline dictionary"
           >
@@ -114,7 +123,7 @@ export const Header: React.FC<HeaderProps> = ({
 
           {/* Current-level AI guide */}
           <button
-            className="tb-btn-icon tb-btn-secondary"
+            className="tb-btn-icon tb-btn-secondary tb-hide-phone"
             title={`${guide.name}, your Level ${userLevel || 1} AI guide`}
             aria-label={`Open ${guide.name}, your Level ${userLevel || 1} AI guide`}
             style={{ position: 'relative' }}
@@ -150,9 +159,9 @@ export const Header: React.FC<HeaderProps> = ({
             {unlockedAchievementsCount > 0 && (
               <span style={{
                 position: 'absolute', top: '-4px', right: '-4px',
-                background: '#F59E0B', color: 'white',
-                borderRadius: '50%', width: '16px', height: '16px',
-                fontSize: '9px', fontWeight: 800,
+                background: '#c2410c', color: 'white',
+                borderRadius: '999px', minWidth: '20px', height: '20px', padding: '0 4px',
+                fontSize: '11px', fontWeight: 800,
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 border: '2px solid white',
               }}>{unlockedAchievementsCount}</span>

@@ -57,7 +57,8 @@ export const ArticleView: React.FC<ArticleViewProps> = ({
     };
   }, [imageSeed, article.isCurriculumNote]);
 
-  const sectionColors = ['#0D9488', '#F97316', '#FCD34D', '#14B8A6'];
+  // Darker steps so headings and white section numbers stay readable on white.
+  const sectionColors = ['#0f766e', '#c2410c', '#a16207', '#1d4ed8'];
 
   return (
     <div className="tb-article-enter tb-printable-article" style={{ maxWidth: '900px', margin: '0 auto', padding: '24px' }}>
@@ -313,7 +314,7 @@ export const ArticleView: React.FC<ArticleViewProps> = ({
                 href={article.source.url}
                 target="_blank"
                 rel="noreferrer"
-                style={{ color: 'var(--tb-primary)', fontWeight: 700 }}
+                style={{ color: 'var(--tb-link)', fontWeight: 700 }}
               >
                 {article.source.title}
               </a>
@@ -399,7 +400,7 @@ export const ArticleView: React.FC<ArticleViewProps> = ({
                 fontFamily: 'var(--tb-font-heading)',
                 fontSize: '16px',
                 fontWeight: 700,
-                color: 'var(--tb-primary)',
+                color: 'var(--tb-link)',
                 cursor: 'pointer',
                 transition: 'all 0.2s',
                 display: 'flex',

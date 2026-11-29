@@ -136,7 +136,7 @@ export default function ThinkBoxPitchDeckPage() {
               Back to ThinkBox
             </Link>
             <Link
-              href="/#plans"
+              href="/about#plans"
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -387,7 +387,7 @@ export default function ThinkBoxPitchDeckPage() {
               </p>
               <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
                 <Link
-                  href="/#plans"
+                  href="/about#plans"
                   style={{
                     textDecoration: 'none',
                     fontWeight: 800,
@@ -402,7 +402,7 @@ export default function ThinkBoxPitchDeckPage() {
                   Talk to the team
                 </Link>
                 <Link
-                  href="/#plans"
+                  href="/about#plans"
                   style={{
                     textDecoration: 'none',
                     fontWeight: 800,

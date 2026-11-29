@@ -89,6 +89,7 @@ export enum ViewState {
   ERROR = 'ERROR',
   BACKPACK = 'BACKPACK',
   PROFILE = 'PROFILE',
+  IMPACTLAB = 'IMPACTLAB',
 }
 
 export interface ReadHistoryItem {
@@ -173,6 +174,10 @@ export const achievements: Achievement[] = [
   { id: 'level_5',         icon: '🚀', title: 'Level Up',          description: 'Reach Level 5' },
   { id: 'level_10',        icon: '💎', title: 'Elite',             description: 'Reach Level 10' },
   { id: 'daily_challenge', icon: '☀️', title: 'Daily Hero',        description: 'Complete the Topic of the Day' },
+  { id: 'impact_first',    icon: '🔎', title: 'Problem Spotter',   description: 'Start your first ImpactLab project' },
+  { id: 'impact_complete', icon: '🌍', title: 'Change Maker',      description: 'Complete an ImpactLab project' },
+  { id: 'impact_3',        icon: '🦸', title: 'Impact Champion',   description: 'Complete 3 ImpactLab projects' },
+  { id: 'impact_verified', icon: '✅', title: 'Verified Impact',   description: 'Have a teacher verify your results' },
 ];
 
 export const ALL_ACHIEVEMENTS = achievements;

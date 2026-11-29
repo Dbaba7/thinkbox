@@ -17,7 +17,8 @@ const nextConfig: NextConfig = {
           { key: 'X-Frame-Options', value: 'DENY' },
           { key: 'X-Content-Type-Options', value: 'nosniff' },
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-          { key: 'Permissions-Policy', value: 'geolocation=(), microphone=(), camera=()' },
+          // ImpactLab: voice input (microphone) and photo capture (camera) on our own pages only.
+          { key: 'Permissions-Policy', value: 'geolocation=(), microphone=(self), camera=(self)' },
         ],
       },
     ];

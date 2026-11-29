@@ -21,7 +21,19 @@ import { SUBCATEGORIES_DATA } from './constants';
 import { getOfflineSurprisePool, pickSurprises } from './services/surprise';
 import { AlertCircle } from 'lucide-react';
 import { QuizResult, updateTopicMastery } from './services/learning';
+import { readCachedStats } from './impact/store';
+import { LearnerPicker } from './components/LearnerPicker';
+import { Onboarding, ONBOARDED_KEY } from './components/Onboarding';
+import { PICKED_THIS_SESSION, getProfiles, isSignedIn, recordActiveDay } from './profiles';
+import type { ImpactStats } from './impact/types';
+import dynamic from 'next/dynamic';
 import './globals.css';
+
+// ImpactLab loads only when opened, so the home page stays light on slow phones.
+const ImpactLabView = dynamic(() => import('./components/impact/ImpactLabView').then((m) => m.ImpactLabView), {
+  ssr: false,
+  loading: () => <Loader message="Opening ImpactLab…" />,
+});
 
 export default function SystemPage() {
   const [viewState, setViewState] = useState<ViewState>(ViewState.HOME);
@@ -71,6 +83,9 @@ export default function SystemPage() {
   const [loaderMessage, setLoaderMessage] = useState('Opening your topic…');
   const [savedTopics, setSavedTopics] = useState<string[]>([]);
   const [publishedTitles, setPublishedTitles] = useState<string[]>([]);
+  const [impactStats, setImpactStats] = useState<ImpactStats>({ started: 0, completed: 0, verified: 0, areas: 0 });
+  const [showPicker, setShowPicker] = useState(false);
+  const [showOnboarding, setShowOnboarding] = useState(false);
   const recentSurprisesRef = useRef<string[]>([]);
 
   /* Which optional features are configured (decides what "Surprise me" can open) */
@@ -163,6 +178,14 @@ export default function SystemPage() {
     /* eslint-disable react-hooks/set-state-in-effect */
     apply(local);
     setSettings({ ...DEFAULT_SETTINGS, ...readJSON<Partial<UserSettings>>('tb-settings', {}) });
+    setImpactStats(readCachedStats());
+    recordActiveDay();
+    // Shared class device: ask who is learning once per session. New learners get a short tour.
+    try {
+      const shared = !isSignedIn() && getProfiles().length > 1 && !sessionStorage.getItem(PICKED_THIS_SESSION);
+      setShowPicker(shared);
+      setShowOnboarding(!shared && !localStorage.getItem(ONBOARDED_KEY));
+    } catch { /* storage blocked: skip both */ }
     /* eslint-enable react-hooks/set-state-in-effect */
 
     const signedIn = Boolean(localStorage.getItem('tb-user-id'));
@@ -200,6 +223,30 @@ export default function SystemPage() {
     };
   }, []);
 
+  /* Fade out the splash screen (rendered by layout.tsx) once the app is ready.
+     The first visit in a session keeps it for about a second from page start so
+     the animation can finish; it never adds time if loading was already slower. */
+  useEffect(() => {
+    if (isLoading) return;
+    const splash = document.getElementById('tb-splash');
+    if (!splash) return;
+    let seen = false;
+    try { seen = sessionStorage.getItem('tb-splash-seen') === '1'; } catch { /* ignore */ }
+    // Long enough to enjoy the logo on the first visit, short on reloads; never adds time if loading was slower.
+    const wait = Math.max(0, (seen ? 1200 : 2600) - performance.now());
+    const close = () => {
+      splash.classList.add('is-done');
+      try { sessionStorage.setItem('tb-splash-seen', '1'); } catch { /* ignore */ }
+    };
+    splash.dataset.ready = '1';
+    splash.addEventListener('click', close, { once: true });
+    const timer = setTimeout(close, wait);
+    return () => {
+      clearTimeout(timer);
+      splash.removeEventListener('click', close);
+    };
+  }, [isLoading]);
+
   /* Mirror progress to this device once loading has finished */
   useEffect(() => {
     if (isLoading) return;
@@ -228,6 +275,7 @@ export default function SystemPage() {
       perfects: number;
       categoriesExplored: number;
       completedDailyChallenge: boolean;
+      impact: ImpactStats;
       persist: boolean;
     }) => {
       setAchievements((prev) => {
@@ -254,6 +302,10 @@ export default function SystemPage() {
         tryUnlock('level_5',         opts.level >= 5);
         tryUnlock('level_10',        opts.level >= 10);
         tryUnlock('daily_challenge', opts.completedDailyChallenge);
+        tryUnlock('impact_first',    opts.impact.started >= 1);
+        tryUnlock('impact_complete', opts.impact.completed >= 1);
+        tryUnlock('impact_3',        opts.impact.completed >= 3);
+        tryUnlock('impact_verified', opts.impact.verified >= 1);
         if (opts.persist) localStorage.setItem('tb-achievements', JSON.stringify(unlocked));
         return ALL_ACHIEVEMENTS.map((a) => ({ ...a, unlockedAt: unlocked[a.id] }));
       });
@@ -274,11 +326,12 @@ export default function SystemPage() {
       quizzes:             quizzesCompleted,
       perfects:            perfectQuizzes,
       completedDailyChallenge: false,
+      impact:              impactStats,
       persist: !isLoading,
     });
   // checkAchievements identity is stable (useCallback [])
   }, [checkAchievements, isLoading, readHistory.length, exploredCategories.size, streakCount,
-      userLevel, savedArticles.length, quizzesCompleted, perfectQuizzes]);
+      userLevel, savedArticles.length, quizzesCompleted, perfectQuizzes, impactStats]);
 
   /* Sync progress to cloud whenever any tracked state changes */
   useEffect(() => {
@@ -395,6 +448,40 @@ export default function SystemPage() {
       });
     }
   }, [currentArticle, userLevel, userXP]);
+
+  /* XP from ImpactLab stages (not a quiz, so quiz stats are untouched) */
+  const handleImpactXP = useCallback((amount: number) => {
+    const newXP = userXP + amount;
+    const newLevel = Math.floor(newXP / 100) + 1;
+    setUserXP(newXP);
+    localStorage.setItem('tb-xp', newXP.toString());
+    localStorage.setItem('tb-level', newLevel.toString());
+    if (newLevel > userLevel) {
+      setUserLevel(newLevel);
+      setLevelUpToast(newLevel);
+    }
+    touchStreak();
+  }, [touchStreak, userXP, userLevel]);
+
+  const handleImpactStats = useCallback((stats: ImpactStats) => {
+    setImpactStats((prev) =>
+      prev.started === stats.started && prev.completed === stats.completed && prev.verified === stats.verified && prev.areas === stats.areas
+        ? prev
+        : stats
+    );
+  }, []);
+
+  const openImpactLab = useCallback(() => {
+    setViewState(ViewState.IMPACTLAB);
+    setCurrentArticle(null);
+    setErrorMsg(null);
+    setSearchFilter('');
+  }, []);
+
+  useEffect(() => {
+    window.addEventListener('tb-impactlab-open', openImpactLab);
+    return () => window.removeEventListener('tb-impactlab-open', openImpactLab);
+  }, [openImpactLab]);
 
   const toggleSaveFilter = useCallback((article: Article) => {
     setSavedArticles(prev => {
@@ -577,6 +664,19 @@ export default function SystemPage() {
         <LevelUpToast level={levelUpToast} onDone={() => setLevelUpToast(null)} />
       )}
 
+      {showPicker && (
+        <LearnerPicker
+          variant="overlay"
+          onClose={() => {
+            setShowPicker(false);
+            try { if (!localStorage.getItem(ONBOARDED_KEY)) setShowOnboarding(true); } catch { /* ignore */ }
+          }}
+        />
+      )}
+      {!showPicker && showOnboarding && (
+        <Onboarding onDone={(openLab) => { setShowOnboarding(false); if (openLab) openImpactLab(); }} />
+      )}
+
       <div className="tb-system-root">
         <SystemErrorBoundary>
           <Header
@@ -667,6 +767,7 @@ export default function SystemPage() {
                 exploredCategories={exploredCategories}
                 onCategoryChange={handleHomeCategoryChange}
                 readHistory={readHistory}
+                onImpactLab={openImpactLab}
                 onCategoryClick={(category: Category, subcategoryId?: string) => {
                   setSelectedCategory(category);
                   setSelectedSubcategoryId(subcategoryId || null);
@@ -716,6 +817,15 @@ export default function SystemPage() {
                 perfectQuizzes={perfectQuizzes}
                 topicMastery={topicMastery}
                 onBack={goHome}
+              />
+            )}
+
+            {viewState === ViewState.IMPACTLAB && (
+              <ImpactLabView
+                onBack={goHome}
+                onOpenTopic={(query) => handleTopicSelect(query)}
+                onEarnXP={handleImpactXP}
+                onStatsChange={handleImpactStats}
               />
             )}
 

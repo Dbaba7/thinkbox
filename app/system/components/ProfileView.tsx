@@ -1,5 +1,6 @@
 'use client';
-import React, { useMemo, useState } from 'react';
+import { LearnerPicker } from './LearnerPicker';
+import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, Trophy, Flame, BookOpen, Star, Target, Award } from 'lucide-react';
 import { Achievement, Category, ReadHistoryItem, SavedArticle, TopicMastery, avatars } from '../types';
 import ChangePasswordForm from '@/components/ChangePasswordForm';
@@ -58,6 +59,12 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
   }, [readHistory]);
 
   const [now] = useState(() => Date.now());
+  const [signedIn, setSignedIn] = useState(false);
+  useEffect(() => {
+    // Account state lives in browser storage, available only after hydration.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    try { setSignedIn(Boolean(localStorage.getItem('tb-user-id'))); } catch { /* ignore */ }
+  }, []);
   const masteryEntries = Object.entries(topicMastery);
   const dueReviews = masteryEntries.filter(([, mastery]) => mastery.nextReviewAt <= now);
 
@@ -103,7 +110,7 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
       </button>
 
       {/* Hero card */}
-      <div style={{ background: 'linear-gradient(135deg, #58CC02 0%, #46A302 100%)', borderRadius: '24px', padding: '40px', color: 'white', marginBottom: '28px', boxShadow: '0 8px 32px rgba(88,204,2,0.3)', position: 'relative', overflow: 'hidden' }}>
+      <div style={{ background: 'linear-gradient(135deg, #58CC02 0%, #46A302 100%)', borderRadius: '24px', padding: 'clamp(22px, 5vw, 40px)', color: 'white', marginBottom: '28px', boxShadow: '0 8px 32px rgba(88,204,2,0.3)', position: 'relative', overflow: 'hidden' }}>
         {/* Avatar */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '24px', position: 'relative', zIndex: 1 }}>
           <div style={{ width: '80px', height: '80px', borderRadius: '50%', background: 'rgba(255,255,255,0.25)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '36px', fontWeight: 800, border: '3px solid rgba(255,255,255,0.5)', flexShrink: 0, overflow: 'hidden' }}>
@@ -114,12 +121,48 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
             <div style={{ fontFamily: 'var(--tb-font-heading)', fontSize: 'clamp(1.6rem, 4vw, 2.4rem)', fontWeight: 800, lineHeight: 1.1 }}>{userName}</div>
           </div>
         </div>
+        {/* XP bar */}
+        <div style={{ position: 'relative', zIndex: 1, marginTop: '28px' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px', fontSize: '14px', fontWeight: 700 }}>
+            <span>Level {userLevel}</span>
+            <span>{xpIntoLevel} / {XP_PER_LEVEL} XP  →  Level {userLevel + 1}</span>
+          </div>
+          <div style={{ height: '10px', background: 'rgba(255,255,255,0.25)', borderRadius: '999px', overflow: 'hidden' }}>
+            <div style={{ height: '100%', width: `${xpPercent}%`, background: 'white', borderRadius: '999px', transition: 'width 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)' }} />
+          </div>
+          <div style={{ marginTop: '6px', fontSize: '12px', opacity: 0.8 }}>{userXP} total XP earned</div>
+        </div>
+
+        {/* Decorative */}
+        <div style={{ position: 'absolute', right: '-30px', bottom: '-30px', fontSize: '160px', opacity: 0.1, pointerEvents: 'none' }}>🎓</div>
+      </div>
+
+      {/* Stats grid */}
+      <div className="tb-pf-stats">
+        {[
+          { icon: <Flame size={24} color="#F97316" />, value: `${streakCount}d`, label: 'Current Streak' },
+          { icon: <BookOpen size={24} color="#3B82F6" />, value: readHistory.length, label: 'Articles Read' },
+          { icon: <Star size={24} color="#F59E0B" />, value: savedArticles.length, label: 'Saved Articles' },
+          { icon: <Target size={24} color="#8B5CF6" />, value: quizzesCompleted, label: 'Quizzes Done' },
+          { icon: <Trophy size={24} color="#58CC02" />, value: perfectQuizzes, label: 'Perfect Scores' },
+          { icon: <Award size={24} color="#EC4899" />, value: unlockedAchievements.length, label: 'Badges Earned' },
+        ].map((stat, i) => (
+          <div key={i} className="tb-pf-stat">
+            <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '8px' }}>{stat.icon}</div>
+            <div className="tb-pf-stat__value">{stat.value}</div>
+            <div style={{ fontSize: '12px', color: 'var(--tb-text-muted)', fontWeight: 700, marginTop: '4px' }}>{stat.label}</div>
+          </div>
+        ))}
+      </div>
+
+      <LearnerPicker variant="inline" />
+
       {/* Avatar Picker */}
-      <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: '28px', marginBottom: '28px', boxShadow: 'var(--tb-shadow-sm)' }}>
+      <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: 'clamp(16px, 4vw, 28px)', marginBottom: '28px', boxShadow: 'var(--tb-shadow-sm)' }}>
         <h2 style={{ fontFamily: 'var(--tb-font-heading)', fontSize: '18px', fontWeight: 800, color: 'var(--tb-text)', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '10px' }}>
           Custom Avatar
         </h2>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(110px, 1fr))', gap: '16px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(84px, 1fr))', gap: '10px' }}>
           {avatars.map((a) => {
             const unlocked = unlockedAvatarIds.includes(a.id);
             return (
@@ -159,43 +202,9 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
         </div>
       </div>
 
-        {/* XP bar */}
-        <div style={{ position: 'relative', zIndex: 1, marginTop: '28px' }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px', fontSize: '14px', fontWeight: 700 }}>
-            <span>Level {userLevel}</span>
-            <span>{xpIntoLevel} / {XP_PER_LEVEL} XP  →  Level {userLevel + 1}</span>
-          </div>
-          <div style={{ height: '10px', background: 'rgba(255,255,255,0.25)', borderRadius: '999px', overflow: 'hidden' }}>
-            <div style={{ height: '100%', width: `${xpPercent}%`, background: 'white', borderRadius: '999px', transition: 'width 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)' }} />
-          </div>
-          <div style={{ marginTop: '6px', fontSize: '12px', opacity: 0.8 }}>{userXP} total XP earned</div>
-        </div>
-
-        {/* Decorative */}
-        <div style={{ position: 'absolute', right: '-30px', bottom: '-30px', fontSize: '160px', opacity: 0.1, pointerEvents: 'none' }}>🎓</div>
-      </div>
-
-      {/* Stats grid */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(160px, 1fr))', gap: '16px', marginBottom: '28px' }}>
-        {[
-          { icon: <Flame size={24} color="#F97316" />, value: `${streakCount}d`, label: 'Current Streak' },
-          { icon: <BookOpen size={24} color="#3B82F6" />, value: readHistory.length, label: 'Articles Read' },
-          { icon: <Star size={24} color="#F59E0B" />, value: savedArticles.length, label: 'Saved Articles' },
-          { icon: <Target size={24} color="#8B5CF6" />, value: quizzesCompleted, label: 'Quizzes Done' },
-          { icon: <Trophy size={24} color="#58CC02" />, value: perfectQuizzes, label: 'Perfect Scores' },
-          { icon: <Award size={24} color="#EC4899" />, value: unlockedAchievements.length, label: 'Badges Earned' },
-        ].map((stat, i) => (
-          <div key={i} style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '18px', padding: '20px', textAlign: 'center', boxShadow: 'var(--tb-shadow-sm)' }}>
-            <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '8px' }}>{stat.icon}</div>
-            <div style={{ fontFamily: 'var(--tb-font-heading)', fontSize: '28px', fontWeight: 800, color: 'var(--tb-text)', lineHeight: 1 }}>{stat.value}</div>
-            <div style={{ fontSize: '12px', color: 'var(--tb-text-muted)', fontWeight: 700, marginTop: '4px' }}>{stat.label}</div>
-          </div>
-        ))}
-      </div>
-
       {/* Favourite categories */}
       {readsByCategory.length > 0 && (
-        <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: '28px', marginBottom: '28px', boxShadow: 'var(--tb-shadow-sm)' }}>
+        <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: 'clamp(16px, 4vw, 28px)', marginBottom: '28px', boxShadow: 'var(--tb-shadow-sm)' }}>
           <h2 style={{ fontFamily: 'var(--tb-font-heading)', fontSize: '20px', fontWeight: 800, color: 'var(--tb-text)', marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '10px' }}>
             📊 My Favourite Categories
           </h2>
@@ -223,7 +232,7 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
       )}
 
       {/* Achievements */}
-      <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: '28px', boxShadow: 'var(--tb-shadow-sm)', marginBottom: '28px' }}>
+      <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: 'clamp(16px, 4vw, 28px)', boxShadow: 'var(--tb-shadow-sm)', marginBottom: '28px' }}>
         <h2 style={{ fontFamily: 'var(--tb-font-heading)', fontSize: '20px', fontWeight: 800, color: 'var(--tb-text)', marginBottom: '16px' }}>Learning Paths</h2>
         <div style={{ display: 'grid', gap: '12px' }}>
           {LEARNING_PATHS.map((path) => {
@@ -234,13 +243,13 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
       </div>
 
       {/* Achievements */}
-      <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: '28px', boxShadow: 'var(--tb-shadow-sm)', marginBottom: '28px' }}>
+      <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: 'clamp(16px, 4vw, 28px)', boxShadow: 'var(--tb-shadow-sm)', marginBottom: '28px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '16px', flexWrap: 'wrap' }}>
           <div>
             <h2 style={{ fontFamily: 'var(--tb-font-heading)', fontSize: '20px', fontWeight: 800, color: 'var(--tb-text)', margin: 0 }}>Learning Progress</h2>
             <p style={{ color: 'var(--tb-text-muted)', fontSize: '13px', marginTop: '6px' }}>{dueReviews.length} topic{dueReviews.length === 1 ? '' : 's'} due for review</p>
           </div>
-          <button type="button" onClick={() => window.print()} style={{ border: '2px solid var(--tb-primary)', background: 'transparent', color: 'var(--tb-primary-dark)', borderRadius: '999px', padding: '10px 16px', fontWeight: 800, cursor: 'pointer' }}>Print report</button>
+          <button type="button" onClick={() => window.print()} style={{ border: '2px solid var(--tb-primary)', background: 'transparent', color: 'var(--tb-link)', borderRadius: '999px', padding: '10px 16px', fontWeight: 800, cursor: 'pointer' }}>Print report</button>
         </div>
         {masteryEntries.length === 0 ? <p style={{ color: 'var(--tb-text-muted)', marginTop: '18px' }}>Complete a quiz to begin building topic mastery.</p> : (
           <div style={{ display: 'grid', gap: '12px', marginTop: '18px' }}>
@@ -255,19 +264,19 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
       </div>
 
       {/* Achievements */}
-      <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: '28px', boxShadow: 'var(--tb-shadow-sm)', marginBottom: '28px' }}>
+      <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: 'clamp(16px, 4vw, 28px)', boxShadow: 'var(--tb-shadow-sm)', marginBottom: '28px' }}>
         <h2 style={{ fontFamily: 'var(--tb-font-heading)', fontSize: '20px', fontWeight: 800, color: 'var(--tb-text)', marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '10px' }}>
           🏅 Achievements <span style={{ fontSize: '14px', fontWeight: 600, color: 'var(--tb-text-muted)' }}>({unlockedAchievements.length}/{achievements.length})</span>
         </h2>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '14px' }}>
-          {achievements.map((a) => (
+        <div className="tb-pf-badges">
+          {[...achievements].sort((x, y) => Number(Boolean(y.unlockedAt)) - Number(Boolean(x.unlockedAt))).map((a) => (
             <div
               key={a.id}
               style={{
                 display: 'flex',
                 alignItems: 'center',
-                gap: '14px',
-                padding: '16px',
+                gap: '12px',
+                padding: '12px',
                 borderRadius: '14px',
                 border: `2px solid ${a.unlockedAt ? '#86EFAC' : 'var(--tb-border)'}`,
                 background: a.unlockedAt ? '#F0FDF4' : 'var(--tb-bg)',
@@ -275,12 +284,12 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
                 transition: 'all 0.2s',
               }}
             >
-              <div style={{ fontSize: '32px', lineHeight: 1, filter: a.unlockedAt ? 'none' : 'grayscale(1)' }}>{a.icon}</div>
+              <div style={{ fontSize: '26px', lineHeight: 1, flexShrink: 0, filter: a.unlockedAt ? 'none' : 'grayscale(1)' }}>{a.icon}</div>
               <div>
                 <div style={{ fontWeight: 800, fontSize: '14px', color: a.unlockedAt ? '#15803d' : 'var(--tb-text)' }}>{a.title}</div>
                 <div style={{ fontSize: '12px', color: 'var(--tb-text-muted)', marginTop: '2px', lineHeight: 1.4 }}>{a.description}</div>
                 {a.unlockedAt && (
-                  <div style={{ fontSize: '11px', color: '#22C55E', fontWeight: 700, marginTop: '4px' }}>
+                  <div style={{ fontSize: '12px', color: '#15803d', fontWeight: 700, marginTop: '4px' }}>
                     ✓ Unlocked {new Date(a.unlockedAt).toLocaleDateString()}
                   </div>
                 )}
@@ -301,17 +310,17 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
         </button>
       </div>
 
-      {/* Security Settings */}
-      <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: '28px', marginBottom: '28px', boxShadow: 'var(--tb-shadow-sm)' }}>
+      {/* Security Settings: only for signed-in accounts (guests have no password) */}
+      {signedIn && (<div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: 'clamp(16px, 4vw, 28px)', marginBottom: '28px', boxShadow: 'var(--tb-shadow-sm)' }}>
           <h2 style={{ fontFamily: 'var(--tb-font-heading)', fontSize: '20px', fontWeight: 800, color: 'var(--tb-text)', marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '10px' }}>
               🔑 Security Settings
           </h2>
           <ChangePasswordForm />
-      </div>
+      </div>)}
 
       {/* Recent reading history */}
       {readHistory.length > 0 && (
-        <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: '28px', marginTop: '28px', boxShadow: 'var(--tb-shadow-sm)' }}>
+        <div style={{ background: 'var(--tb-surface)', border: '2px solid var(--tb-border)', borderRadius: '20px', padding: 'clamp(16px, 4vw, 28px)', marginTop: '28px', boxShadow: 'var(--tb-shadow-sm)' }}>
           <h2 style={{ fontFamily: 'var(--tb-font-heading)', fontSize: '20px', fontWeight: 800, color: 'var(--tb-text)', marginBottom: '20px' }}>
             🕐 Reading History
           </h2>

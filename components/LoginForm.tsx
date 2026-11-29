@@ -233,7 +233,7 @@ export default function LoginForm() {
       <p className="text-xs text-[#aaa] text-center font-medium">
         {loginMethod === 'school' ? 'Ask your teacher or school administrator for your User ID and PIN.' : <>
           Need ThinkBox for your school?{' '}
-          <button type="button" className="text-[#58CC02] font-bold hover:underline" onClick={() => router.push('/?tab=plans#plans')}>
+          <button type="button" className="text-[#58CC02] font-bold hover:underline" onClick={() => router.push('/about?tab=plans#plans')}>
             Choose a plan and start a trial
           </button>{' '}above to get started.
         </>}

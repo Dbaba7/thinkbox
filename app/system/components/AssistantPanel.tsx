@@ -136,7 +136,7 @@ export const AssistantPanel: React.FC<AssistantPanelProps> = ({ article, userLev
                 {needsSignIn && (
                   <>
                     {' '}
-                    <Link href="/?tab=login#plans">Sign in</Link>
+                    <Link href="/about?tab=login#plans">Sign in</Link>
                   </>
                 )}
               </p>
